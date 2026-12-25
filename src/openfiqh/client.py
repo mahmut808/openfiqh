@@ -63,7 +63,7 @@ class OpenFiqh:
                 "id": raw.get("id"),
                 "section": section,
                 "title": self._t(raw.get("title")),
-                "path": [self._t(p) for p in raw.get("path", [])],
+                "path": self._t(raw.get("path")),
                 "file": rel_file,
                 "question_count": len(raw.get("questions", [])),
             })
