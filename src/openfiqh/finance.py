@@ -115,23 +115,39 @@ class IslamicFinance:
     }
 
     def murabaha_plan(self, cost: float, profit_rate: float, months: int) -> Dict[str, Any]:
+        """profit_rate: maliyete eklenen toplam kâr yüzdesi (yıllık oran değildir).
+        Yuvarlama farkı son taksite yansır; taksitlerin toplamı satış fiyatına eşittir."""
+        if not math.isfinite(cost) or cost <= 0:
+            raise ValueError("cost sıfırdan büyük olmalı")
+        if not math.isfinite(profit_rate) or profit_rate < 0:
+            raise ValueError("profit_rate negatif olamaz")
+        if not isinstance(months, int) or isinstance(months, bool) or months < 1:
+            raise ValueError("months en az 1 olan bir tam sayı olmalı")
         total_profit = round(cost * (profit_rate / 100.0), 2)
         total_price = round(cost + total_profit, 2)
         monthly_installment = round(total_price / months, 2)
+        if monthly_installment * (months - 1) > total_price:      # çok küçük tutarda son taksit eksiye düşmesin
+            monthly_installment = math.floor(total_price * 100 / months) / 100
         return {
             "cost": cost,
             "total_profit": total_profit,
             "total_price": total_price,
             "months": months,
             "monthly_installment": monthly_installment,
+            "last_installment": round(total_price - monthly_installment * (months - 1), 2),
         }
 
     def mudarabah_split(self, net_profit: float, rab_al_mal_ratio: float) -> Dict[str, float]:
-        mudarib_ratio = 100.0 - rab_al_mal_ratio
-        return {
-            "investor_share": round(net_profit * (rab_al_mal_ratio / 100.0), 2),
-            "entrepreneur_share": round(net_profit * (mudarib_ratio / 100.0), 2),
-        }
+        """Kâr anlaşılan orana göre bölünür. Zarar (negatif net_profit) bütünüyle sermayedarındır;
+        emek sahibinin kusuru veya sözleşmeye aykırılığı varsa hüküm değişir, burada hesaplanmaz."""
+        if not math.isfinite(net_profit):
+            raise ValueError("net_profit bir sayı olmalı")
+        if not 0 <= rab_al_mal_ratio <= 100:
+            raise ValueError("rab_al_mal_ratio 0 ile 100 arasında olmalı")
+        if net_profit < 0:
+            return {"investor_share": round(net_profit, 2), "entrepreneur_share": 0.0}
+        investor = round(net_profit * (rab_al_mal_ratio / 100.0), 2)
+        return {"investor_share": investor, "entrepreneur_share": round(net_profit - investor, 2)}
 
     def list_contracts(self) -> List[Dict[str, Any]]:
         return [{"id": k, **v} for k, v in self.CONTRACTS.items()]
