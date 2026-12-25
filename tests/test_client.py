@@ -42,3 +42,21 @@ def test_islamic_finance_module():
     plan = fin.murabaha_plan(cost=100000, profit_rate=18, months=12)
     assert plan["monthly_installment"] == 9833.33
     assert len(fin.list_contracts()) == 7
+
+
+def test_every_position_gives_its_book_page_and_quote():
+    for lang in ("tr", "ar"):
+        client = OpenFiqh(lang=lang)
+        for t in client.list_topics():
+            for q in client.get_topic(t["id"])["questions"]:
+                assert len(q["positions"]) == 4
+                for pos in q["positions"].values():
+                    assert pos["source"] and pos["quote"] and pos["sources"]
+                    for s in pos["sources"]:
+                        assert s["author"] and s["title"] and s["page"] and s["quote"]
+
+
+def test_compare_cites_the_source():
+    pos = OpenFiqh("tr").compare("wudu.obligatory", "face")["positions"]["hanafi"]
+    assert pos["source"] == "al-Qudūrī, al-Mukhtaṣar, 11"
+    assert pos["quote"].startswith("ففرض الطهارة")

@@ -67,6 +67,25 @@ class OpenFiqh:
             })
         return topics
 
+    def _source(self, raw: Dict[str, Any]) -> Dict[str, Any]:
+        """Bir görüşün kaynağı: eser, müellif, baskı, cilt, sayfa ve Arapça alıntı."""
+        work = next((w for w in self._works if w.get("id") == raw.get("work")), {})
+        suffix = "_ar" if self.lang == "ar" else ""
+        author = work.get("author" + suffix)
+        title = work.get("title" + suffix) or raw.get("work")
+        vol, page = raw.get("vol"), raw.get("page")
+        place = "/".join(str(x) for x in (vol, page) if x)
+        return {
+            "work": raw.get("work"),
+            "author": author,
+            "title": title,
+            "edition": work.get("edition"),
+            "vol": vol,
+            "page": page,
+            "quote": raw.get("quote"),
+            "citation": ", ".join(x for x in (author, title, place) if x),
+        }
+
     def get_topic(self, topic_id: str) -> Dict[str, Any]:
         """Belirli bir konudaki tüm soruları ve dört mezhebin hükümlerini getirir."""
         target_raw = None
@@ -88,14 +107,16 @@ class OpenFiqh:
             positions = {}
             for school_id, pos in q.get("positions", {}).items():
                 ans_id = pos.get("answer")
+                sources = [self._source(s) for s in pos.get("sources", [])]
                 positions[school_id] = {
                     "answer_id": ans_id,
                     "answer": answer_labels.get(ans_id, ans_id),
                     "term": pos.get("term"),
                     "basis": pos.get("basis"),
                     "note": self._t(pos.get("note")),
-                    "source": pos.get("source"),
-                    "quote": pos.get("quote"),
+                    "source": "; ".join(s["citation"] for s in sources) or None,
+                    "quote": "\n".join(s["quote"] for s in sources if s["quote"]) or None,
+                    "sources": sources,
                 }
             questions.append({
                 "id": q.get("id"),
