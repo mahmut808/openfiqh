@@ -13,10 +13,10 @@ import json
 import sqlite3
 from pathlib import Path
 
-from fiqhboard import __version__
-from fiqhboard.core.diagram import raw_node
-from fiqhboard.core.data import SCHOOL_IDS, Data
-from fiqhboard.core.normalize import normalize
+from openfiqh import __version__
+from openfiqh.core.diagram import raw_node
+from openfiqh.core.data import SCHOOL_IDS, Data
+from openfiqh.core.normalize import normalize
 
 SCHEMA = 1
 
@@ -63,7 +63,7 @@ def build(data: Data, path: str | Path) -> dict:
     try:
         con.executescript(DDL)
         con.execute(f"PRAGMA user_version = {SCHEMA}")
-        con.executemany("INSERT INTO meta VALUES (?, ?)", [("app", "fiqhboard"), ("version", __version__),
+        con.executemany("INSERT INTO meta VALUES (?, ?)", [("app", "openfiqh"), ("version", __version__),
                                                            ("status", data.status), ("source", data.folder)])
         con.executemany("INSERT INTO schools VALUES (?, ?, ?)",
                         [(s["id"], _j(s["name"]), _j(s.get("eponym"))) for s in data.schools])

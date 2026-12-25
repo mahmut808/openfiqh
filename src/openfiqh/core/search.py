@@ -11,8 +11,8 @@ Qt-free: the window and `fqb search` give the same results.
 from dataclasses import dataclass, field
 from functools import lru_cache
 
-from fiqhboard.core.data import SCHOOL_IDS, Data, pick
-from fiqhboard.core.normalize import normalize
+from openfiqh.core.data import SCHOOL_IDS, Data, pick
+from openfiqh.core.normalize import normalize
 
 KINDS = ("question", "topic", "term", "evidence", "work")
 

@@ -7,8 +7,8 @@ Only the relied-upon views count here; other views within a school do not.
 from dataclasses import dataclass
 from itertools import combinations
 
-from fiqhboard.core import compare
-from fiqhboard.core.data import SCHOOL_IDS, Data, Topic
+from openfiqh.core import compare
+from openfiqh.core.data import SCHOOL_IDS, Data, Topic
 
 
 @dataclass(frozen=True)

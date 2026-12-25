@@ -13,9 +13,9 @@ from dataclasses import dataclass, field
 from functools import lru_cache
 from pathlib import Path
 
-from fiqhboard.core.validate import SCHOOLS, validate
+from openfiqh.core.validate import SCHOOLS, validate
 
-DATA_DIR = Path(__file__).resolve().parent.parent / "assets" / "data"
+DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 FIGURES = "figures.json"   # optional, beside catalog.json: the drawings at the head of a topic
 SCHOOL_IDS = SCHOOLS
 LANGUAGES = ("en", "tr", "ar")
@@ -128,8 +128,8 @@ def data_folder() -> Path:
     """The data the window and the command line read: the setting data.folder (a fiqhboard-data clone, say);
     else the data downloaded from fiqhboard-data into the data folder (core.sync, as in isnady);
     else the data bundled with the application."""
-    from fiqhboard import config
-    from fiqhboard.core import sync
+    from openfiqh import config
+    from openfiqh.core import sync
 
     chosen = config.get("data.folder")
     if chosen:
@@ -144,7 +144,7 @@ def load(folder: str | None = None) -> Data:
     try:
         return _load(str(path))
     except DataError:
-        from fiqhboard.core import sync
+        from openfiqh.core import sync
 
         if path == sync.folder():                       # a downloaded copy that no longer loads: the bundled data
             return _load(str(DATA_DIR))
@@ -153,8 +153,8 @@ def load(folder: str | None = None) -> Data:
 
 @lru_cache(maxsize=4)
 def _load(folder: str) -> Data:
-    from fiqhboard.core import diagram as _diagram
-    from fiqhboard.core import scholars as _scholars
+    from openfiqh.core import diagram as _diagram
+    from openfiqh.core import scholars as _scholars
 
     root = Path(folder)
     report = validate(root)

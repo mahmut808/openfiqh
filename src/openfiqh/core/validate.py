@@ -562,7 +562,7 @@ SCHOLAR_KEYS = {
 def _scholars(report, rel) -> None:
     """scholars.json: the people, the links of teaching between them and their meetings (Scholars page). Every link
     other than companionship, and every meeting, quotes its passage (rule 4)."""
-    from fiqhboard.core.scholars import GENERATIONS, HONOR_AR, KINDS
+    from openfiqh.core.scholars import GENERATIONS, HONOR_AR, KINDS
     s = _read(report, rel)
     if not isinstance(s, dict):
         return

@@ -7,9 +7,9 @@ Every position carries its source; a draft says so. Qt-free.
 
 import html
 
-from fiqhboard import __version__
-from fiqhboard.core import compare
-from fiqhboard.core.data import SCHOOL_IDS, Data, Topic, checked, cite, pick
+from openfiqh import __version__
+from openfiqh.core import compare
+from openfiqh.core.data import SCHOOL_IDS, Data, Topic, checked, cite, pick
 
 WORDS = {
     "school": {"en": "School", "tr": "Mezhep", "ar": "المذهب"},
@@ -30,10 +30,10 @@ WORDS = {
              "tr": "Dört mezhebin aynı görüşte olduğu yerde bu, dört mezhebin ittifakıdır — icmâ değildir; icmâ "
                    "yalnızca bir kaynak onu iddia ediyorsa anılır.",
              "ar": "اتفاق المذاهب الأربعة ليس إجماعًا؛ لا يُذكر الإجماع إلا حيث حكاه مصدر."},
-    "footer": {"en": "From fiqhboard {v}. For learning, not fatwa: for your own situation, ask a qualified scholar.",
-               "tr": "fiqhboard {v} ile hazırlandı. Öğrenmek içindir, fetva değildir: kendi durumunuz için ehil bir "
+    "footer": {"en": "From openfiqh {v}. For learning, not fatwa: for your own situation, ask a qualified scholar.",
+               "tr": "openfiqh {v} ile hazırlandı. Öğrenmek içindir, fetva değildir: kendi durumunuz için ehil bir "
                      "âlime danışın.",
-               "ar": "من fiqhboard {v}. للتعلم لا للفتوى: اسأل عالمًا مؤهلًا عن حالتك."},
+               "ar": "من openfiqh {v}. للتعلم لا للفتوى: اسأل عالمًا مؤهلًا عن حالتك."},
 }
 
 

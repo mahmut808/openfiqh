@@ -24,12 +24,12 @@ classifiers = [
 
 
 [project.urls]
-Homepage = "https://github.com"
-Repository = "https://github.com"
-Issues = "https://github.com"
+Homepage = "https://github.com/mahmut808/openfiqh"
+Repository = "https://github.com/mahmut808/openfiqh"
+Issues = "https://github.com/mahmut808/openfiqh/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
 
 [tool.setuptools.package-data]
-openfiqh = ["data/*.json", "data/**/*.json", "core/*.py"]
+openfiqh = ["data/*.json", "data/**/*.json", "assets/i18n/*.json"]

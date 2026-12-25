@@ -144,24 +144,30 @@ class OpenFiqh:
             return {"id": evidence_id, "found": False}
         return {
             "id": evidence_id,
-            "type": ev.get("type"),
+            "type": ev.get("kind"),
             "ref": self._t(ev.get("ref")),
-            "arabic": ev.get("arabic"),
+            "arabic": ev.get("ar"),
             "translation": self._t(ev.get("text")),
         }
 
     def get_term(self, term_key: str, school: str = "general") -> Dict[str, Any]:
         """Bir fıkıh teriminin genel veya belirli bir mezhepteki özel tanımını getirir."""
-        terms_data = self._load_json(f"terms/{school}.json")
-        term = terms_data.get(term_key)
+        if school not in ("general", "hanafi", "maliki", "shafii", "hanbali"):
+            raise ValueError("Desteklenen sözlükler: general, hanafi, maliki, shafii, hanbali")
+        general = {t["id"]: t for t in self._load_json("terms/general.json") or []}
+        if school == "general":
+            term = general.get(term_key)
+        else:
+            raw = self._load_json(f"terms/{school}.json")
+            term = next((t for t in raw.get("terms", []) if t["id"] == term_key), None)
         if not term:
             return {"term": term_key, "school": school, "found": False}
         return {
             "term": term_key,
             "school": school,
-            "arabic": term.get("arabic"),
-            "transliteration": term.get("transliteration"),
-            "definition": self._t(term.get("definition")),
+            "arabic": general.get(term_key, {}).get("ar"),
+            "transliteration": general.get(term_key, {}).get("latin"),
+            "definition": self._t(term.get("def")),
         }
 
     def search(self, query: str) -> List[Dict[str, Any]]:

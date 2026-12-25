@@ -5,7 +5,7 @@
 
 from collections import Counter
 
-from fiqhboard.core.data import SCHOOL_IDS, Question
+from openfiqh.core.data import SCHOOL_IDS, Question
 
 AGREE, DIFFER = "agree", "differ"
 

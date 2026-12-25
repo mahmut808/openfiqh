@@ -14,7 +14,7 @@ import datetime
 import json
 from dataclasses import dataclass
 
-from fiqhboard import config
+from openfiqh import config
 
 
 @dataclass(frozen=True)
@@ -162,7 +162,7 @@ def export_to(path) -> int:
     from pathlib import Path
 
     data = _read(strict=True)
-    config.write_json(Path(path), {"format": 1, "app": "fiqhboard", "items": data})
+    config.write_json(Path(path), {"format": 1, "app": "openfiqh", "items": data})
     return len(data)
 
 

@@ -15,8 +15,6 @@ import shutil
 import subprocess
 import urllib.request
 
-from fiqhboard import __version__
-
 PACKAGE = "fiqhboard"
 NPM_LATEST = f"https://registry.npmjs.org/{PACKAGE}/latest"
 CHANGELOG = "https://raw.githubusercontent.com/bayramkotan/fiqhboard/main/CHANGELOG.md"
@@ -79,7 +77,7 @@ def whats_new(since: str, timeout: float = 5.0, limit: int = 6) -> list[tuple[st
 def check() -> dict:
     """{"pypi": {"installed", "latest", "behind"}, "npm": {...}, "news": [(version, text)]} — a channel whose
     "installed" is None is not installed here (npm), and a "latest" of None could not be reached."""
-    from fiqhboard import doctor
+    from fiqhboard import __version__, doctor
 
     pypi_latest = doctor.latest_on_pypi()
     npm_have = npm_installed()

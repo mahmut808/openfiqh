@@ -16,7 +16,7 @@ make_up (make up what was missed), repeat (pray again), none (nothing to do).
 
 from dataclasses import dataclass, field
 
-from fiqhboard.core.data import pick
+from openfiqh.core.data import pick
 
 KINDS = ("before", "after", "make_up", "repeat", "none")
 KIND_WORDS = {

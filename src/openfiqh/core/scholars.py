@@ -61,7 +61,7 @@ class Scholars:
 
     def find(self, words: str, lang: str = "en") -> list[str]:
         """People whose name (any language) contains the words, folded the core's way."""
-        from fiqhboard.core.normalize import normalize as fold
+        from openfiqh.core.normalize import normalize as fold
         q = fold(words)
         if not q:
             return []

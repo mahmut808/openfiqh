@@ -35,6 +35,7 @@ REMOTES = ("https://raw.githubusercontent.com/kotan-tech/fiqhboard-data/main/", 
 REFRESH_SECONDS = 24 * 3600
 TIMEOUT = 15
 STATE = "data-sync.json"
+FORMAT_VERSION = "0.0.14"  # the fiqhboard release this core comes from
 REQUIRES = "0.0.7"             # the oldest fiqhboard that reads this format of the data (with the manifest)
 
 
@@ -50,13 +51,13 @@ class Result:
 # ---------------------------------------------------------------- where
 def folder() -> Path:
     """The downloaded data: <data folder>/data."""
-    from fiqhboard import config
+    from openfiqh import config
 
     return config.data_dir() / "data"
 
 
 def _state_path() -> Path:
-    from fiqhboard import config
+    from openfiqh import config
 
     return config.data_dir() / STATE
 
@@ -69,7 +70,7 @@ def state() -> dict:
 
 
 def _save_state(**values) -> None:
-    from fiqhboard import config
+    from openfiqh import config
 
     data = state() | values
     config.write_json(_state_path(), data)
@@ -127,9 +128,9 @@ def build_manifest(root: Path, requires: str, built: str | None = None) -> dict:
 
 # ---------------------------------------------------------------- the network
 def _get(url: str) -> bytes:
-    from fiqhboard import __version__
+    from openfiqh import __version__
 
-    req = urllib.request.Request(url, headers={"User-Agent": f"fiqhboard/{__version__}"})
+    req = urllib.request.Request(url, headers={"User-Agent": f"openfiqh/{__version__}"})
     with urllib.request.urlopen(req, timeout=TIMEOUT) as r:     # noqa: S310 — https URLs from REMOTES only
         return r.read()
 
@@ -156,15 +157,14 @@ def remote_manifest() -> tuple[str, dict] | None:
 # ---------------------------------------------------------------- the update
 def update(force: bool = False, progress=None) -> Result:
     """Bring the downloaded data up to date. progress(done, total) is called as files arrive."""
-    from fiqhboard import __version__
-    from fiqhboard.core.validate import validate
+    from openfiqh.core.validate import validate
 
     found = remote_manifest()
     if not found:
         _save_state(checked=time.time())
         return Result("offline", message="the data could not be reached")
     base, manifest = found
-    if _version(manifest.get("requires", "0")) > _version(__version__):
+    if _version(manifest.get("requires", "0")) > _version(FORMAT_VERSION):
         _save_state(checked=time.time())
         return Result("newer-app", source=base, built=manifest.get("built"),
                       message=f"this data needs fiqhboard {manifest['requires']} or newer")
@@ -214,7 +214,7 @@ def update(force: bool = False, progress=None) -> Result:
     stage.rename(current)
     shutil.rmtree(old, ignore_errors=True)
     _save_state(checked=time.time(), source=base, built=manifest.get("built"))
-    from fiqhboard.core import data as _data
+    from openfiqh.core import data as _data
 
     _data._load.cache_clear()
     return Result("updated", changed=len(todo), source=base, built=manifest.get("built"))
