@@ -1,0 +1,694 @@
+{
+ "id": "wudu.nullifiers",
+ "path": {
+  "en": [
+   "Purity",
+   "Wudu"
+  ],
+  "tr": [
+   "Taharet",
+   "Abdest"
+  ],
+  "ar": [
+   "الطهارة",
+   "الوضوء"
+  ]
+ },
+ "title": {
+  "en": "What nullifies wudu",
+  "tr": "Abdesti bozanlar",
+  "ar": "نواقض الوضوء"
+ },
+ "lead": {
+  "en": "All four schools agree that what leaves the two private passages nullifies wudu. These rows are where they part.",
+  "tr": "Dört mezhep de iki yoldan çıkanın abdesti bozduğunda birleşir. Bu satırlar ayrıldıkları yerlerdir.",
+  "ar": "اتفقت المذاهب الأربعة على أن الخارج من السبيلين ينقض الوضوء، وهذه مواضع خلافها."
+ },
+ "questions": [
+  {
+   "id": "passages",
+   "text": {
+    "en": "Does what leaves the front or back passage nullify wudu?",
+    "tr": "Ön veya arka yoldan çıkan şey abdesti bozar mı?",
+    "ar": "هل ينقض الوضوءَ الخارجُ من السبيلين؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "does not nullify",
+      "tr": "bozmaz",
+      "ar": "لا ينقض"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "nullifies",
+      "tr": "bozar",
+      "ar": "ينقض"
+     }
+    }
+   ],
+   "terms": [
+    "naqid"
+   ],
+   "evidence": [
+    "quran:5:6"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 11,
+       "quote": "والمعاني الناقضة للوضوء: كل ما خرج من السبيلين"
+      }
+     ]
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 21,
+       "quote": "نقض الوضوء بحدث وهو الخارج المعتاد في الصحة … من مخرجيه"
+      }
+     ]
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 10,
+       "quote": "هي أربعة: أحدها: خروج شيء من قبله أو دبره"
+      }
+     ]
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 16,
+       "quote": "باب نواقض الوضوء هي سبعة: الخارج من السبيلين"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sleep",
+   "text": {
+    "en": "Does deep sleep, lying on one's side, nullify wudu?",
+    "tr": "Yan yatarak derin uyumak abdesti bozar mı?",
+    "ar": "هل ينقض الوضوءَ النومُ المستغرق مضطجعًا؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "does not nullify",
+      "tr": "bozmaz",
+      "ar": "لا ينقض"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "nullifies",
+      "tr": "bozar",
+      "ar": "ينقض"
+     }
+    }
+   ],
+   "terms": [
+    "naqid"
+   ],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 11,
+       "quote": "والمعاني الناقضة للوضوء … والنوم مضطجعا أو متكئا أو مستندا إلى شيء لو أزيل عنه لسقط"
+      }
+     ]
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 21,
+       "quote": "وبسببه وهو زوال عقل وإن بنوم ثقل ولو قصر لاخف وندب إن طال"
+      }
+     ]
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "status": "reviewed",
+     "note": {
+      "en": "Sleep breaks wudu unless one sits firmly seated on the ground.",
+      "tr": "Oturağı yere sağlam yerleşmiş olarak oturan hariç uyku abdesti bozar.",
+      "ar": "ينقض النوم إلا نوم ممكِّنٍ مقعدَه من الأرض."
+     },
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 10,
+       "quote": "الثاني: زوال العقل إلا نوم ممكن مقعده"
+      }
+     ]
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 16,
+       "quote": "باب نواقض الوضوء … وزوال العقل إلا النوم اليسير جالسا أو قائما"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "touch_woman",
+   "text": {
+    "en": "Does a man touching a woman who is not a close relative (skin on skin) nullify wudu?",
+    "tr": "Erkeğin mahremi olmayan bir kadına (ten tene) dokunması abdesti bozar mı?",
+    "ar": "هل ينقض الوضوءَ لمسُ الرجل المرأةَ الأجنبية بلا حائل؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "does not nullify",
+      "tr": "bozmaz",
+      "ar": "لا ينقض"
+     }
+    },
+    {
+     "id": "desire",
+     "label": {
+      "en": "nullifies with desire",
+      "tr": "şehvetle bozar",
+      "ar": "ينقض بشهوة"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "nullifies",
+      "tr": "bozar",
+      "ar": "ينقض"
+     }
+    }
+   ],
+   "terms": [
+    "naqid"
+   ],
+   "evidence": [
+    "quran:4:43"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 1,
+       "page": 147,
+       "quote": "(لا) ينقضه (مس ذكر) لكن يغسل يده ندبا (وامرأة) وأمرد، لكن يندب للخروج من الخلاف"
+      }
+     ]
+    },
+    "maliki": {
+     "answer": "desire",
+     "term": null,
+     "basis": "mashhur",
+     "status": "reviewed",
+     "note": {
+      "en": "When pleasure is intended or felt.",
+      "tr": "Lezzet kastedilir ya da duyulursa.",
+      "ar": "إن قصد اللذة أو وجدها."
+     },
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 21,
+       "quote": "ولمس يلتذ صاحبه به عادة ولو لظفر أو شعر أو حائل وأول بالخفيف وبالإطلاق إن قصد لذة أو وجدها"
+      }
+     ]
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 10,
+       "quote": "الثالث: التقاء بشرتي الرجل والمرأة إلا محرما في الأظهر"
+      }
+     ]
+    },
+    "hanbali": {
+     "answer": "desire",
+     "term": null,
+     "basis": "madhhab",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 16,
+       "quote": "باب نواقض الوضوء … ولمس الذكر بيده ولمس امرأة بشهوة"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "blood",
+   "text": {
+    "en": "Does blood flowing from a wound nullify wudu?",
+    "tr": "Yaradan akan kan abdesti bozar mı?",
+    "ar": "هل ينقض الوضوءَ الدمُ السائل من جرح؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "does not nullify",
+      "tr": "bozmaz",
+      "ar": "لا ينقض"
+     }
+    },
+    {
+     "id": "flows",
+     "label": {
+      "en": "nullifies if it flows",
+      "tr": "akarsa bozar",
+      "ar": "ينقض إن سال"
+     }
+    },
+    {
+     "id": "much",
+     "label": {
+      "en": "nullifies if excessive",
+      "tr": "çoksa bozar",
+      "ar": "ينقض إن فحش"
+     }
+    }
+   ],
+   "terms": [
+    "naqid"
+   ],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "flows",
+     "term": null,
+     "basis": "mufta_bihi",
+     "status": "reviewed",
+     "note": {
+      "en": "When it flows beyond the place it came out of.",
+      "tr": "Çıktığı yerden taşıp akarsa.",
+      "ar": "إذا سال إلى موضع يلحقه حكم التطهير."
+     },
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 11,
+       "quote": "والمعاني الناقضة للوضوء … والدم والقيح والصديد إذا خرج من البدن فتجاوز إلى موضع يلحقه حكم التطهير"
+      }
+     ]
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 22,
+       "quote": "لا بمس دبر أو أنثيين أو فرج صغيرة وقيء وأكل لحم جزور وذبح وحجامة وصد وقهقهة بصلاة"
+      }
+     ],
+     "note": {
+      "en": "Cupping and bloodletting do not break it.",
+      "tr": "Hacamat ve kan aldırmak abdesti bozmaz.",
+      "ar": "لا ينقض بالحجامة والفصد."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "tuhfa",
+       "vol": 1,
+       "page": 128,
+       "quote": "(هي أربعة) لا غير والحصر فيها تعبدي، وإن كان كل منها معقول المعنى فمن ثم لم يقس عليها نوع آخر، وإن قيس على جزئياتها ولم ينقض ما عداها … وخروج نحو قيء ودم"
+      }
+     ]
+    },
+    "hanbali": {
+     "answer": "much",
+     "term": null,
+     "basis": "madhhab",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 16,
+       "quote": "باب نواقض الوضوء … والخارج النجس من غيرهما إذا فحش"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "laugh",
+   "text": {
+    "en": "Does laughing aloud during prayer nullify wudu?",
+    "tr": "Namazda kahkahayla gülmek abdesti bozar mı?",
+    "ar": "هل تنقض القهقهةُ في الصلاة الوضوءَ؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "does not nullify",
+      "tr": "bozmaz",
+      "ar": "لا ينقض"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "nullifies",
+      "tr": "bozar",
+      "ar": "ينقض"
+     }
+    }
+   ],
+   "terms": [
+    "naqid"
+   ],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "status": "reviewed",
+     "note": {
+      "en": "In a prayer with bowing and prostration.",
+      "tr": "Rükû ve secdesi olan namazda.",
+      "ar": "في كل صلاة ذات ركوع وسجود."
+     },
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 11,
+       "quote": "والمعاني الناقضة للوضوء … والقهقهة في كل صلاة ذات ركوع وسجود"
+      }
+     ]
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "status": "reviewed",
+     "note": {
+      "en": "Not even in the prayer.",
+      "tr": "Namazda bile bozmaz.",
+      "ar": "ولو في الصلاة."
+     },
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 22,
+       "quote": "لا بمس دبر أو أنثيين أو فرج صغيرة وقيء وأكل لحم جزور وذبح وحجامة وصد وقهقهة بصلاة"
+      }
+     ]
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "tuhfa",
+       "vol": 1,
+       "page": 128,
+       "quote": "(هي أربعة) لا غير والحصر فيها تعبدي، وإن كان كل منها معقول المعنى فمن ثم لم يقس عليها نوع آخر، وإن قيس على جزئياتها ولم ينقض ما عداها … وقهقهة مصل"
+      }
+     ]
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 131,
+       "quote": "(ولا) نقض (بقهقهة) ولو في صلاة، وهي أن يضحك حتى يحصل من ضحكه حرفان ذكره ابن عقيل"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "touch_private",
+   "text": {
+    "en": "Does touching one's private part with the hand nullify wudu?",
+    "tr": "Elle tenasül uzvuna dokunmak abdesti bozar mı?",
+    "ar": "هل ينقض الوضوءَ مسُّ الذكر باليد؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "does not nullify",
+      "tr": "bozmaz",
+      "ar": "لا ينقض"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "nullifies",
+      "tr": "bozar",
+      "ar": "ينقض"
+     }
+    }
+   ],
+   "terms": [
+    "naqid"
+   ],
+   "evidence": [
+    "abudawud:181",
+    "abudawud:182"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 1,
+       "page": 147,
+       "quote": "(لا) ينقضه (مس ذكر) لكن يغسل يده ندبا"
+      }
+     ]
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "status": "reviewed",
+     "note": {
+      "en": "With the inside or the side of the palm or of a finger.",
+      "tr": "Avucun ya da parmağın içiyle veya yanıyla.",
+      "ar": "ببطن الكف أو الأصبع أو جنبهما."
+     },
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 22,
+       "quote": "ومطلق مس ذكره المتصل ولو خنثى مشكلا ببطن أو جنب لكف أو أصبع"
+      }
+     ]
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "status": "reviewed",
+     "note": {
+      "en": "With the inside of the palm.",
+      "tr": "Avuç içiyle.",
+      "ar": "ببطن الكف."
+     },
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 10,
+       "quote": "الرابع: مس قبل الآدمي ببطن الكف"
+      }
+     ]
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 16,
+       "quote": "باب نواقض الوضوء … ولمس الذكر بيده"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "camel",
+   "text": {
+    "en": "Does eating camel meat nullify wudu?",
+    "tr": "Deve eti yemek abdesti bozar mı?",
+    "ar": "هل ينقض أكلُ لحم الإبل الوضوءَ؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "does not nullify",
+      "tr": "bozmaz",
+      "ar": "لا ينقض"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "nullifies",
+      "tr": "bozar",
+      "ar": "ينقض"
+     }
+    }
+   ],
+   "terms": [
+    "naqid"
+   ],
+   "evidence": [
+    "muslim:360"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 1,
+       "page": 89,
+       "quote": "ومندوب في نيف وثلاثين موضعا ذكرتها في الخزائن: منها بعد كذب وغيبة وقهقهة وشعر وأكل جزور"
+      }
+     ]
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 22,
+       "quote": "لا بمس دبر أو أنثيين أو فرج صغيرة وقيء وأكل لحم جزور"
+      }
+     ]
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "status": "reviewed",
+     "note": {
+      "en": "Not a nullifier: the four causes are fixed. Ibn Ḥajar records the objection that two sound hadiths say otherwise, and the school's reply.",
+      "tr": "Bozmaz: dört sebep sınırlıdır. İbn Hacer, aksini söyleyen iki sahih hadisle yapılan itirazı ve mezhebin cevabını kaydeder.",
+      "ar": "لا ينقض؛ فالأسباب أربعة لا غير، وذكر ابن حجر الاعتراض بحديثين صحيحين وجواب المذهب عنه."
+     },
+     "sources": [
+      {
+       "work": "tuhfa",
+       "vol": 1,
+       "page": 128,
+       "quote": "(هي أربعة) لا غير والحصر فيها تعبدي، وإن كان كل منها معقول المعنى فمن ثم لم يقس عليها نوع آخر، وإن قيس على جزئياتها ولم ينقض ما عداها؛ لأنه لم يثبت فيه شيء كأكل لحم جزور على ما قالوه وتوزعوا بأن فيه حديثين صحيحين ليس عنهما جواب شاف"
+      }
+     ]
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 16,
+       "quote": "باب نواقض الوضوء … والردة عن الإسلام وأكل لحم الإبل"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

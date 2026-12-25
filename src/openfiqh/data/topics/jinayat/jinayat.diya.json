@@ -1,0 +1,254 @@
+{
+ "id": "jinayat.diya",
+ "path": {
+  "en": [
+   "Crimes",
+   "Blood-money"
+  ],
+  "tr": [
+   "Cinâyât",
+   "Diyet"
+  ],
+  "ar": [
+   "الجنايات",
+   "الديات"
+  ]
+ },
+ "title": {
+  "en": "Blood-money: a non-Muslim under protection, and its sum in silver",
+  "tr": "Diyet: koruma altındaki gayrimüslim ve gümüşle miktarı",
+  "ar": "الدية: دية الذمي، ومقدارها من الورق"
+ },
+ "lead": {
+  "en": "All four set a free Muslim man's blood-money at a hundred camels and a woman's at half. They differ on a Jew's or Christian's under protection — equal, half, or a third — and on its sum when paid in silver.",
+  "tr": "Dördü de hür Müslüman erkeğin diyetini yüz deve, kadınınkini yarısı olarak belirler. Koruma altındaki Yahudi ya da Hristiyan'ın diyetinde — eşit, yarı ya da üçte bir — ve gümüşle ödendiğinde miktarında ayrılırlar.",
+  "ar": "يجعل الأربعة دية الحر المسلم مائة من الإبل والمرأة على النصف، ويختلفون في دية الذمي: كاملة أو نصف أو ثلث، وفي مقدارها من الورق."
+ },
+ "questions": [
+  {
+   "id": "dhimmi",
+   "text": {
+    "en": "What is the blood-money of a Jew or Christian under protection?",
+    "tr": "Koruma altındaki bir Yahudi ya da Hristiyan'ın diyeti nedir?",
+    "ar": "ما دية الكتابي الذمي؟"
+   },
+   "answers": [
+    {
+     "id": "equal",
+     "label": {
+      "en": "the same as a Muslim's",
+      "tr": "Müslümanınki kadar",
+      "ar": "كدية المسلم"
+     }
+    },
+    {
+     "id": "half",
+     "label": {
+      "en": "half a Muslim's",
+      "tr": "Müslümanınkinin yarısı",
+      "ar": "نصف دية المسلم"
+     }
+    },
+    {
+     "id": "third",
+     "label": {
+      "en": "a third of a Muslim's",
+      "tr": "Müslümanınkinin üçte biri",
+      "ar": "ثلث دية المسلم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:4:92"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "equal",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 187,
+       "quote": "ودية المسلم والذمي سواء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The Muslim's and the dhimmī's blood-money are the same.",
+      "tr": "Müslümanın ve zimmînin diyeti aynıdır.",
+      "ar": "دية المسلم والذمي سواء."
+     }
+    },
+    "maliki": {
+     "answer": "half",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 232,
+       "quote": "والكتابي والمعاهد: نصف ديته والمجوسي والمرتد: ثلث خمس"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The scripturist and the one under treaty: half; the Magian and the apostate: a third of a fifth.",
+      "tr": "Kitap ehli ve antlaşmalı: yarı; Mecûsî ve mürted: beşte birin üçte biri.",
+      "ar": "الكتابي والمعاهد نصف ديته."
+     }
+    },
+    "shafii": {
+     "answer": "third",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 279,
+       "quote": "ويهودي ونصراني ثلث مسلم ومجوسي ثلثا عشر مسلم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A Jew or Christian a third of a Muslim's; a Magian two-thirds of a tenth.",
+      "tr": "Yahudi ya da Hristiyan Müslümanınkinin üçte biri; Mecûsî onda birin üçte ikisi.",
+      "ar": "اليهودي والنصراني ثلث المسلم."
+     }
+    },
+    "hanbali": {
+     "answer": "half",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 131,
+       "quote": "ودية الكتابي نصف دية المسلم ونساؤهم على النصف من ذلك"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Half a Muslim's; their women half of that.",
+      "tr": "Müslümanınkinin yarısı; kadınlarınınki onun yarısı.",
+      "ar": "نصف دية المسلم ونساؤهم على النصف."
+     }
+    }
+   }
+  },
+  {
+   "id": "silver",
+   "text": {
+    "en": "When blood-money is paid in silver, how much is it?",
+    "tr": "Diyet gümüşle ödenirse ne kadardır?",
+    "ar": "كم الدية من الورق؟"
+   },
+   "answers": [
+    {
+     "id": "ten_thousand",
+     "label": {
+      "en": "ten thousand dirhams",
+      "tr": "on bin dirhem",
+      "ar": "عشرة آلاف درهم"
+     }
+    },
+    {
+     "id": "twelve_thousand",
+     "label": {
+      "en": "twelve thousand dirhams",
+      "tr": "on iki bin dirhem",
+      "ar": "اثنا عشر ألف درهم"
+     }
+    },
+    {
+     "id": "camels_value",
+     "label": {
+      "en": "the value of the hundred camels",
+      "tr": "yüz devenin değeri",
+      "ar": "قيمة الإبل"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:4:92"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "ten_thousand",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 4,
+       "page": 461,
+       "quote": "قال: ومن العين ألف دينار ومن الورق عشرة آلاف درهم وقال الشافعي: من الورق اثنا عشر ألفا لما روى ابن عباس رضي الله عنهما أن النبي عليه الصلاة والسلام قضى بذلك. ولنا ما روي عن عمر رضي الله عنه أن النبي عليه الصلاة والسلام قضى بالدية في قتيل بعشرة آلاف درهم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "In gold a thousand dinars, in silver ten thousand dirhams, by ʿUmar's report that the Prophet ﷺ judged ten thousand for a man killed; al-Shāfiʿī says twelve thousand.",
+      "tr": "Altından bin dinar, gümüşten on bin dirhem; Hz. Ömer'in, Peygamber'in ﷺ bir maktul için on bin hükmettiği rivayetiyle; Şâfiî on iki bin der.",
+      "ar": "من العين ألف دينار ومن الورق عشرة آلاف درهم."
+     }
+    },
+    "maliki": {
+     "answer": "twelve_thousand",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 232,
+       "quote": "وعلى الشامي والمصري والمغربي ألف دينار وعلى العراقي: اثنا عشر ألف درهم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "On the people of Syria, Egypt and the West a thousand dinars; on the Iraqi, twelve thousand dirhams.",
+      "tr": "Şam, Mısır ve Mağrib halkına bin dinar; Iraklıya on iki bin dirhem.",
+      "ar": "على الشامي والمصري والمغربي ألف دينار وعلى العراقي اثنا عشر ألف درهم."
+     }
+    },
+    "shafii": {
+     "answer": "camels_value",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 279,
+       "quote": "ولو عدمت فالقديم ألف دينار أو اثنا عشر ألف درهم والجديد قيمتها بنقد بلده"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If camels are lacking: in the old school a thousand dinars or twelve thousand dirhams; in the new, their value in the money of the land.",
+      "tr": "Deve bulunmazsa: eski mezhepte bin dinar ya da on iki bin dirhem; yenisinde, ülkenin parasıyla develerin değeri.",
+      "ar": "الجديد قيمتها بنقد بلده."
+     }
+    },
+    "hanbali": {
+     "answer": "twelve_thousand",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 131,
+       "quote": "دية الحر المسلم ألف مثقال من الذهب أو اثنا عشر ألف درهم أو مائة من الإبل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The blood-money of a free Muslim is a thousand mithqāls of gold, or twelve thousand dirhams, or a hundred camels.",
+      "tr": "Hür Müslümanın diyeti bin miskal altın ya da on iki bin dirhem ya da yüz devedir.",
+      "ar": "دية الحر المسلم ألف مثقال ذهبًا أو اثنا عشر ألف درهم أو مائة من الإبل."
+     }
+    }
+   }
+  }
+ ]
+}

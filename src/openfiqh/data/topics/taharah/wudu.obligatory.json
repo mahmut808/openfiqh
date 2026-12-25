@@ -1,0 +1,960 @@
+{
+ "id": "wudu.obligatory",
+ "path": {
+  "en": [
+   "Purity",
+   "Wudu"
+  ],
+  "tr": [
+   "Taharet",
+   "Abdest"
+  ],
+  "ar": [
+   "الطهارة",
+   "الوضوء"
+  ]
+ },
+ "title": {
+  "en": "The obligatory acts of wuḍūʾ, the basmala, and washing the hands on waking",
+  "tr": "Abdestin farzları, besmele ve uyanınca elleri yıkamak",
+  "ar": "فرائض الوضوء، والتسمية، وغسل اليدين من نوم الليل"
+ },
+ "lead": {
+  "en": "Which acts, left out, leave the wuḍūʾ invalid? The verse names four limbs; the schools differ on what else belongs to wuḍūʾ and in what words — and the Hanbalis alone make the basmala, and washing the hands on waking from a night's sleep, obligatory.",
+  "tr": "Hangi fiiller terk edilirse abdest geçersiz olur? Ayet dört uzvu sayar; mezhepler başka nelerin abdeste ait olduğunda ve bunu hangi terimle söylediklerinde ayrılır — besmeleyi ve gece uykusundan uyanınca elleri yıkamayı vacip sayan yalnız Hanbelîlerdir.",
+  "ar": "ما الذي لا يصح الوضوء بتركه؟ ذكرت الآية أربعة أعضاء، واختلفت المذاهب فيما سواها وفي اصطلاحها، وانفرد الحنابلة بإيجاب التسمية وغسل اليدين من نوم الليل."
+ },
+ "questions": [
+  {
+   "id": "face",
+   "text": {
+    "en": "Is wudu valid if the face is not washed?",
+    "tr": "Yüz yıkanmazsa abdest geçerli midir?",
+    "ar": "هل يصح الوضوء بلا غسل الوجه؟"
+   },
+   "answers": [
+    {
+     "id": "valid",
+     "label": {
+      "en": "valid",
+      "tr": "geçerli",
+      "ar": "يصح"
+     }
+    },
+    {
+     "id": "invalid",
+     "label": {
+      "en": "invalid",
+      "tr": "geçersiz",
+      "ar": "لا يصح"
+     }
+    }
+   ],
+   "terms": [
+    "fard"
+   ],
+   "evidence": [
+    "quran:5:6"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "invalid",
+     "term": "fard",
+     "basis": "mufta_bihi",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 11,
+       "quote": "ففرض الطهارة: غسل الأعضاء الثلاثة ومسح الرأس والمرفقان والكعبان يدخلان في الغسل"
+      }
+     ]
+    },
+    "maliki": {
+     "answer": "invalid",
+     "term": "fard",
+     "basis": "mashhur",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 18,
+       "quote": "فرائض الوضوء غسل ما بين الأذنينومنابت شعر الرأس المعتاد والذقن وظاهر اللحية"
+      }
+     ]
+    },
+    "shafii": {
+     "answer": "invalid",
+     "term": "fard",
+     "basis": "asahh",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 12,
+       "quote": "الثاني: غسل وجهه وهو ما بين منابت رأسه غالبا ومنتهى لحييه وما بين أذنيه"
+      }
+     ]
+    },
+    "hanbali": {
+     "answer": "invalid",
+     "term": "fard",
+     "basis": "madhhab",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 16,
+       "quote": "والواجب من ذلك النية والغسل مرة مرة ما خلا الكفين ومسح الرأس كله وترتيب الوضوء على ما ذكرنا وأن لا يؤخر غسل عضو حتى ينشف ما قبله"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "niyya",
+   "text": {
+    "en": "Is wudu valid without an intention?",
+    "tr": "Niyetsiz alınan abdest geçerli midir?",
+    "ar": "هل يصح الوضوء بلا نية؟"
+   },
+   "answers": [
+    {
+     "id": "valid",
+     "label": {
+      "en": "valid",
+      "tr": "geçerli",
+      "ar": "يصح"
+     }
+    },
+    {
+     "id": "invalid",
+     "label": {
+      "en": "invalid",
+      "tr": "geçersiz",
+      "ar": "لا يصح"
+     }
+    }
+   ],
+   "terms": [
+    "niyya",
+    "sunna",
+    "fard",
+    "shart"
+   ],
+   "evidence": [
+    "bukhari:1",
+    "quran:5:6"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "valid",
+     "term": "sunna",
+     "basis": "mufta_bihi",
+     "status": "reviewed",
+     "note": {
+      "en": "Intention is a sunna of wudu: wudu without it removes ritual impurity, though it is not rewarded as worship.",
+      "tr": "Niyet abdestin sünnetidir: niyetsiz abdest hadesi giderir, fakat ibadet sevabı kazandırmaz.",
+      "ar": "النية سنة في الوضوء، فيرتفع الحدث بدونها وإن لم يكن قربة."
+     },
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 16,
+       "quote": "ويستحب للمتوضئ أن ينوي الطهارة فالنية في الوضوء سنة عندنا"
+      }
+     ]
+    },
+    "maliki": {
+     "answer": "invalid",
+     "term": "fard",
+     "basis": "mashhur",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 19,
+       "quote": "ونية رفع الحدث عند وجهه أو الفرض أو استباحة ممنوع"
+      }
+     ]
+    },
+    "shafii": {
+     "answer": "invalid",
+     "term": "fard",
+     "basis": "asahh",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 12,
+       "quote": "فروضه ستة أحدها: نية رفع حدث أو استباحة مفتقر إلى طهر أو أداء فرض الوضوء"
+      }
+     ]
+    },
+    "hanbali": {
+     "answer": "invalid",
+     "term": "shart",
+     "basis": "madhhab",
+     "status": "reviewed",
+     "note": {
+      "en": "Intention is a condition (sharṭ) of purification, not one of its obligatory acts.",
+      "tr": "Niyet taharetin şartıdır, farzlarından biri değildir.",
+      "ar": "النية شرط لصحة الطهارة، لا فرض من فروضها."
+     },
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 85,
+       "quote": "(والنية شرط لطهارة الحدث) وضوءا كانت أو غسلا"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "tartib",
+   "text": {
+    "en": "Is wudu valid if the limbs are washed out of order?",
+    "tr": "Uzuvlar sırasız yıkanırsa abdest geçerli midir?",
+    "ar": "هل يصح الوضوء إذا غُسلت الأعضاء بغير ترتيب؟"
+   },
+   "answers": [
+    {
+     "id": "valid",
+     "label": {
+      "en": "valid",
+      "tr": "geçerli",
+      "ar": "يصح"
+     }
+    },
+    {
+     "id": "invalid",
+     "label": {
+      "en": "invalid",
+      "tr": "geçersiz",
+      "ar": "لا يصح"
+     }
+    }
+   ],
+   "terms": [
+    "tartib",
+    "sunna",
+    "fard"
+   ],
+   "evidence": [
+    "quran:5:6"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "valid",
+     "term": "sunna",
+     "basis": "mufta_bihi",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 16,
+       "quote": "ويرتب الوضوء فيبدأ بما بدأ الله تعالى بذكره وبالميامن فالترتيب في الوضوء سنة عندنا"
+      }
+     ]
+    },
+    "maliki": {
+     "answer": "valid",
+     "term": "sunna",
+     "basis": "mashhur",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 19,
+       "quote": "وسننه: … وترتيب فرائضه فيعاد المنكس وحده"
+      }
+     ]
+    },
+    "shafii": {
+     "answer": "invalid",
+     "term": "fard",
+     "basis": "asahh",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 12,
+       "quote": "فروضه ستة … السادس: ترتيبه هكذا"
+      }
+     ]
+    },
+    "hanbali": {
+     "answer": "invalid",
+     "term": "fard",
+     "basis": "madhhab",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 16,
+       "quote": "والواجب من ذلك النية والغسل مرة مرة ما خلا الكفين ومسح الرأس كله وترتيب الوضوء على ما ذكرنا وأن لا يؤخر غسل عضو حتى ينشف ما قبله"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "muwalat",
+   "text": {
+    "en": "Is wudu valid with a long pause between the limbs?",
+    "tr": "Uzuvlar arasında uzun ara verilirse abdest geçerli midir?",
+    "ar": "هل يصح الوضوء مع تفريق طويل بين الأعضاء؟"
+   },
+   "answers": [
+    {
+     "id": "valid",
+     "label": {
+      "en": "valid",
+      "tr": "geçerli",
+      "ar": "يصح"
+     }
+    },
+    {
+     "id": "invalid_deliberate",
+     "label": {
+      "en": "invalid if deliberate",
+      "tr": "kasıtlıysa geçersiz",
+      "ar": "لا يصح مع العمد"
+     }
+    },
+    {
+     "id": "invalid",
+     "label": {
+      "en": "invalid",
+      "tr": "geçersiz",
+      "ar": "لا يصح"
+     }
+    }
+   ],
+   "terms": [
+    "muwalat",
+    "sunna",
+    "fard",
+    "wajib"
+   ],
+   "evidence": [
+    "quran:5:6"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "valid",
+     "term": "sunna",
+     "basis": "mufta_bihi",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 1,
+       "page": 122,
+       "quote": "(والترتيب) المذكور في النص. وعند الشافعي - رضي الله عنه - فرض، وهو مطالب بالدليل (والولاء) بكسر الواو: غسل المتأخر أو مسحه قبل جفاف الأول بلا عذر"
+      }
+     ]
+    },
+    "maliki": {
+     "answer": "invalid_deliberate",
+     "term": "fard",
+     "basis": "mashhur",
+     "status": "reviewed",
+     "note": {
+      "en": "Continuity (fawr) binds one who remembers and is able, on one of the two well-known views; a long pause made on purpose voids the wudu.",
+      "tr": "Muvâlât (fevr), iki meşhur görüşten birine göre, hatırlayan ve gücü yetene farzdır; kasten uzun ara abdesti bozar.",
+      "ar": "الموالاة واجبة مع الذكر والقدرة على أحد المشهورين، فإن فرّق عمدًا وطال ابتدأ الوضوء."
+     },
+     "sources": [
+      {
+       "work": "sharh_kabir",
+       "vol": 1,
+       "page": 90,
+       "quote": "الفريضة السادسة الموالاة على أحد المشهورين وإليها أشار بقوله … وكذا لو فرق عمدا مختارا أي من غير نية رفض فيبنى ما لم يطل على التحقيق وخلافه لا يلتفت إليه فإن طال ابتدأ وضوءه لفقد الموالاة"
+      }
+     ]
+    },
+    "shafii": {
+     "answer": "valid",
+     "term": "sunna",
+     "basis": "asahh",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 13,
+       "quote": "وسننه السواك … وتقديم اليمنى وإطالة غرته وتحجيله والموالاة وأوجبها القديم"
+      }
+     ],
+     "other_views": [
+      {
+       "answer": "invalid",
+       "term": "wajib",
+       "basis": "qadim",
+       "sources": [
+        {
+         "work": "minhaj",
+         "page": 13,
+         "quote": "وسننه السواك … وتقديم اليمنى وإطالة غرته وتحجيله والموالاة وأوجبها القديم"
+        }
+       ],
+       "note": {
+        "en": "In the old school (al-qadīm), continuity is required.",
+        "tr": "Kadîm görüşte muvâlât gereklidir.",
+        "ar": "وفي القديم: تجب الموالاة."
+       }
+      }
+     ]
+    },
+    "hanbali": {
+     "answer": "invalid",
+     "term": "fard",
+     "basis": "madhhab",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 84,
+       "quote": "ولو لم تجب الموالاة لأجزأه غسل اللمعة فقط ولم ينقل عن النبي - صلى الله عليه وسلم - أنه توضأ إلا متواليا"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "mash",
+   "text": {
+    "en": "How much of the head must be wiped?",
+    "tr": "Başın ne kadarı meshedilmelidir?",
+    "ar": "ما القدر الواجب مسحه من الرأس؟"
+   },
+   "answers": [
+    {
+     "id": "part",
+     "label": {
+      "en": "any part",
+      "tr": "bir kısmı",
+      "ar": "بعضه"
+     }
+    },
+    {
+     "id": "quarter",
+     "label": {
+      "en": "a quarter",
+      "tr": "dörtte biri",
+      "ar": "ربعه"
+     }
+    },
+    {
+     "id": "whole",
+     "label": {
+      "en": "the whole head",
+      "tr": "tamamı",
+      "ar": "جميعه"
+     }
+    }
+   ],
+   "terms": [
+    "fard"
+   ],
+   "evidence": [
+    "quran:5:6"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "quarter",
+     "term": "fard",
+     "basis": "mufta_bihi",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 15,
+       "quote": "والمفروض في مسح الرأس مقدار الناصية وهو ربع الرأس"
+      }
+     ],
+     "other_views": [
+      {
+       "answer": "part",
+       "term": "fard",
+       "basis": "riwaya",
+       "sources": [
+        {
+         "work": "hidaya",
+         "vol": 1,
+         "page": 15,
+         "quote": "وفي بعض الروايات قدره بعض أصحابنا رحمهم الله تعالى بثلاث أصابع من أصابع اليد"
+        }
+       ],
+       "note": {
+        "en": "A report: the width of three fingers.",
+        "tr": "Bir rivayet: üç parmak miktarı.",
+        "ar": "وفي رواية: قدر ثلاثة أصابع."
+       }
+      }
+     ]
+    },
+    "maliki": {
+     "answer": "whole",
+     "term": "fard",
+     "basis": "mashhur",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 18,
+       "quote": "ومسح ما على الجمجمة بعظم صدغيه مع المسترخي"
+      }
+     ]
+    },
+    "shafii": {
+     "answer": "part",
+     "term": "fard",
+     "basis": "asahh",
+     "status": "reviewed",
+     "note": {
+      "en": "Whatever is called wiping, even a single hair within the bounds of the head.",
+      "tr": "Mesh denebilecek her miktar, başın sınırı içindeki tek bir kıl bile.",
+      "ar": "ما ينطلق عليه اسم المسح ولو بعض شعرة في حد الرأس."
+     },
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 12,
+       "quote": "فروضه ستة … الرابع: مسمى مسح لبشرة رأسه أو شعر في حده"
+      }
+     ]
+    },
+    "hanbali": {
+     "answer": "whole",
+     "term": "fard",
+     "basis": "madhhab",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 98,
+       "quote": "(ثم يمسح جميع ظاهر رأسه) من منابت الشعر المعتاد غالبا على ما تقدم في الوجه إلى قفاه لأنه تعالى أمر بمسح الرأس وبمسح الوجه في التيمم وهو يجب الاستيعاب فيه فكذا هنا إذ لا فرق"
+      }
+     ]
+    }
+   },
+   "ordered": true
+  },
+  {
+   "id": "dalk",
+   "text": {
+    "en": "Is wudu valid without rubbing the washed limbs?",
+    "tr": "Yıkanan uzuvlar ovulmadan abdest geçerli midir?",
+    "ar": "هل يصح الوضوء بلا دلك؟"
+   },
+   "answers": [
+    {
+     "id": "valid",
+     "label": {
+      "en": "valid",
+      "tr": "geçerli",
+      "ar": "يصح"
+     }
+    },
+    {
+     "id": "invalid",
+     "label": {
+      "en": "invalid",
+      "tr": "geçersiz",
+      "ar": "لا يصح"
+     }
+    }
+   ],
+   "terms": [
+    "dalk",
+    "sunna",
+    "fard"
+   ],
+   "evidence": [
+    "quran:5:6"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "valid",
+     "term": "sunna",
+     "basis": "mufta_bihi",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 1,
+       "page": 123,
+       "quote": "ومن السنن: الدلك، وترك الإسراف"
+      }
+     ]
+    },
+    "maliki": {
+     "answer": "invalid",
+     "term": "fard",
+     "basis": "mashhur",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "sharh_kabir",
+       "vol": 1,
+       "page": 90,
+       "quote": "( و ) الفريضة الخامسة ( الدلك ) وهو إمرار اليد على العضو ولو بعد صب الماء قبل جفافه"
+      }
+     ]
+    },
+    "shafii": {
+     "answer": "valid",
+     "term": "sunna",
+     "basis": "asahh",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "tuhfa",
+       "vol": 1,
+       "page": 240,
+       "quote": "وبقي للوضوء سنن كثيرة استوفيتها بحسب الإمكان في شرح العباب. ومن المشهور منها استقبال القبلة في جميعه والدلك، ويتأكد كالموالاة لقوة الخلاف فيهما"
+      }
+     ]
+    },
+    "hanbali": {
+     "answer": "valid",
+     "term": "sunna",
+     "basis": "madhhab",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 153,
+       "quote": "(ويدلك بدنه بيديه) ؛ لأنه أنقى، وبه يتيقن وصول الماء إلى مغابنه وجميع بدنه، وبه يخرج من الخلاف. قال في الشرح: يستحب إمرار يده على جسده في الغسل والوضوء"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "madmada",
+   "text": {
+    "en": "Is wudu valid without rinsing the mouth and the nose?",
+    "tr": "Ağza ve buruna su verilmeden abdest geçerli midir?",
+    "ar": "هل يصح الوضوء بلا مضمضة ولا استنشاق؟"
+   },
+   "answers": [
+    {
+     "id": "valid",
+     "label": {
+      "en": "valid",
+      "tr": "geçerli",
+      "ar": "يصح"
+     }
+    },
+    {
+     "id": "invalid",
+     "label": {
+      "en": "invalid",
+      "tr": "geçersiz",
+      "ar": "لا يصح"
+     }
+    }
+   ],
+   "terms": [
+    "sunna",
+    "wajib"
+   ],
+   "evidence": [
+    "quran:5:6"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "valid",
+     "term": "sunna",
+     "basis": "mufta_bihi",
+     "status": "reviewed",
+     "note": {
+      "en": "A sunna in wudu; in the ritual bath (ghusl) both are obligatory.",
+      "tr": "Abdestte sünnettir; gusülde ikisi de farzdır.",
+      "ar": "سنة في الوضوء، فرض في الغسل."
+     },
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 11,
+       "quote": "وسنن الطهارة: وغسل اليدين قبل إدخالها إذا استيقظ المتوضئ من نومه وتسمية الله تعالى في ابتداء الوضوء والسواك والمضمضة والأستنشاق"
+      }
+     ]
+    },
+    "maliki": {
+     "answer": "valid",
+     "term": "sunna",
+     "basis": "mashhur",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 19,
+       "quote": "وسننه: غسل يديه أولا ثلاثا تعبدا بمطلق ونية ولو نظيفتين أو أحدث في أثنائه مفترقتين ومضمضة واستنشاق"
+      }
+     ]
+    },
+    "shafii": {
+     "answer": "valid",
+     "term": "sunna",
+     "basis": "asahh",
+     "status": "reviewed",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 13,
+       "quote": "وسننه السواك … وغسل كفيه فإن لم يتيقن طهرهما كره غمسهما في الإناء قبل غسلهما والمضمضة والاستنشاق"
+      }
+     ]
+    },
+    "hanbali": {
+     "answer": "invalid",
+     "term": "wajib",
+     "basis": "madhhab",
+     "status": "reviewed",
+     "note": {
+      "en": "Mouth and nose are part of the face, so they are washed with it.",
+      "tr": "Ağız ve burun yüzden sayılır, onunla birlikte yıkanır.",
+      "ar": "الفم والأنف من الوجه، فيجبان بوجوب غسله."
+     },
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 96,
+       "quote": "(والفم والأنف من الوجه) لدخولهما في حده (فتجب المضمضة والاستنشاق في الطهارتين الكبرى والصغرى)"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "basmala",
+   "text": {
+    "en": "Is saying \"bismillāh\" at the start of wuḍūʾ obligatory?",
+    "tr": "Abdestin başında \"bismillâh\" demek farz mıdır?",
+    "ar": "هل تجب التسمية في الوضوء؟"
+   },
+   "answers": [
+    {
+     "id": "sunna",
+     "label": {
+      "en": "no, it is a sunna",
+      "tr": "hayır, sünnettir",
+      "ar": "لا، هي سنة"
+     }
+    },
+    {
+     "id": "merit",
+     "label": {
+      "en": "no, it is a merit (faḍīla)",
+      "tr": "hayır, fazilettir",
+      "ar": "لا، هي فضيلة"
+     }
+    },
+    {
+     "id": "wajib",
+     "label": {
+      "en": "yes, it is obligatory",
+      "tr": "evet, vaciptir",
+      "ar": "نعم، واجبة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:5:6"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "sunna",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 11,
+       "quote": "وسنن الطهارة: وغسل اليدين قبل إدخالها إذا استيقظ المتوضئ من نومه وتسمية الله تعالى في ابتداء الوضوء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among the sunnas of purification: washing the hands before putting them in the vessel on waking, and naming Allah at the start of wuḍūʾ.",
+      "tr": "Taharetin sünnetlerinden: uyanınca elleri kaba sokmadan önce yıkamak ve abdestin başında Allah'ın adını anmak.",
+      "ar": "من سنن الطهارة تسمية الله تعالى في ابتداء الوضوء."
+     }
+    },
+    "maliki": {
+     "answer": "merit",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 20,
+       "quote": "فضائله: موضع وقلة الماء بلا حد كالغسل وتيمن أعضاء وإناء إن فتح وبدء بمقدم رأسه وشفع غسله وتثليثه وهل الرجلان كذلك؟ أو المطلوب الإنقاء وهل تكره الرابعة أو تمنع خلاف وترتيب سننه أو مع فرائضه وسواك وإن بإصبع كصلاة بعدت منه وتسمية"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among the merits of wuḍūʾ: a clean place, using little water, starting on the right, … the toothstick, and the basmala.",
+      "tr": "Abdestin faziletlerinden: temiz yer, az su, sağdan başlamak, … misvak ve besmele.",
+      "ar": "من فضائل الوضوء التسمية."
+     }
+    },
+    "shafii": {
+     "answer": "sunna",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 13,
+       "quote": "وسننه السواك عرضا بكل خشن لا أصبعه في الأصح ويسن للصلاة وتغير الفم ولا يكره إلا للصائم بعد الزوال والتسمية أوله فإن ترك ففي أثنائه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among its sunnas: the toothstick, and the basmala at its start — if left out, during it.",
+      "tr": "Sünnetlerinden: misvak ve başında besmele — terk edilirse ortasında.",
+      "ar": "من سننه التسمية أوله فإن ترك ففي أثنائه."
+     }
+    },
+    "hanbali": {
+     "answer": "wajib",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 91,
+       "quote": "(ثم يقول: بسم الله لا يقوم غيرها مقامها) فلو قال بسم الرحمن أو القدوس أو نحوه لم يجزئه له لما يأتي (وهي) أي التسمية (واجبة في وضوء)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Then he says \"bismillāh\" — nothing else takes its place — and it is obligatory in wuḍūʾ, by the hadith: no wuḍūʾ for one who did not mention the name of Allah over it.",
+      "tr": "Sonra \"bismillâh\" der — başka bir söz onun yerini tutmaz — ve abdestte vaciptir; hadis: Allah'ın adını anmayanın abdesti yoktur.",
+      "ar": "ثم يقول بسم الله لا يقوم غيرها مقامها وهي واجبة في وضوء."
+     }
+    }
+   }
+  },
+  {
+   "id": "wake_hands",
+   "text": {
+    "en": "Is washing the hands three times on waking from a night's sleep, before putting them in the vessel, obligatory?",
+    "tr": "Gece uykusundan uyanınca elleri kaba sokmadan önce üç kez yıkamak farz mıdır?",
+    "ar": "هل يجب غسل اليدين ثلاثا للقائم من نوم الليل؟"
+   },
+   "answers": [
+    {
+     "id": "sunna",
+     "label": {
+      "en": "no, it is a sunna",
+      "tr": "hayır, sünnettir",
+      "ar": "لا، سنة"
+     }
+    },
+    {
+     "id": "wajib",
+     "label": {
+      "en": "yes, after a night's sleep that breaks wuḍūʾ",
+      "tr": "evet, abdesti bozan gece uykusundan sonra",
+      "ar": "نعم من نوم الليل الناقض"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:5:6"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "sunna",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 11,
+       "quote": "وسنن الطهارة: وغسل اليدين قبل إدخالها إذا استيقظ المتوضئ من نومه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among the sunnas of purification: washing the hands before putting them into the vessel when one wakes from sleep.",
+      "tr": "Taharetin sünnetlerinden: uykudan uyanınca elleri kaba sokmadan önce yıkamak.",
+      "ar": "من سنن الطهارة غسل اليدين قبل إدخالها الإناء إذا استيقظ من نومه."
+     }
+    },
+    "maliki": {
+     "answer": "sunna",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 19,
+       "quote": "سنن الوضوء وسننه: غسل يديه أولا ثلاثا تعبدا بمطلق ونية ولو نظيفتين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among the sunnas of wuḍūʾ: washing the hands first, three times, as worship, with pure water and with intention, even if they are clean.",
+      "tr": "Abdestin sünnetlerinden: önce elleri üç kez, ibadet olarak, mutlak su ve niyetle yıkamak, temiz olsalar da.",
+      "ar": "من سنن الوضوء غسل يديه أولا ثلاثا تعبدا ولو نظيفتين."
+     }
+    },
+    "shafii": {
+     "answer": "sunna",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 13,
+       "quote": "وغسل كفيه فإن لم يتيقن طهرهما كره غمسهما في الإناء قبل غسلهما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among the sunnas: washing the hands; if he is not sure they are clean, it is disliked to dip them into the vessel before washing them.",
+      "tr": "Sünnetlerden: elleri yıkamak; temizliğinden emin değilse yıkamadan kaba daldırmak mekruhtur.",
+      "ar": "وغسل كفيه فإن لم يتيقن طهرهما كره غمسهما في الإناء قبل غسلهما."
+     }
+    },
+    "hanbali": {
+     "answer": "wajib",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 92,
+       "quote": "(وهو سنة) لأنه لم يذكر في الآية (لغير قائم من نوم ليل ناقض لوضوء) أي الذي من شأنه ذلك بأن لم يكن نائما أو كان نائما بالنهار أو بالليل نوما لا ينقض الوضوء كاليسير من جالس وقائم (فإن كان) قائما (منه) أي من نوم الليل الناقض للوضوء كاليسير (ف) غسلهما ثلاثا (واجب تعبدا)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is a sunna for one who did not rise from a night's sleep that breaks wuḍūʾ; for one who did, washing them three times is owed as worship.",
+      "tr": "Abdesti bozan gece uykusundan kalkmayan için sünnettir; kalkan için onları üç kez yıkamak ibadet olarak vaciptir.",
+      "ar": "هو سنة لغير قائم من نوم ليل ناقض، فإن كان قائما منه فغسلهما ثلاثا واجب تعبدا."
+     }
+    }
+   }
+  }
+ ]
+}

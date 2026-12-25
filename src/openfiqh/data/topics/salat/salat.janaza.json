@@ -1,0 +1,556 @@
+{
+ "id": "salat.janaza",
+ "path": {
+  "en": [
+   "Prayer",
+   "The funeral prayer"
+  ],
+  "tr": [
+   "Namaz",
+   "Cenaze namazı"
+  ],
+  "ar": [
+   "الصلاة",
+   "صلاة الجنازة"
+  ]
+ },
+ "title": {
+  "en": "The funeral: the Fātiḥa, the mosque, one who is absent, the martyr, and the grave",
+  "tr": "Cenaze: Fâtiha, mescit, gâib, şehit ve kabir",
+  "ar": "الجنائز: الفاتحة، والمسجد، والغائب، والشهيد، والقبر"
+ },
+ "lead": {
+  "en": "All four pray over the dead with four takbīrs and leave the martyr of the battlefield unwashed. They differ on whether the Fātiḥa is part of the prayer, on holding it inside a mosque, on praying over someone who died in another town, on praying over the martyr, and on whether the grave is humped or flat.",
+  "tr": "Dördü de ölüye dört tekbirle namaz kılar ve savaş meydanının şehidini yıkamaz. Fâtiha'nın namazın parçası olup olmadığında, mescitte kılmakta, başka şehirde ölene namaz kılmakta, şehide namaz kılmakta ve kabrin tümsek mi düz mü olacağında ayrılırlar.",
+  "ar": "يصلى على الميت بأربع تكبيرات، واختلفوا في الفاتحة، والصلاة في المسجد، وعلى الغائب، وعلى الشهيد، وتسنيم القبر."
+ },
+ "questions": [
+  {
+   "id": "fatiha",
+   "text": {
+    "en": "Is the Fātiḥa recited in the funeral prayer?",
+    "tr": "Cenaze namazında Fâtiha okunur mu?",
+    "ar": "هل تقرأ الفاتحة في صلاة الجنازة؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no; praise of Allah after the first takbīr",
+      "tr": "hayır; ilk tekbirden sonra hamd",
+      "ar": "لا، يحمد الله بعد الأولى"
+     }
+    },
+    {
+     "id": "pillar",
+     "label": {
+      "en": "yes, it is obligatory",
+      "tr": "evet, farzdır",
+      "ar": "نعم، واجبة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:9:84"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 48,
+       "quote": "والصلاة: أن يكبر تكبيرة يحمد الله تعالى عقيبها ثم يكبر تكبيرة ويصلي على النبي صلى الله عليه وسلم ثم يكبر تكبيرة يدعو فيها لنفسه وللميت وللمسليمن ثم يكبر تكبيرة رابعة ويسلم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Praise after the first takbīr, blessing the Prophet ﷺ after the second, supplication after the third, then the fourth and the salām.",
+      "tr": "Birinci tekbirden sonra hamd, ikinciden sonra Peygamber'e ﷺ salavat, üçüncüden sonra dua, sonra dördüncü ve selâm.",
+      "ar": "يحمد الله بعد الأولى ويصلي على النبي ﷺ بعد الثانية ويدعو بعد الثالثة."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 49,
+       "quote": "وركنها النية وأربع تكبيرات وإن زاد لم ينتظر والدعاء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Its pillars are the intention, four takbīrs and supplication — no recitation.",
+      "tr": "Rükünleri niyet, dört tekbir ve duadır — kıraat yoktur.",
+      "ar": "ركنها النية وأربع تكبيرات والدعاء."
+     }
+    },
+    "shafii": {
+     "answer": "pillar",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 59,
+       "quote": "الرابع: قراءة الفاتحة بعد الأولى. قلت: تجزىء الفاتحة بعد غير الأولى"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The fourth pillar; al-Nawawī allows it after a takbīr other than the first.",
+      "tr": "Dördüncü rükündür; Nevevî ilk tekbirden başkasından sonra okunmasını da yeterli görür.",
+      "ar": "الركن الرابع، وتجزئ بعد غير الأولى."
+     }
+    },
+    "hanbali": {
+     "answer": "pillar",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 34,
+       "quote": "والواجب من ذلك التكبيرات والقراءة والصلاة على النبي صلى الله عليه وسلم وأدنى دعاء الحي للميت والسلام"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Obligatory: the takbīrs, the recitation, blessing the Prophet ﷺ, the least prayer for the dead, and the salām.",
+      "tr": "Vacip olanlar: tekbirler, kıraat, Peygamber'e ﷺ salavat, ölüye en az dua ve selâm.",
+      "ar": "الواجب التكبيرات والقراءة والصلاة على النبي ﷺ وأدنى الدعاء والسلام."
+     }
+    }
+   }
+  },
+  {
+   "id": "mosque",
+   "text": {
+    "en": "May the funeral prayer be held inside the mosque?",
+    "tr": "Cenaze namazı mescidin içinde kılınabilir mi?",
+    "ar": "هل يصلى على الجنازة في المسجد؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no; it is not done there",
+      "tr": "hayır; orada kılınmaz",
+      "ar": "لا يصلى عليها فيه"
+     }
+    },
+    {
+     "id": "disliked",
+     "label": {
+      "en": "disliked",
+      "tr": "mekruhtur",
+      "ar": "يكره"
+     }
+    },
+    {
+     "id": "allowed",
+     "label": {
+      "en": "yes, it is allowed",
+      "tr": "evet, caizdir",
+      "ar": "يجوز"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 91,
+       "quote": "ولا يصلي على ميت في مسجد جماعة لقول النبي صلى الله عليه وسلم من صلى على جنازة في المسجد فلا أجر له"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is not prayed in a congregational mosque, citing the hadith \"whoever prays over a funeral in the mosque has no reward\".",
+      "tr": "Cemaat mescidinde kılınmaz; \"Mescitte cenaze namazı kılana sevap yoktur\" hadisiyle.",
+      "ar": "لا يصلى على ميت في مسجد جماعة."
+     }
+    },
+    "maliki": {
+     "answer": "disliked",
+     "term": "makruh",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 51,
+       "quote": "وإدخاله بمسجد والصلاة عليه فيه وتكرارها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among the disliked acts: bringing the body into a mosque, praying over it there, and repeating the prayer.",
+      "tr": "Mekruhlar arasında: cenazeyi mescide sokmak, orada namazını kılmak ve namazı tekrarlamak.",
+      "ar": "يكره إدخاله بمسجد والصلاة عليه فيه."
+     }
+    },
+    "shafii": {
+     "answer": "allowed",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 62,
+       "quote": "وتجوز الصلاة عليه في المسجد ويسن جعل صفوفهم ثلاثة فأكثر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Praying over the dead in the mosque is allowed; three rows or more are recommended.",
+      "tr": "Mescitte cenaze namazı caizdir; üç ya da daha fazla saf sünnettir.",
+      "ar": "تجوز الصلاة عليه في المسجد."
+     }
+    },
+    "hanbali": {
+     "answer": "allowed",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 125,
+       "quote": "(وتباح الصلاة عليه) أي: الميت (في مسجد، إن أمن تلويثه) قال الآجري السنة أن يصلى عليه فيه، لقول عائشة «صلى النبي - صلى الله عليه وسلم - على سهل بن بيضاء في المسجد» رواه مسلم وصلى على أبي بكر وعمر، فيه رواه سعيد، ولأنها صلاة فلم تكره فيه كسائر الصلوات. (وإلا) أي: وإن لم يؤمن تلويث المسجد (حرم) أن يصلى على الميت فيه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Permitted in a mosque if soiling it is not feared — the Prophet ﷺ prayed over Suhayl ibn Bayḍāʾ in the mosque — otherwise forbidden.",
+      "tr": "Mescidi kirletmekten emin olunursa mubahtır — Peygamber ﷺ Süheyl b. Beyzâ'nın namazını mescitte kıldı — yoksa haramdır.",
+      "ar": "تباح في مسجد إن أمن تلويثه، وإلا حرم."
+     }
+    }
+   }
+  },
+  {
+   "id": "absent",
+   "text": {
+    "en": "May one pray over a dead person who is in another town?",
+    "tr": "Başka şehirde olan bir ölüye cenaze namazı kılınır mı?",
+    "ar": "هل يصلى على الغائب عن البلد؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": "shart",
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 2,
+       "page": 208,
+       "quote": "(قوله حضوره) أي كله أو أكثره كالنصف مع الرأس كما مر (قوله ووضعه) أي على الأرض، أو على الأيدي قريبا منها (قوله: وكونه هو أو أكثره أمام المصلي) المناسب ذكر قوله هو أو أكثره بعد قوله حضوره لأنه احتراز عن كونه خلفه مع أنه يوهم اشتراط محاذاته للميت أو أكثره وليس كذلك، فقد ذكر القهستاني عن التحفة أن ركنها القيام ومحاذاته إلى جزء من أجزاء الميت اه لكن فيه نظر، بل الأقرب كون المحاذاة فلا تصح على غائب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The body's presence — all or most of it — is a condition, so it is not valid over one who is absent.",
+      "tr": "Cenazenin — tamamının ya da çoğunun — hazır bulunması şarttır; bu yüzden gâibe kılınmaz.",
+      "ar": "يشترط حضوره كله أو أكثره، فلا تصح على غائب."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 52,
+       "quote": "ولا يصلى على قبر إلا أن يدفن بغيرها ولا غائب ولا تكرر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Not over a grave unless buried without it, not over one absent, and not repeated.",
+      "tr": "Namazsız gömülmedikçe kabre kılınmaz, gâibe kılınmaz, tekrarlanmaz.",
+      "ar": "لا يصلى على غائب ولا تكرر."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 60,
+       "quote": "ويصلى على الغائب عن البلد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "One prays over one absent from the town.",
+      "tr": "Şehirde olmayana namaz kılınır.",
+      "ar": "يصلى على الغائب عن البلد."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 34,
+       "quote": "وإن كان الميت غائبا عن البلد صلى عليه بالنية"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If the dead is away from the town, one prays over him by intention.",
+      "tr": "Ölü şehir dışında ise niyetle namazı kılınır.",
+      "ar": "إن كان غائبًا عن البلد صلى عليه بالنية."
+     }
+    }
+   }
+  },
+  {
+   "id": "martyr",
+   "text": {
+    "en": "Is the funeral prayer said over a martyr killed in battle?",
+    "tr": "Savaşta öldürülen şehidin cenaze namazı kılınır mı?",
+    "ar": "هل يصلى على شهيد المعركة؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes; he is not washed, but he is prayed over",
+      "tr": "evet; yıkanmaz ama namazı kılınır",
+      "ar": "نعم، لا يغسل ويصلى عليه"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no; he is neither washed nor prayed over",
+      "tr": "hayır; ne yıkanır ne namazı kılınır",
+      "ar": "لا يغسل ولا يصلى عليه"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:3:169"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 49,
+       "quote": "الشهيد: من قتله المشركون أو وجد في المعركة وبه أثر الجراحة أو قتله المسلمون ظلما ولم تجب بقتله دية فيكفن ويصلي عيه ولا يغتسل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The martyr — killed by the idolaters, or found on the battlefield with a wound, or killed unjustly by Muslims with no blood-money owed — is shrouded and prayed over, and is not washed.",
+      "tr": "Şehit — müşriklerin öldürdüğü, savaş alanında yaralı bulunan ya da Müslümanların haksız yere öldürüp diyet gerekmeyen — kefenlenir, namazı kılınır ve yıkanmaz.",
+      "ar": "الشهيد يكفن ويصلى عليه ولا يغسل."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "sharh_kabir",
+       "vol": 1,
+       "page": 425,
+       "quote": "وبنفي أحد المتلازمين وهو الغسل عن نفي الآخر وهو الصلاة وأطلق النفي من غير بيان لعين الحكم فقال ( ولا يغسل شهيد معترك )"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Washing and the prayer go together: by denying one of the pair, the washing, the text denies the other, the prayer — \"the martyr of the battlefield is not washed\".",
+      "tr": "Yıkama ile namaz birbirine bağlıdır: metin ikisinden birini, yıkamayı, nefyederek diğerini, namazı da nefyeder — \"savaş şehidi yıkanmaz\".",
+      "ar": "نفي الغسل عن الشهيد يغني عن نفي الصلاة لأنهما متلازمان."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 60,
+       "quote": "ولا يغسل الشهيد ولا يصلى عليه وهو من مات في قتال الكفار بسببه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The martyr is not washed and not prayed over: he is the one who dies in fighting the unbelievers, because of it.",
+      "tr": "Şehit yıkanmaz ve namazı kılınmaz: o, kâfirlerle savaşta, onun sebebiyle ölendir.",
+      "ar": "لا يغسل الشهيد ولا يصلى عليه."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 34,
+       "quote": "والشهيد إذا مات في المعركة لم يغسل ولم يصل عليه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The martyr who dies on the battlefield is not washed and not prayed over.",
+      "tr": "Savaş alanında ölen şehit yıkanmaz ve namazı kılınmaz.",
+      "ar": "الشهيد إذا مات في المعركة لم يغسل ولم يصل عليه."
+     }
+    }
+   }
+  },
+  {
+   "id": "grave_shape",
+   "text": {
+    "en": "Is the grave mound shaped like a hump or left flat?",
+    "tr": "Kabir toprağı tümsek mi yapılır, düz mü bırakılır?",
+    "ar": "هل يسنم القبر أم يسطح؟"
+   },
+   "answers": [
+    {
+     "id": "humped",
+     "label": {
+      "en": "humped",
+      "tr": "tümsek",
+      "ar": "يسنم"
+     }
+    },
+    {
+     "id": "flat",
+     "label": {
+      "en": "flat is better",
+      "tr": "düz olması daha evlâdır",
+      "ar": "التسطيح أولى"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "humped",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 48,
+       "quote": "ثم ينهال التراب عليه ويسنم القبر ولا يصطح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Then earth is poured over him, and the grave is humped, not flattened.",
+      "tr": "Sonra üzerine toprak dökülür, kabir tümsek yapılır, düzlenmez.",
+      "ar": "ويسنم القبر ولا يسطح."
+     }
+    },
+    "maliki": {
+     "answer": "humped",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 50,
+       "quote": "ورفع قبر: كشبر مسنما وتؤولت أيضا على كراهته فيسطح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Recommended is) raising the grave about a span, humped; it was also read as disliking that, so it is flattened.",
+      "tr": "Kabri bir karış kadar, tümsek olarak yükseltmek (müstehaptır); bunun mekruh olduğu şeklinde de yorumlanmıştır, o zaman düzlenir.",
+      "ar": "ورفع قبر كشبر مسنما."
+     }
+    },
+    "shafii": {
+     "answer": "flat",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 61,
+       "quote": "ويرفع القبر شبرا فقط والصحيح أن تسطيحه أولى من تسنيمه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The grave is raised a span only, and the sound view is that flattening it is better than humping it.",
+      "tr": "Kabir yalnız bir karış yükseltilir; sahih olan, düzlemenin tümsek yapmaktan daha evlâ olmasıdır.",
+      "ar": "والصحيح أن تسطيحه أولى من تسنيمه."
+     }
+    },
+    "hanbali": {
+     "answer": "humped",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 138,
+       "quote": "(وتسنيمه) أي: القبر (أفضل من تسطيحه) لقول سفيان التمار رأيت قبر النبي - صلى الله عليه وسلم - مسنما رواه البخاري، وعن الحسن مثله ولأن التسطيح أشبه بأبنية أهل الدنيا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Humping the grave is better than flattening it, by Sufyān al-Tammār: \"I saw the grave of the Prophet ﷺ humped\" (al-Bukhārī), and likewise from al-Ḥasan; and because flattening is more like the buildings of the people of this world.",
+      "tr": "Kabri tümsek yapmak düzlemekten daha faziletlidir; Süfyân et-Temmâr: \"Peygamber'in ﷺ kabrini tümsek gördüm\" (Buhârî), Hasan'dan da benzeri; ayrıca düzlemek dünya ehlinin binalarına daha çok benzer.",
+      "ar": "وتسنيمه أفضل من تسطيحه."
+     }
+    }
+   }
+  }
+ ]
+}

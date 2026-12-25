@@ -1,0 +1,678 @@
+{
+ "id": "salat.witr",
+ "path": {
+  "en": [
+   "Prayer",
+   "Witr and the Eids"
+  ],
+  "tr": [
+   "Namaz",
+   "Vitir ve bayramlar"
+  ],
+  "ar": [
+   "الصلاة",
+   "الوتر والعيدان"
+  ]
+ },
+ "title": {
+  "en": "The witr and the Eid prayers: how binding, how many rakʿas, the qunūt, the takbīrs and the hands",
+  "tr": "Vitir ve bayram namazları: hükümleri, rekâtları, kunut, tekbirler ve eller",
+  "ar": "الوتر والعيدان: حكمهما، وعدد الركعات، والقنوت، والتكبيرات، ورفع اليدين"
+ },
+ "lead": {
+  "en": "Between the five obligatory prayers and the ordinary voluntary ones stand the witr and the Eid prayers. Abū Ḥanīfa made the witr obligatory (wājib) while the others hold it sunna; they differ on how many rakʿas it has and when its qunūt is said; for the Eid the schools range from sunna to a communal obligation, count the extra takbīrs differently, and differ on raising the hands with them.",
+  "tr": "Beş vakit farz ile sıradan nafileler arasında vitir ve bayram namazları durur. Ebû Hanîfe vitri vacip saydı, diğerleri sünnet sayar; rekât sayısında ve kunutun ne zaman okunacağında ayrılırlar; bayram için mezhepler sünnetten farz-ı kifayeye uzanır, zâid tekbirleri farklı sayar ve onlarda elleri kaldırmakta ayrılırlar.",
+  "ar": "بين الفرائض والنوافل المطلقة يقع الوتر والعيدان: أوجب أبو حنيفة الوتر وسنّه الآخرون، واختلفوا في عدد ركعاته ووقت القنوت فيه، وفي العيدين بين السنة وفرض الكفاية، وفي عدد التكبيرات ورفع اليدين فيها."
+ },
+ "questions": [
+  {
+   "id": "witr",
+   "text": {
+    "en": "Is the witr prayer obligatory?",
+    "tr": "Vitir namazı vacip midir?",
+    "ar": "هل الوتر واجب؟"
+   },
+   "answers": [
+    {
+     "id": "wajib",
+     "label": {
+      "en": "yes, wājib",
+      "tr": "evet, vacip",
+      "ar": "واجب"
+     }
+    },
+    {
+     "id": "sunna",
+     "label": {
+      "en": "no, a sunna",
+      "tr": "hayır, sünnet",
+      "ar": "سنة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "wajib",
+     "term": "wajib",
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 66,
+       "quote": "الوتر واجب عند أبي حنيفة رحمه الله وقالا سنة لظهور آثار السنن فيه حيث لا يكفر جاحده ولا يؤذن له ولأبي حنيفة رحمه الله تعالى قوله عليه الصلاة والسلام إن الله تعالى زادكم صلاة ألا وهي الوتر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Wājib for Abū Ḥanīfa, citing \"Allah has added a prayer for you: the witr\"; his two companions held it sunna.",
+      "tr": "Ebû Hanîfe'ye göre vaciptir, \"Allah size bir namaz ekledi, o da vitirdir\" hadisiyle; iki talebesi sünnet demiştir.",
+      "ar": "واجب عند أبي حنيفة، وقالا سنة."
+     }
+    },
+    "maliki": {
+     "answer": "sunna",
+     "term": "sunna",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 39,
+       "quote": "والوتر سنة آكد ثم عيد ثم كسوف ثم استسقاء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The most emphatic sunna, then the Eid, the eclipse and the rain prayers.",
+      "tr": "En kuvvetli sünnettir; sonra bayram, küsuf ve yağmur namazları.",
+      "ar": "الوتر سنة آكد ثم العيد ثم الكسوف ثم الاستسقاء."
+     }
+    },
+    "shafii": {
+     "answer": "sunna",
+     "term": "sunna",
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 36,
+       "quote": "والجميع سنة وإنما الخلاف في الراتب المؤكد وركعتان خفيفتان قبل المغرب. قلت: هما سنة على الصحيح ففي صحيح البخاري الأمر بهما وبعد الجمعة أربع وقبلها ما قبل الظهر والله أعلم ومنه الوتر وأقله ركعة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Counted among the voluntary prayers, all of which are sunna; at least one unit.",
+      "tr": "Hepsi sünnet olan nafileler arasında sayılır; en azı bir rekât.",
+      "ar": "من النوافل وكلها سنة، وأقله ركعة."
+     }
+    },
+    "hanbali": {
+     "answer": "sunna",
+     "term": "sunna",
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 27,
+       "quote": "باب صلاة التطوع وهي على خمسة أضرب: أحدها: السنن الرواتب وهي التي قال ابن عمر رضي الله عنه عشر ركعات حفظتهن من رسول الله صلى الله عليه وسلم ركعتين قبل الظهر وركعتين بعدها وركعتين بعد المغرب في بيته وركعتين بعد العشاء في بيته وركعتين قبل الفجر حدثتني حفصة أن رسول الله صلى الله عليه وسلم كان إذا طلع الفجر وأذن المؤذن صلى ركعتين وهما آكدها ويستحب تخفيفهما وفعلهما في البيت أفضل وكذلك ركعتا المغرب. الضرب الثاني: الوتر ووقته ما بين صلاة العشاء والفجر وأقله ركعة وأكثره إحدى عشرة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The second kind of voluntary prayer: at least one unit, at most eleven.",
+      "tr": "Nafile namazın ikinci türü: en az bir, en çok on bir rekât.",
+      "ar": "الضرب الثاني من التطوع، أقله ركعة وأكثره إحدى عشرة."
+     }
+    }
+   }
+  },
+  {
+   "id": "eid",
+   "text": {
+    "en": "How binding is the Eid prayer?",
+    "tr": "Bayram namazının hükmü nedir?",
+    "ar": "ما حكم صلاة العيد؟"
+   },
+   "answers": [
+    {
+     "id": "wajib",
+     "label": {
+      "en": "wājib on whoever owes the Friday prayer",
+      "tr": "cumaya yükümlü olana vacip",
+      "ar": "واجبة على من تجب عليه الجمعة"
+     }
+    },
+    {
+     "id": "sunna",
+     "label": {
+      "en": "a sunna",
+      "tr": "sünnet",
+      "ar": "سنة"
+     }
+    },
+    {
+     "id": "kifaya",
+     "label": {
+      "en": "a communal obligation",
+      "tr": "farz-ı kifaye",
+      "ar": "فرض كفاية"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:108:2"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "wajib",
+     "term": "wajib",
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 84,
+       "quote": "وتجب صلاة العيد على كل من تجب عليه صلاة الجمعة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Obligatory on everyone who owes the Friday prayer.",
+      "tr": "Cumaya yükümlü olan herkese vaciptir.",
+      "ar": "تجب على كل من تجب عليه الجمعة."
+     }
+    },
+    "maliki": {
+     "answer": "sunna",
+     "term": "sunna",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 47,
+       "quote": "سن لعيد ركعتان لمأمور الجمعة من حل النافلة للزوال"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Two units, sunna for whoever is commanded to the Friday prayer, from the time voluntary prayer is allowed until noon.",
+      "tr": "Cumaya yükümlü olana iki rekât sünnettir; nafilenin helâl olduğu vakitten zevale kadar.",
+      "ar": "سن لعيد ركعتان لمأمور الجمعة."
+     }
+    },
+    "shafii": {
+     "answer": "sunna",
+     "term": "sunna",
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 52,
+       "quote": "باب صلاة العيدين هي سنة وقيل: فرض كفاية"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Sunna; some held it a communal obligation.",
+      "tr": "Sünnettir; farz-ı kifaye diyen de olmuştur.",
+      "ar": "سنة وقيل فرض كفاية."
+     }
+    },
+    "hanbali": {
+     "answer": "kifaya",
+     "term": "fard",
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 31,
+       "quote": "باب صلاة العيدين وهي فرض على الكفاية إذا قام بها أربعون من أهل المصر سقطت عن سائرهم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A communal obligation: when forty of the town perform it, the rest are freed of it.",
+      "tr": "Farz-ı kifayedir: şehir halkından kırk kişi kılınca diğerlerinden düşer.",
+      "ar": "فرض كفاية إذا قام بها أربعون سقطت عن الباقين."
+     }
+    }
+   }
+  },
+  {
+   "id": "takbirs",
+   "text": {
+    "en": "How many extra takbīrs are said in the Eid prayer?",
+    "tr": "Bayram namazında kaç zâit tekbir alınır?",
+    "ar": "كم التكبيرات الزوائد في صلاة العيد؟"
+   },
+   "answers": [
+    {
+     "id": "three",
+     "label": {
+      "en": "three in each unit",
+      "tr": "her rekâtta üç",
+      "ar": "ثلاث في كل ركعة"
+     }
+    },
+    {
+     "id": "seven_with",
+     "label": {
+      "en": "seven in the first counting the opening, five in the second",
+      "tr": "birincide iftitah dahil yedi, ikincide beş",
+      "ar": "سبع في الأولى بتكبيرة الإحرام وخمس في الثانية"
+     }
+    },
+    {
+     "id": "seven_besides",
+     "label": {
+      "en": "seven in the first besides the opening, five in the second",
+      "tr": "birincide iftitah hariç yedi, ikincide beş",
+      "ar": "سبع في الأولى سوى تكبيرة الإحرام وخمس في الثانية"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "three",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 41,
+       "quote": "يكبر في الأولى تكبيرة الأفتتاح وثلاثا بعدها ثم يقرأ فاتحة الكتاب وسورة معها ثم يكبر تكبيرة يركع بها ثم يبتدئ في الركعة الثانية بالقراءة كبر ثلاث تكبيرات وكبر تكبيرة رابعة يركع بها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Three after the opening takbīr before reciting in the first; in the second three after reciting, and a fourth to bow.",
+      "tr": "Birincide iftitahtan sonra kıraatten önce üç; ikincide kıraatten sonra üç ve rükû için dördüncü.",
+      "ar": "في الأولى ثلاثًا بعد الافتتاح، وفي الثانية ثلاثًا بعد القراءة."
+     }
+    },
+    "maliki": {
+     "answer": "seven_with",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 47,
+       "quote": "وافتتح بسبع تكبيرات بالإحرام ثم بخمس غير القيام"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Seven with the opening takbīr, then five besides the one for rising.",
+      "tr": "İftitah dahil yedi, sonra kalkış tekbiri hariç beş.",
+      "ar": "سبع بالإحرام ثم خمس غير القيام."
+     }
+    },
+    "shafii": {
+     "answer": "seven_besides",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 52,
+       "quote": "ثم يأتي بدعاء الافتتاح ثم سبع تكبيرات يقف بين كل ثنتين كآية معتدلة يهلل ويكبر ويمجد ويحسن سبحان الله والحمد لله ولا إله إلا الله والله أكبر ثم يتعوذ ويقرأ ويكبر في الثانية خمسا قبل القراءة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "After the opening supplication, seven; in the second, five before reciting.",
+      "tr": "İftitah duasından sonra yedi; ikincide kıraatten önce beş.",
+      "ar": "سبع بعد دعاء الافتتاح وخمس في الثانية قبل القراءة."
+     }
+    },
+    "hanbali": {
+     "answer": "seven_with",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 31,
+       "quote": "يكبر في الأولى سبعا بتكبيرة الإحرام وفي الثانية خمسا سوى تكبيرة القيام"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Seven in the first with the opening takbīr, five in the second besides the one for rising.",
+      "tr": "Birincide iftitah dahil yedi, ikincide kalkış hariç beş.",
+      "ar": "سبعًا بتكبيرة الإحرام وخمسًا سوى تكبيرة القيام."
+     }
+    }
+   }
+  },
+  {
+   "id": "qunut",
+   "text": {
+    "en": "When is the qunūt said in the witr?",
+    "tr": "Vitirde kunut ne zaman okunur?",
+    "ar": "متى يقنت في الوتر؟"
+   },
+   "answers": [
+    {
+     "id": "all_year",
+     "label": {
+      "en": "all year",
+      "tr": "bütün yıl",
+      "ar": "في جميع السنة"
+     }
+    },
+    {
+     "id": "none",
+     "label": {
+      "en": "never; qunūt is only at dawn",
+      "tr": "hiç; kunut yalnız sabahtadır",
+      "ar": "لا يقنت فيه، القنوت في الصبح فقط"
+     }
+    },
+    {
+     "id": "ramadan_half",
+     "label": {
+      "en": "in the second half of Ramadan",
+      "tr": "Ramazan'ın ikinci yarısında",
+      "ar": "في النصف الثاني من رمضان"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "all_year",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 29,
+       "quote": "والوتر: ثلاث ركعات لا يفصل بينها بسلام ويقنت في الثالثه قبل الركوع في جميع السنة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Three rakʿas with no salām between them; the qunūt in the third, before bowing, all year.",
+      "tr": "Aralarında selâm olmayan üç rekât; kunut üçüncüsünde, rükûdan önce, bütün yıl.",
+      "ar": "يقنت في الثالثة قبل الركوع في جميع السنة."
+     }
+    },
+    "maliki": {
+     "answer": "none",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 33,
+       "quote": "وقنوت سرا بصبح فقط وقبل الركوع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among the recommended acts: qunūt, silently, at dawn only, before bowing.",
+      "tr": "Mendup olanlar arasında: kunut, gizlice, yalnız sabahta, rükûdan önce.",
+      "ar": "وقنوت سرًّا بصبح فقط."
+     }
+    },
+    "shafii": {
+     "answer": "ramadan_half",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 36,
+       "quote": "ويندب القنوت آخر وتره في النصف الثاني من رمضان وقال كل سنة وهو كقنوت الصبح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Qunūt at the end of his witr is recommended in the second half of Ramadan; one view: all year. It is like the qunūt of dawn.",
+      "tr": "Vitrin sonunda kunut Ramazan'ın ikinci yarısında menduptur; bir görüşe göre bütün yıl. Sabah kunutu gibidir.",
+      "ar": "يندب القنوت آخر وتره في النصف الثاني من رمضان."
+     }
+    },
+    "hanbali": {
+     "answer": "all_year",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 27,
+       "quote": "وأدنى الكمال ثلاث بتسليمتين ويقنت في الثالثة بعد الركوع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The least complete witr is three rakʿas with two salāms; he makes qunūt in the third, after bowing.",
+      "tr": "Vitrin en az kemâli iki selâmla üç rekâttır; üçüncüsünde rükûdan sonra kunut okur.",
+      "ar": "يقنت في الثالثة بعد الركوع."
+     }
+    }
+   }
+  },
+  {
+   "id": "eid_hands",
+   "text": {
+    "en": "Are the hands raised with each of the extra takbīrs of the Eid prayer?",
+    "tr": "Bayram namazının zâid tekbirlerinin her birinde eller kaldırılır mı?",
+    "ar": "هل يرفع يديه في تكبيرات العيدين الزوائد؟"
+   },
+   "answers": [
+    {
+     "id": "each",
+     "label": {
+      "en": "yes, with each",
+      "tr": "evet, her birinde",
+      "ar": "نعم مع كل تكبيرة"
+     }
+    },
+    {
+     "id": "first",
+     "label": {
+      "en": "only with the first",
+      "tr": "yalnız ilkinde",
+      "ar": "في الأولى فقط"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "each",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 41,
+       "quote": "كبر ثلاث تكبيرات وكبر تكبيرة رابعة يركع بها ويرفع يديه في تكبيرات العيدين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "In the second rakʿa he says three takbīrs and a fourth to bow with, and he raises his hands in the takbīrs of the two Eids.",
+      "tr": "İkinci rekâtta üç tekbir ve rükûya varmak için dördüncüyü alır; bayram tekbirlerinde ellerini kaldırır.",
+      "ar": "ويرفع يديه في تكبيرات العيدين."
+     }
+    },
+    "maliki": {
+     "answer": "first",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 47,
+       "quote": "ورفع يديه في أولاه فقط"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among the recommended acts of the Eid prayer: raising the hands in its first takbīr only.",
+      "tr": "Bayram namazının menduplarından: ellerini yalnız ilk tekbirde kaldırmak.",
+      "ar": "ورفع يديه في أولاه فقط."
+     }
+    },
+    "shafii": {
+     "answer": "each",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 52,
+       "quote": "ويكبر في الثانية خمسا قبل القراءة ويرفع يديه في الجميع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "In the second rakʿa he says five takbīrs before reciting, and raises his hands in all of them.",
+      "tr": "İkinci rekâtta okumadan önce beş tekbir alır ve hepsinde ellerini kaldırır.",
+      "ar": "ويرفع يديه في الجميع."
+     }
+    },
+    "hanbali": {
+     "answer": "each",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 31,
+       "quote": "وفي الثانية خمسا سوى تكبيرة القيام ويرفع يديه مع كل تكبيرة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "In the second, five besides the takbīr of rising, and he raises his hands with each takbīr.",
+      "tr": "İkincide kalkış tekbiri dışında beş; her tekbirle ellerini kaldırır.",
+      "ar": "ويرفع يديه مع كل تكبيرة."
+     }
+    }
+   }
+  },
+  {
+   "id": "rakas",
+   "text": {
+    "en": "How is the witr prayed?",
+    "tr": "Vitir nasıl kılınır?",
+    "ar": "كيف يصلى الوتر؟"
+   },
+   "answers": [
+    {
+     "id": "three_joined",
+     "label": {
+      "en": "three rakʿas, not separated by a salām",
+      "tr": "üç rekât, araya selâm girmeden",
+      "ar": "ثلاث ركعات لا يفصل بينهن بسلام"
+     }
+    },
+    {
+     "id": "one_after_pair",
+     "label": {
+      "en": "one rakʿa, after a pair closed with its own salām",
+      "tr": "kendi selâmıyla kapanan bir çiftten sonra bir rekât",
+      "ar": "ركعة عقب شفع منفصل بسلام"
+     }
+    },
+    {
+     "id": "one_to_eleven",
+     "label": {
+      "en": "at least one rakʿa, at most eleven",
+      "tr": "en az bir, en çok on bir rekât",
+      "ar": "أقله ركعة وأكثره إحدى عشرة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "three_joined",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 66,
+       "quote": "قال: الوتر ثلاث ركعات لا يفصل بينهن بسلام"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The witr is three rakʿas, not separated by a salām.",
+      "tr": "Vitir üç rekâttır, aralarına selâm girmez.",
+      "ar": "الوتر ثلاث ركعات لا يفصل بينهن بسلام."
+     }
+    },
+    "maliki": {
+     "answer": "one_after_pair",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 39,
+       "quote": "وعقب شفع منفصل عنه بسلام إلا لاقتداء بواصل وكره وصله ووتر بواحدة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The witr comes after a pair separated from it by a salām, unless following an imam who joins them; joining it is disliked, and so is a witr of one rakʿa alone.",
+      "tr": "Vitir, kendisinden selâmla ayrılan bir çiftin ardından gelir; birleştiren imama uyan hariç; birleştirmek mekruhtur, tek başına bir rekâtlık vitir de.",
+      "ar": "وعقب شفع منفصل عنه بسلام وكره وصله ووتر بواحدة."
+     }
+    },
+    "shafii": {
+     "answer": "one_to_eleven",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 36,
+       "quote": "ومنه الوتر وأقله ركعة وأكثره إحدى عشرة وقيل: ثلاث عشرة ولمن زاد على ركعة الفصل وهو أفضل والوصل بتشهد أو تشهدين في الآخرتين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The witr is at least one rakʿa and at most eleven; for one who prays more than one, separating them is better, and joining is with one tashahhud or two in the last two.",
+      "tr": "Vitir en az bir, en çok on bir rekâttır; birden fazla kılan için ayırmak efdaldir; birleştirmek son ikide bir ya da iki teşehhütle olur.",
+      "ar": "الوتر أقله ركعة وأكثره إحدى عشرة، والفصل أفضل."
+     }
+    },
+    "hanbali": {
+     "answer": "one_to_eleven",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 27,
+       "quote": "الضرب الثاني: الوتر ووقته ما بين صلاة العشاء والفجر وأقله ركعة وأكثره إحدى عشرة وأدنى الكمال ثلاث بتسليمتين ويقنت في الثالثة بعد الركوع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The witr is at least one rakʿa and at most eleven; the least of perfection is three with two salāms, with the qunūt in the third after bowing.",
+      "tr": "Vitir en az bir, en çok on bir rekâttır; kemalin en azı iki selâmla üç rekâttır; kunut üçüncüde rükûdan sonradır.",
+      "ar": "أقله ركعة وأكثره إحدى عشرة وأدنى الكمال ثلاث بتسليمتين."
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,765 @@
+{
+ "id": "qada",
+ "path": {
+  "en": [
+   "Judgement",
+   "Witnesses and oaths"
+  ],
+  "tr": [
+   "Kazâ",
+   "Şahitler ve yeminler"
+  ],
+  "ar": [
+   "القضاء",
+   "الشهادات والأيمان"
+  ]
+ },
+ "title": {
+  "en": "Judgement and witnesses: one witness and an oath, the absent defendant, the judge, his own knowledge, and who may testify",
+  "tr": "Yargı ve şahitler: bir şahit ve yemin, gâib davalı, hâkim, kendi bilgisi ve kim şahitlik edebilir",
+  "ar": "القضاء والشهادات: الشاهد واليمين، والقضاء على الغائب، والقاضي، وعلمه، ومن تقبل شهادته"
+ },
+ "lead": {
+  "en": "All four judge property claims by two men, or a man and two women. They differ on whether one witness with the claimant's oath is enough, on ruling against an absent defendant, on whether a woman may judge, on whether a judge may rule on what he himself knows, and on the testimony of a slave, of non-Muslims against one another, and of the blind.",
+  "tr": "Dördü de mal davalarında iki erkek ya da bir erkek iki kadınla hükmeder. Davacının yeminiyle bir şahidin yetip yetmediğinde, gâib davalı aleyhine hükümde, kadının hâkim olup olamayacağında, hâkimin kendi bildiğiyle hükmetmesinde ve kölenin, gayrimüslimlerin birbirleri aleyhine ve âmânın şahitliğinde ayrılırlar.",
+  "ar": "يقضى في الأموال برجلين أو رجل وامرأتين، واختلفوا في الشاهد واليمين، والقضاء على الغائب، وتولية المرأة، والقضاء بالعلم، وشهادة العبد والذمي والأعمى."
+ },
+ "questions": [
+  {
+   "id": "witness_oath",
+   "text": {
+    "en": "May a judge decide a property claim on one witness and the claimant's oath?",
+    "tr": "Hâkim mal davasında bir şahit ve davacının yeminiyle hüküm verebilir mi?",
+    "ar": "هل يقضى في الأموال بشاهد ويمين؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:282"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 1,
+       "page": 472,
+       "quote": "بخلاف ما إذا كان مخالفا للكتاب كحل متروك التسمية عمدا أو السنة المشهورة كالاكتفاء بشاهد ويمين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Ibn ʿĀbidīn counts being content with one witness and an oath among rulings that go against the well-known Sunna, so such a judgment is not carried out.",
+      "tr": "İbn Âbidîn bir şahit ve yeminle yetinmeyi meşhur sünnete aykırı hükümler arasında sayar; bu yüzden böyle bir hüküm uygulanmaz.",
+      "ar": "الاكتفاء بشاهد ويمين مخالف للسنة المشهورة فلا ينفذ."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 224,
+       "quote": "ولما ليس بمال ولا آيل له: كعتق ورجعة وكتابة: عدلان وإلا فعدل وامرأتان أو أحدهما بيمين: كأجل وخيار وشفعة وإجارة وجرح خطأ أو مال"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "For property and what leads to it: two just men, or one just man and two women, or either with an oath.",
+      "tr": "Mal ve mala varan şeylerde: iki adil erkek, ya da bir adil erkek ve iki kadın, ya da bunlardan biri yeminle.",
+      "ar": "لمال وآيل له عدل وامرأتان أو أحدهما بيمين."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 347,
+       "quote": "وما لا يثبت برجل وامرأتين لا يثبت برجل ويمين وما ثبت بهم ثبت برجل ويمين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whatever a man and two women prove, a man and an oath prove.",
+      "tr": "Bir erkek ve iki kadının ispat ettiğini, bir erkek ve yemin de ispat eder.",
+      "ar": "ما ثبت برجل وامرأتين ثبت برجل ويمين."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 153,
+       "quote": "ويجوز القضاء في الأموال وأسبابها بشاهد ويمين لأن النبي صلى الله عليه وسلم قضى بشاهد ويمين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Allowed in property and its causes, because the Prophet ﷺ judged by a witness and an oath.",
+      "tr": "Mal ve sebeplerinde caizdir; çünkü Peygamber ﷺ bir şahit ve yeminle hüküm vermiştir.",
+      "ar": "يجوز في الأموال وأسبابها لأن النبي ﷺ قضى بشاهد ويمين."
+     }
+    }
+   }
+  },
+  {
+   "id": "absent",
+   "text": {
+    "en": "May a judge rule against a defendant who is absent?",
+    "tr": "Hâkim, hazır olmayan davalı aleyhine hüküm verebilir mi?",
+    "ar": "هل يقضى على الغائب؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no, unless someone stands in for him",
+      "tr": "hayır, yerine biri bulunmadıkça",
+      "ar": "لا، إلا أن يحضر من يقوم مقامه"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, on evidence",
+      "tr": "evet, delille",
+      "ar": "نعم ببينة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 226,
+       "quote": "ولا يقضي القاضي على غائب إلا أن يحضر من يقوم مقامه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Not unless someone who stands in his place is present.",
+      "tr": "Yerine geçen biri hazır olmadıkça hayır.",
+      "ar": "لا يقضي على غائب إلا أن يحضر من يقوم مقامه."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 221,
+       "quote": "والقريب: كالحاضر والبعيد: كإفريقية يقضى عليه بيمين القضاء وسمى الشهود وإلا نقض"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "One nearby is treated as present; one far away is ruled against, with the claimant's oath of judgement, naming the witnesses.",
+      "tr": "Yakındaki hazır sayılır; uzaktaki aleyhine, davacının kazâ yemini ve şahitlerin adı verilerek hüküm verilir.",
+      "ar": "البعيد يقضى عليه بيمين القضاء وسمى الشهود."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 340,
+       "quote": "باب القضاء على الغائب هو جائز إن كان عليه بينة وادعى المدعي جحوده"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Allowed if there is evidence and the claimant says the absent party denies the claim.",
+      "tr": "Delil varsa ve davacı, gaibin inkâr ettiğini söylerse caizdir.",
+      "ar": "القضاء على الغائب جائز إن كان عليه بينة."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 149,
+       "quote": "يجوز الحكم على الغائب إذا كانت للمدعي بينة ومتى حكم على الغائب ثم كتب بحكمه إلى قاضي بلد الغائب لزم قبوله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Allowed when the claimant has evidence; another town's judge must accept the written ruling.",
+      "tr": "Davacının delili varsa caizdir; diğer şehrin hâkimi yazılı hükmü kabul etmek zorundadır.",
+      "ar": "يجوز الحكم على الغائب إذا كانت للمدعي بينة."
+     }
+    }
+   }
+  },
+  {
+   "id": "woman_judge",
+   "text": {
+    "en": "May a woman be appointed judge?",
+    "tr": "Kadın hâkim olarak atanabilir mi?",
+    "ar": "هل يجوز أن تكون المرأة قاضية؟"
+   },
+   "answers": [
+    {
+     "id": "except_hudud",
+     "label": {
+      "en": "yes, except in fixed punishments and retaliation",
+      "tr": "evet, had ve kısas dışında",
+      "ar": "نعم إلا في الحدود والقصاص"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no; a judge must be a man",
+      "tr": "hayır; hâkim erkek olmalıdır",
+      "ar": "لا، يشترط الذكورة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "except_hudud",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 226,
+       "quote": "ويجوز قضاء المرأة في كل شيء إلا في الحدود والقصاص"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A woman may judge in everything except fixed punishments and retaliation.",
+      "tr": "Kadın had ve kısas dışında her şeyde hüküm verebilir.",
+      "ar": "يجوز قضاء المرأة في كل شيء إلا في الحدود والقصاص."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 218,
+       "quote": "أهل القضاء: عدل ذكر فطن مجتهد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Fit to judge: an upright, male, perceptive man, a mujtahid if one can be found.",
+      "tr": "Hâkimliğe ehil olan: âdil, erkek, zeki, bulunursa müctehid.",
+      "ar": "أهل القضاء عدل ذكر فطن مجتهد."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 336,
+       "quote": "وشرط القاضي مسلم مكلف حر ذكر عدل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A judge must be a Muslim, adult, free, male and upright.",
+      "tr": "Hâkim Müslüman, mükellef, hür, erkek ve âdil olmalıdır.",
+      "ar": "شرط القاضي مسلم مكلف حر ذكر عدل."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 294,
+       "quote": "[فصل ويشترط في القاضي عشر صفات] : أن يكون بالغا عاقلا) لأن غيرهما لا ينفذ قوله في نفسه، فلئلا ينعقد في غيره أولى وهما يستحقان الحجر عليهما والقاضي يستحقه على غيره وبين الحالتين منافاة (ذكرا)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among the ten qualities of a judge: male.",
+      "tr": "Hâkimin on vasfı arasında: erkek olmak.",
+      "ar": "يشترط في القاضي عشر صفات منها أن يكون ذكرًا."
+     }
+    }
+   }
+  },
+  {
+   "id": "slave_witness",
+   "text": {
+    "en": "Is the testimony of a slave accepted?",
+    "tr": "Kölenin şahitliği kabul edilir mi?",
+    "ar": "هل تقبل شهادة العبد؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no; a witness must be free",
+      "tr": "hayır; şahit hür olmalıdır",
+      "ar": "لا، يشترط الحرية"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, except in fixed punishments and retaliation",
+      "tr": "evet, had ve kısas dışında",
+      "ar": "نعم إلا في الحدود والقصاص"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:282"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 220,
+       "quote": "ولا تقبل شهادة الأعمى ولا المملوك ولا المحدود في قذف وإن تاب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Not accepted: the testimony of the blind, the slave, or one flogged for false accusation even if he repents.",
+      "tr": "Kabul edilmez: körün, kölenin ve tövbe etse bile kazf haddi vurulanın şahitliği.",
+      "ar": "لا تقبل شهادة الأعمى ولا المملوك."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 222,
+       "quote": "باب في أحكام الشهادة العدل: حر مسلم عاقل بالغ بلا فسق وحجر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The upright witness is free, Muslim, sane and adult, without sin or interdiction.",
+      "tr": "Âdil şahit hür, Müslüman, akıllı ve ergen olandır; fısk ve hacr olmaksızın.",
+      "ar": "العدل حر مسلم عاقل بالغ."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 345,
+       "quote": "كتاب الشهادات شرط الشاهد مسلم حر مكلف عدل ذو مروءوة غير متهم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A witness must be Muslim, free, of full capacity, upright, of good character and not suspect.",
+      "tr": "Şahit Müslüman, hür, mükellef, âdil, mürüvvet sahibi ve töhmetsiz olmalıdır.",
+      "ar": "شرط الشاهد مسلم حر مكلف عدل."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 151,
+       "quote": "وتقبل شهادة العبد في كل شيء إلا الحدود والقصاص"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The slave's testimony is accepted in everything except fixed punishments and retaliation.",
+      "tr": "Kölenin şahitliği had ve kısas dışında her şeyde kabul edilir.",
+      "ar": "تقبل شهادة العبد في كل شيء إلا الحدود والقصاص."
+     }
+    }
+   }
+  },
+  {
+   "id": "own_knowledge",
+   "text": {
+    "en": "May a judge rule on what he himself knows, without evidence?",
+    "tr": "Hâkim delil olmadan kendi bildiğiyle hüküm verebilir mi?",
+    "ar": "هل يقضي القاضي بعلمه؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no (beyond judging the witnesses)",
+      "tr": "hayır (şahitleri değerlendirmek dışında)",
+      "ar": "لا، إلا في الجرح والتعديل"
+     }
+    },
+    {
+     "id": "yes_not_hudud",
+     "label": {
+      "en": "yes, except in the fixed punishments of Allah",
+      "tr": "evet, Allah'ın hadleri dışında",
+      "ar": "نعم إلا في حدود الله"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:4:58"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 4,
+       "page": 76,
+       "quote": "وأما ما ذهب إليه المتأخرون وهو المفتى به من أنه لا يقضي بعلمه في زماننا فيجب حمله على ما كان من حقوق العباد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "What the later scholars held, and the fatwa is on it — that in our time he does not rule by his own knowledge — is to be taken as applying to the rights of people.",
+      "tr": "Sonraki âlimlerin görüşü — ve fetva ona göredir — zamanımızda hâkimin kendi bilgisiyle hüküm vermeyeceğidir; bu, kul haklarına hamledilir.",
+      "ar": "المفتى به أنه لا يقضي بعلمه في زماننا."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 221,
+       "quote": "ولا يستند لعلمه إلا في التعديل والجرح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He does not rely on his own knowledge, except in declaring witnesses upright or impugning them.",
+      "tr": "Şahitleri adil saymak ya da cerhetmek dışında kendi bilgisine dayanmaz.",
+      "ar": "لا يستند لعلمه إلا في التعديل والجرح."
+     }
+    },
+    "shafii": {
+     "answer": "yes_not_hudud",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 339,
+       "quote": "والأظهر أنه يقضي بعلمه إلا في حدود الله تعالى"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The more evident view: he rules by his own knowledge, except in the fixed punishments of Allah.",
+      "tr": "Daha açık görüş: Allah'ın hadleri dışında kendi bilgisiyle hüküm verir.",
+      "ar": "الأظهر أنه يقضي بعلمه إلا في حدود الله تعالى."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 335,
+       "quote": "(فأما حكمه بعلمه في غير ذلك مما رآه أو سمعه قبل الولاية أو بعدها فلا يجوز)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "As for ruling on his own knowledge otherwise — on what he saw or heard before or after taking office — it is not allowed.",
+      "tr": "Bunun dışında kendi bilgisiyle — göreve gelmeden önce ya da sonra gördüğü veya duyduğuyla — hüküm vermesi caiz değildir.",
+      "ar": "فأما حكمه بعلمه مما رآه أو سمعه قبل الولاية أو بعدها فلا يجوز."
+     }
+    }
+   }
+  },
+  {
+   "id": "dhimmi_witness",
+   "text": {
+    "en": "Is the testimony of non-Muslims under protection accepted against one another?",
+    "tr": "Koruma altındaki gayrimüslimlerin birbirleri aleyhine şahitliği kabul edilir mi?",
+    "ar": "هل تقبل شهادة أهل الذمة بعضهم على بعض؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, even across their religions",
+      "tr": "evet, dinleri farklı olsa da",
+      "ar": "نعم وإن اختلفت مللهم"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no; the witness must be a Muslim",
+      "tr": "hayır; şahit Müslüman olmalıdır",
+      "ar": "لا، يشترط الإسلام"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:65:2"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 220,
+       "quote": "وتقبل شهادة أهل الذمة بعضهم على بعض وإن اختلفت مللهم ولا تقبل شهادة الحربي على الذمي"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The testimony of the people under protection is accepted against one another even if their religions differ; that of an enemy alien against one under protection is not.",
+      "tr": "Zimmîlerin birbirleri aleyhine şahitliği, dinleri farklı olsa da kabul edilir; harbînin zimmî aleyhine şahitliği kabul edilmez.",
+      "ar": "تقبل شهادة أهل الذمة بعضهم على بعض وإن اختلفت مللهم."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 222,
+       "quote": "العدل: حر مسلم عاقل بالغ بلا فسق وحجر وبدعة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The upright witness is free, Muslim, sane, adult, without sinfulness, interdiction or heresy.",
+      "tr": "Adil şahit hür, Müslüman, akıllı, ergen; fısk, hacr ve bid'atten uzak olandır.",
+      "ar": "العدل حر مسلم عاقل بالغ."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 345,
+       "quote": "كتاب الشهادات شرط الشاهد مسلم حر مكلف عدل ذو مروءوة غير متهم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The condition of a witness: Muslim, free, legally responsible, upright, of good conduct, not suspect.",
+      "tr": "Şahidin şartı: Müslüman, hür, mükellef, adil, mürüvvet sahibi ve töhmetsiz olmak.",
+      "ar": "شرط الشاهد مسلم حر مكلف عدل."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 417,
+       "quote": "(الرابع الإسلام فلا تقبل شهادة كافر) لقوله تعالى {وأشهدوا ذوي عدل منكم} [الطلاق: 2] والكافر ليس منا ولو قبل شهادة غير المسلمين لم يكن لقوله: منكم فائدة ولأن الكافر غير مأمون (ولو) كان الكافر (من أهل الذمة ولو) شهد الكافر (على مثله)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The fourth condition is Islam: the testimony of an unbeliever is not accepted — \"take as witnesses two upright men from among you\" — even one under protection, even against his like.",
+      "tr": "Dördüncü şart İslâm'dır: kâfirin şahitliği kabul edilmez — \"içinizden iki adil kişiyi şahit tutun\" — zimmî de olsa, kendisi gibisi aleyhine de olsa.",
+      "ar": "الرابع الإسلام فلا تقبل شهادة كافر ولو من أهل الذمة ولو على مثله."
+     }
+    }
+   }
+  },
+  {
+   "id": "blind_witness",
+   "text": {
+    "en": "Is a blind man's testimony accepted about words he heard?",
+    "tr": "Âmânın işittiği sözler hakkındaki şahitliği kabul edilir mi?",
+    "ar": "هل تقبل شهادة الأعمى في الأقوال؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا تقبل"
+     }
+    },
+    {
+     "id": "heard",
+     "label": {
+      "en": "yes, about words, if he is sure of the voice",
+      "tr": "evet, sesi kesin tanıyorsa sözlerde",
+      "ar": "تقبل في الأقوال إذا تيقن الصوت"
+     }
+    },
+    {
+     "id": "narrow",
+     "label": {
+      "en": "no — except when a man confesses into his ear and he holds on to him until he testifies before the judge",
+      "tr": "hayır — biri kulağına ikrar edip o da kadı önünde şahitlik edene kadar ona yapışırsa hariç",
+      "ar": "لا، إلا أن يقر في أذنه فيتعلق به حتى يشهد"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 220,
+       "quote": "ولا تقبل شهادة الأعمى ولا المملوك ولا المحدود في قذف وإن تاب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The testimony of the blind is not accepted, nor that of a slave, nor of one punished for slander even if he repents.",
+      "tr": "Âmânın şahitliği kabul edilmez; kölenin ve tövbe etse bile kazf cezası görmüşün de.",
+      "ar": "ولا تقبل شهادة الأعمى."
+     }
+    },
+    "maliki": {
+     "answer": "heard",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 222,
+       "quote": "وإدامة شطرنج وإن أعمى في قول أو أصم في فعل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(The upright witness is one who avoids) persisting at chess — even if blind, about words, or deaf, about acts.",
+      "tr": "(Adil şahit) satranca devam etmekten (kaçınan kişidir) — sözlerde âmâ, fiillerde sağır olsa bile.",
+      "ar": "وإن أعمى في قول أو أصم في فعل."
+     }
+    },
+    "shafii": {
+     "answer": "narrow",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 348,
+       "quote": "والأقوال كعقد يشترط سمعها وإبصار قائلها ولا يقبل أعمى إلا أن يقر في أذنه فيتعلق به حتى يشهد عند قاض به على الصحيح ولو حملها بصير ثم عمى شهد إن كان المشهود له وعليه معروفي الاسم والنسب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "For words, such as a contract, hearing them and seeing the speaker is required; a blind man is not accepted unless someone confesses into his ear and he holds on to him until he testifies to it before a judge, by the sound view. If he took on the testimony while sighted and then went blind, he testifies if the parties are known by name and lineage.",
+      "tr": "Akit gibi sözlerde onları işitmek ve söyleyeni görmek şarttır; âmâ kabul edilmez, ancak biri kulağına ikrar eder ve o da kadı önünde şahitlik edene kadar ona yapışırsa — sahih görüşe göre. Görürken şahitliği yüklenip sonra kör olduysa, taraflar ad ve nesepleriyle biliniyorsa şahitlik eder.",
+      "ar": "ولا يقبل أعمى إلا أن يقر في أذنه فيتعلق به حتى يشهد."
+     }
+    },
+    "hanbali": {
+     "answer": "heard",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 426,
+       "quote": "(وتجوز شهادة الأعمى في المسموعات إذا تيقن الصوت) أي صوت المشهود عليه روي عن علي وابن عباس أنهما أجازا شهادة الأعمى ولا يعرف لهما مخالف في الصحابة لحصول العلم له بذلك كاستمتاعه بزوجته. (و) تجوز شهادة الأعمى (بما رآه قبل عماه إذا عرف الفاعل باسمه ونسبه)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A blind man's testimony is allowed about things heard, if he is sure of the voice of the one testified against — ʿAlī and Ibn ʿAbbās allowed it, and no Companion is known to have opposed them, since he gains knowledge of it, as he knows his wife — and about what he saw before going blind, if he knows the doer by name and lineage.",
+      "tr": "Âmânın şahitliği, aleyhine şahitlik edilenin sesini kesin tanıyorsa işitilen şeylerde caizdir — Ali ve İbn Abbâs buna cevaz verdi, sahabeden onlara muhalif bilinmez; çünkü karısını tanıdığı gibi onu da bilir — kör olmadan önce gördüklerinde de, faili ad ve nesebiyle tanıyorsa.",
+      "ar": "وتجوز شهادة الأعمى في المسموعات إذا تيقن الصوت."
+     }
+    }
+   }
+  }
+ ]
+}

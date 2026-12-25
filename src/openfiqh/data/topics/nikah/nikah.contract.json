@@ -1,0 +1,759 @@
+{
+ "id": "nikah.contract",
+ "path": {
+  "en": [
+   "Marriage",
+   "The contract"
+  ],
+  "tr": [
+   "Nikâh",
+   "Akit"
+  ],
+  "ar": [
+   "النكاح",
+   "العقد"
+  ]
+ },
+ "title": {
+  "en": "Contracting a marriage: the guardian, the witnesses, the words, the bride's consent, defects, the marriage that makes lawful, and the wedding feast",
+  "tr": "Nikâh akdi: veli, şahitler, sözler, gelinin rızası, kusurlar, hülle ve düğün yemeği",
+  "ar": "عقد النكاح: الولي، والشهود، والصيغة، والإجبار، والعيوب، والتحليل، والوليمة"
+ },
+ "lead": {
+  "en": "All four hold that a marriage is made by an offer and an acceptance and that a previously married woman is not married without her consent. Abū Ḥanīfa alone lets an adult woman contract her own marriage; Mālik alone has the witnessing done before consummation; only the Hanafis forbid a father to marry off his adult virgin daughter against her will, deny annulment for madness, leprosy or vitiligo, contract marriage with words of gift, hold valid a marriage made to return a thrice-divorced woman to her first husband, and make answering a wedding-feast invitation a sunna rather than a duty.",
+  "tr": "Dördü de nikâhın icap ve kabulle kurulduğunda ve daha önce evlenmiş kadının rızası olmadan evlendirilemeyeceğinde birleşir. Yalnız Ebû Hanîfe ergin kadının kendi nikâhını kıymasına izin verir; yalnız Mâlik şahitliği zifaftan önceye bırakır; yalnız Hanefîler babanın ergin bakire kızını rızası olmadan evlendirmesini yasaklar, delilik, cüzzam ya da alaca sebebiyle feshi kabul etmez, hibe sözleriyle nikâh kıyar, üç talâkla boşanmış kadını ilk kocasına döndürmek için yapılan nikâhı geçerli sayar ve düğün davetine icabeti vazife değil sünnet sayar.",
+  "ar": "اتفقوا على انعقاد النكاح بالإيجاب والقبول وعلى استئذان الثيب، وانفرد الحنفية بمسائل منها أن إجابة دعوة الوليمة سنة."
+ },
+ "questions": [
+  {
+   "id": "guardian",
+   "text": {
+    "en": "May an adult woman contract her own marriage without a guardian (walī)?",
+    "tr": "Ergin kadın velîsiz kendi nikâhını kıyabilir mi?",
+    "ar": "هل للمرأة البالغة أن تزوج نفسها بغير ولي؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, it holds",
+      "tr": "evet, geçerlidir",
+      "ar": "نعم، ينعقد"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no, a guardian must contract it",
+      "tr": "hayır, onu velî kıymalıdır",
+      "ar": "لا، لا بد من الولي"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:232"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 146,
+       "quote": "وينعقد نكاح المرأة الحرة البالغة العاقلة برضاها وإن لم يعقد عليها ولي عند أبي حنيفة بكر كانت أو ثيبا وقال أبو يوسف ومحمد: لا ينعقد إلا بولي"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Abū Ḥanīfa's view, virgin or not; Abū Yūsuf and Muḥammad held that it needs a guardian.",
+      "tr": "Bakire olsun olmasın Ebû Hanîfe'nin görüşü; Ebû Yûsuf ve Muhammed velî gerektiğini söyledi.",
+      "ar": "عند أبي حنيفة بكرًا كانت أو ثيبًا، وقال أبو يوسف ومحمد: لا ينعقد إلا بولي."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 96,
+       "quote": "وركنه ولي وصداق ومحل وصيغة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The guardian is one of the contract's pillars, with the dower, the parties and the words.",
+      "tr": "Velî; mehir, taraflar ve sözle birlikte akdin rükünlerindendir.",
+      "ar": "الولي ركن من أركانه مع الصداق والمحل والصيغة."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 206,
+       "quote": "لا تزوج امرأة نفسها بإذن ولا غيرها بوكالة ولا تقبل نكاحا لأحد والوطء في نكاح بلا ولي يوجب مهر المثل لا الحد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Not even with permission; consummation in a marriage without a guardian owes the fair dower, not the punishment.",
+      "tr": "İzinle bile olmaz; velîsiz nikâhta birleşme mehr-i misil gerektirir, had değil.",
+      "ar": "ولو بإذن، والوطء في نكاح بلا ولي يوجب مهر المثل لا الحد."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 90,
+       "quote": "لا نكاح إلا بولي وشاهدين من المسلمين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "No marriage without a guardian and two Muslim witnesses.",
+      "tr": "Velî ve iki Müslüman şahit olmadan nikâh olmaz.",
+      "ar": "لا نكاح إلا بولي وشاهدين من المسلمين."
+     }
+    }
+   }
+  },
+  {
+   "id": "witnesses",
+   "text": {
+    "en": "Must the witnesses be present at the contract itself?",
+    "tr": "Şahitler akit anında hazır bulunmalı mı?",
+    "ar": "هل يشترط حضور الشاهدين عند العقد؟"
+   },
+   "answers": [
+    {
+     "id": "contract",
+     "label": {
+      "en": "yes, at the contract",
+      "tr": "evet, akitte",
+      "ar": "نعم، عند العقد"
+     }
+    },
+    {
+     "id": "before",
+     "label": {
+      "en": "no: recommended at the contract, required before consummation",
+      "tr": "hayır: akitte mendup, zifaftan önce gerekli",
+      "ar": "لا: يندب عند العقد ويجب قبل الدخول"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:65:2"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "contract",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 145,
+       "quote": "ولا يعقد نكاح المسلمين إلا بحضور شاهدين حرين بالغين عاقلين مسلمين أو رجل وامرأتين عدولا كانوا غيرا عدول أو محدودين في قذف"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Two free, adult, sane Muslim men, or a man and two women; whether upright or not.",
+      "tr": "İki hür, ergin, akıllı Müslüman erkek ya da bir erkek iki kadın; adil olsunlar olmasınlar.",
+      "ar": "شاهدان حران بالغان عاقلان مسلمان أو رجل وامرأتان، عدولًا كانوا أو غير عدول."
+     }
+    },
+    "maliki": {
+     "answer": "before",
+     "term": "mandub",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 96,
+       "quote": "وإشهاد عدلين غير الولي بعقده وفسخ إن دخلا بلا هو ولا حد إن فشا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among the things recommended; if the couple consummate without it the marriage is annulled, with no punishment if it was made known.",
+      "tr": "Menduplar arasında sayılır; şahitsiz birleşirlerse nikâh feshedilir; duyurulmuşsa had yoktur.",
+      "ar": "من المندوبات، فإن دخلا بلا إشهاد فسخ، ولا حد إن فشا."
+     }
+    },
+    "shafii": {
+     "answer": "contract",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 206,
+       "quote": "ولا يصح إلا بحضرة شاهدين وشرطهما حرية وذكورة وعدالة وسمع وبصر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Two free, male, upright witnesses who hear and see.",
+      "tr": "Hür, erkek, adil, işiten ve gören iki şahit.",
+      "ar": "شاهدان حران ذكران عدلان سميعان بصيران."
+     }
+    },
+    "hanbali": {
+     "answer": "contract",
+     "term": "shart",
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 90,
+       "quote": "لا نكاح إلا بولي وشاهدين من المسلمين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Two Muslim witnesses are part of the contract.",
+      "tr": "İki Müslüman şahit akdin parçasıdır.",
+      "ar": "الشاهدان المسلمان من شروط العقد."
+     }
+    }
+   }
+  },
+  {
+   "id": "compel_virgin",
+   "text": {
+    "en": "May a father marry off his adult virgin daughter without her consent?",
+    "tr": "Baba ergin bakire kızını rızası olmadan evlendirebilir mi?",
+    "ar": "هل للأب إجبار ابنته البكر البالغة على النكاح؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no, her consent is needed",
+      "tr": "hayır, rızası gerekir",
+      "ar": "لا، لا بد من إذنها"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes; asking her is recommended",
+      "tr": "evet; ona danışmak müstehaptır",
+      "ar": "نعم، ويستحب استئذانها"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 146,
+       "quote": "ولا يجوز للولي إجبار البكر البالغة على النكاح وإذا استأذنها فسكتت أو ضحكت أو بكت فذلك إذن منها وإن أبت لم يزوجها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Her silence, laughter or tears when asked is her consent; if she refuses he does not marry her off.",
+      "tr": "Sorulduğunda susması, gülmesi ya da ağlaması izindir; reddederse evlendirmez.",
+      "ar": "سكوتها أو ضحكها أو بكاؤها إذن، وإن أبت لم يزوجها."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 96,
+       "quote": "ثم أب وجبر المجنونة والبكر ولو عانسا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The father may compel the insane daughter and the virgin, even one long past the usual age of marriage.",
+      "tr": "Baba deli kızı ve bakireyi, evlilik yaşını çoktan geçmiş olsa bile, evlendirebilir.",
+      "ar": "للأب جبر المجنونة والبكر ولو عانسًا."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 206,
+       "quote": "وللأب تزويج البكر صغيرة وكبيرة بغير إذنها ويستحب استئذانها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The grandfather is like the father; asking her is recommended.",
+      "tr": "Dede baba gibidir; ona danışmak müstehaptır.",
+      "ar": "والجد كالأب، ويستحب استئذانها."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 90,
+       "quote": "وللأب تزويج أولاده الصغار ذكورهم وإناثهم وبناته الأبكار بغير إذنهم ويستحب استئذان البالغة وليس له تزويج البالغ من بنيه وبناته الثيب إلا بإذنهم وليس لسائر الأولياء تزويج صغير ولا صغيرة ولا تزويج كبيرة إلا بإذنها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Asking the adult one is recommended; no other guardian may marry off an adult woman without her consent.",
+      "tr": "Ergin olana danışmak müstehaptır; başka hiçbir velî ergin kadını rızası olmadan evlendiremez.",
+      "ar": "ويستحب استئذان البالغة، وليس لسائر الأولياء تزويج كبيرة إلا بإذنها."
+     }
+    }
+   }
+  },
+  {
+   "id": "defects",
+   "text": {
+    "en": "May a spouse annul the marriage for a defect in the other, such as madness, leprosy or vitiligo?",
+    "tr": "Eşlerden biri diğerindeki delilik, cüzzam ya da alaca gibi bir kusur yüzünden nikâhı feshedebilir mi?",
+    "ar": "هل يفسخ النكاح بالعيوب كالجنون والجذام والبرص؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no, except the wife for impotence or castration",
+      "tr": "hayır; yalnız kadın, iktidarsızlık ya da hadımlık için",
+      "ar": "لا، إلا المرأة بالعنة والجب"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, either spouse",
+      "tr": "evet, iki eş de",
+      "ar": "نعم لكل من الزوجين"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 150,
+       "quote": "وإن كان بالزوجة عيب فلا خيار لزوجها وإذا كان بالزوج جنون أو جذام أو برص فلا خيار للمرأة عند أبي حنيفة وأبي يوسف وقال محمد: لها الخيار فإن كان عنينا أجله الحاكم حولا فإن وصل إليها وإلا فرق بينهما إن طلبت المرأة ذلك والفرقة تطليقه بائنة ولها كمال المهر إن كان قد خلا بها وإن كان مجنونا فرق القاضي بينهما في الحال ولم يؤجله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A defect in the wife gives the husband no option; madness, leprosy or vitiligo in the husband give the wife none, for Abū Ḥanīfa and Abū Yūsuf — Muḥammad gives her one. An impotent husband is given a year by the judge, then separated if she asks.",
+      "tr": "Kadındaki kusur kocaya muhayyerlik vermez; kocadaki delilik, cüzzam ya da alaca, Ebû Hanîfe ve Ebû Yûsuf'a göre kadına vermez — Muhammed verir. İktidarsız kocaya hâkim bir yıl mühlet verir, sonra kadın isterse ayırır.",
+      "ar": "إن كان بالزوجة عيب فلا خيار لزوجها، وبالزوج جنون أو جذام أو برص فلا خيار لها عندهما."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 102,
+       "quote": "ببرص وعذيطة وجذام لا جذام لأب وبخصائه وجبه وعنته واعتراضه وبقرنها ورتقها وبخرها وعفلها وإفضائها قبل العقد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The option to annul, unless he knew or accepted: for vitiligo, incontinence at intercourse, leprosy — not a father's leprosy — castration, impotence, and the wife's physical defects, when present before the contract.",
+      "tr": "Bilmediyse ya da razı olmadıysa fesih muhayyerliği: alaca, cinsel birleşmede tutamama, cüzzam — babanın cüzzamı değil — hadımlık, iktidarsızlık ve kadının bedensel kusurları için, akitten önce varsa.",
+      "ar": "الخيار ببرص وعذيطة وجذام وبخصائه وجبه وعنته وبقرنها ورتقها."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 215,
+       "quote": "وجد أحد زوجين بالآخر جنونا أو جذاما أو برصا أو وجدها رتقاء أو قرناء أو وجدته عنينا أو مجبوبا ثبت الخيار في فسخ النكاح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If either spouse finds madness, leprosy or vitiligo in the other, or he finds her closed, or she finds him impotent or castrated, there is an option to annul.",
+      "tr": "Eşlerden biri diğerinde delilik, cüzzam ya da alaca bulursa, ya da erkek kadını kapalı, kadın erkeği iktidarsız ya da hadım bulursa, fesih muhayyerliği vardır.",
+      "ar": "وجد أحد الزوجين بالآخر جنونًا أو جذامًا أو برصًا ثبت الخيار."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 96,
+       "quote": "متى وجد أحد الزوجين الآخر مملوكا أو مجنونا أو أبرص أو مجذوما أو وجد الرجل المرأة رتقاء أو وجدته مجبوبا فله فسخ النكاح إن لم يكن علم ذلك قبل العقد ولا يجوز الفسخ إلا بحكم حاكم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If either finds the other a slave, mad, with vitiligo or leprosy — or he finds her closed, or she finds him castrated — he may annul, if he did not know before the contract; only by a judge's ruling.",
+      "tr": "Biri diğerini köle, deli, alacalı ya da cüzzamlı bulursa — ya da erkek kadını kapalı, kadın erkeği hadım bulursa — akitten önce bilmiyorsa feshedebilir; yalnız hâkim hükmüyle.",
+      "ar": "متى وجد أحد الزوجين الآخر مجنونًا أو أبرص أو مجذومًا فله الفسخ."
+     }
+    }
+   }
+  },
+  {
+   "id": "tahlil",
+   "text": {
+    "en": "If a man marries a thrice-divorced woman on the understanding that he will divorce her once he has made her lawful for her first husband, is the marriage valid?",
+    "tr": "Bir adam üç talâkla boşanmış bir kadınla, onu ilk kocasına helâl kıldıktan sonra boşamak üzere evlenirse nikâh geçerli midir?",
+    "ar": "هل يصح نكاح المحلل؟"
+   },
+   "answers": [
+    {
+     "id": "valid",
+     "label": {
+      "en": "valid but disliked; she becomes lawful for the first husband",
+      "tr": "geçerli ama mekruhtur; ilk kocasına helâl olur",
+      "ar": "يصح مع الكراهة وتحل للأول"
+     }
+    },
+    {
+     "id": "void",
+     "label": {
+      "en": "void; it does not make her lawful",
+      "tr": "bâtıldır; onu helâl kılmaz",
+      "ar": "باطل ولا تحل به"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:230"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "valid",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 160,
+       "quote": "وإذا تزوجها بشرط التحليل فالنكاح مكروه فإن طلقها بعد وطئها حلت للأول"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he marries her on condition of making her lawful, the marriage is disliked; if he divorces her after intercourse she becomes lawful for the first.",
+      "tr": "Onu helâl kılmak şartıyla evlenirse nikâh mekruhtur; birleşmeden sonra boşarsa ilk kocasına helâl olur.",
+      "ar": "إذا تزوجها بشرط التحليل فالنكاح مكروه فإن طلقها بعد وطئها حلت للأول."
+     }
+    },
+    "maliki": {
+     "answer": "void",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 100,
+       "quote": "لا بفاسد إن لم يثبت بعده بوطء ثان وفي الأول: تردد كمحلل وإن مع نية إمساكها مع الإعجاب ونية المطلق ونيتها لغو"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Not by an invalid marriage — like that of the one who marries to make her lawful, even if he intends to keep her should he like her; the intention of the divorcer and of the woman counts for nothing.",
+      "tr": "Fasit bir nikâhla olmaz — onu helâl kılmak için evlenenin nikâhı gibi, hoşlanırsa onu tutmaya niyet etse de; boşayanın ve kadının niyeti hükümsüzdür.",
+      "ar": "لا بفاسد كمحلل وإن مع نية إمساكها مع الإعجاب."
+     }
+    },
+    "shafii": {
+     "answer": "void",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 211,
+       "quote": "ولو نكح بشرط إذا وطىء طلق أو بانت أو فلا نكاح بطل وفي التطليق قول"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he marries on condition that once he has had intercourse he divorces, or she is separated, or there is no marriage — it is void; on the divorce condition there is another view.",
+      "tr": "Birleşince boşaması, kadının ayrılması ya da nikâhın kalmaması şartıyla evlenirse nikâh bâtıldır; boşama şartında başka bir görüş vardır.",
+      "ar": "لو نكح بشرط إذا وطئ طلق أو بانت أو فلا نكاح بطل."
+     }
+    },
+    "hanbali": {
+     "answer": "void",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 5,
+       "page": 94,
+       "quote": "(الثاني: نكاح المحلل) سمي محللا لقصده الحل في موضع لا يحصل فيه الحل (بأن يتزوجها) أي المطلقة ثلاثا (بشرط أنه متى أحلها للأول طلقها أو) يتزوجها بشرط أنه متى أحلها للأول ف (لا نكاح بينهما أو اتفقا عليه) أي على أنه متى أحلها للأول طلقها أو لا نكاح بينهما قبله أي قبل العقد ولم يرجع عن نيته عند العقد. (أو نوى) المحلل (ذلك) أي أنه متى أحلها للأول طلقها (ولم يرجع عن نيته عند العقد وهو) أي النكاح في الصور المذكورة (حرام غير صحيح)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The second is the marriage of the one who makes lawful: marrying her on condition, or by agreement beforehand, or by intention not withdrawn at the contract, that once he has made her lawful he divorces her — it is forbidden and invalid.",
+      "tr": "İkincisi helâl kılanın nikâhıdır: helâl kılınca boşamak üzere şart koşarak, önceden anlaşarak ya da akitte vazgeçilmeyen bir niyetle evlenmek — haramdır ve geçersizdir.",
+      "ar": "نكاح المحلل حرام غير صحيح."
+     }
+    }
+   }
+  },
+  {
+   "id": "wording",
+   "text": {
+    "en": "Is a marriage contracted with words like \"I give her to you\" (hiba) rather than \"I marry her to you\"?",
+    "tr": "Nikâh \"onu sana evlendirdim\" yerine \"onu sana bağışladım\" (hibe) gibi sözlerle kurulur mu?",
+    "ar": "هل ينعقد النكاح بلفظ الهبة ونحوه؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes — gift, transfer of ownership, alms",
+      "tr": "evet — hibe, temlik, sadaka",
+      "ar": "نعم بلفظ الهبة والتمليك والصدقة"
+     }
+    },
+    {
+     "id": "with_dower",
+     "label": {
+      "en": "\"I give\" counts if a dower is named",
+      "tr": "mehir anılırsa \"bağışladım\" geçerlidir",
+      "ar": "بلفظ وهبت مع ذكر الصداق"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no — only \"I marry\" (zawwajtu) or \"I wed\" (ankaḥtu)",
+      "tr": "hayır — yalnız \"evlendirdim\" (zevvectü) ya da \"nikâhladım\" (enkahtü)",
+      "ar": "لا إلا بلفظ التزويج أو الإنكاح"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 146,
+       "quote": "وينعقد النكاح بلفظ النكاح والتزويج والتمليك والهبة والصدقة ولا ينعقد بلفظ الإجارة والإباحة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Marriage is contracted with the words of marriage, wedding, transfer of ownership, gift and alms, not with the words of hire or permission.",
+      "tr": "Nikâh; nikâh, tezvîc, temlik, hibe ve sadaka lafızlarıyla kurulur; icâre ve ibâha lafızlarıyla kurulmaz.",
+      "ar": "ينعقد النكاح بلفظ النكاح والتزويج والتمليك والهبة والصدقة ولا ينعقد بلفظ الإجارة والإباحة."
+     }
+    },
+    "maliki": {
+     "answer": "with_dower",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 96,
+       "quote": "وركنه ولي وصداق ومحل وصيغة بأنكحت وزوجت وبصداق وهبت وهل كل لفظ يقتضي البقاء مدة الحياة كبعت كذلك تردد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Its pillars are the guardian, the dower, the bride and the form: \"I married\", \"I wedded\", and \"I gave\" with a dower; whether every word implying lifelong permanence, like \"I sold\", counts likewise is uncertain.",
+      "tr": "Rükünleri veli, mehir, mahal ve sîgadır: \"enkahtü\", \"zevvectü\" ve mehirle birlikte \"vehebtü\"; \"sattım\" gibi ömür boyu sürekliliği gerektiren her sözün de böyle olup olmadığında tereddüt vardır.",
+      "ar": "وصيغة بأنكحت وزوجت وبصداق وهبت."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 205,
+       "quote": "ولا يصح إلا بلفظ التزويج أو الإنكاح ويصح بالعجمية في الأصح لا بكناية قطعا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is valid only with the word of marrying or wedding — in another language too, in the soundest view — and never by an allusive word.",
+      "tr": "Yalnız tezvîc ya da inkâh lafzıyla geçerlidir — en sahih görüşe göre başka dilde de — kinâyeyle asla olmaz.",
+      "ar": "لا يصح إلا بلفظ التزويج أو الإنكاح."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 89,
+       "quote": "ولا ينعقد النكاح إلا بإيجاب من الولي أو نائبه فيقول أنكحتك أو زوجتك وقبول من الزوج أو نائبه فيقول قبلت أو تزوجت"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Marriage is contracted only by an offer from the guardian or his deputy — \"I have wed you\" or \"I have married you\" — and an acceptance from the husband or his deputy — \"I accept\" or \"I have married\".",
+      "tr": "Nikâh ancak veliden ya da vekilinden icapla — \"enkahtüke\" ya da \"zevvectüke\" — ve kocadan ya da vekilinden kabulle — \"kabul ettim\" ya da \"evlendim\" — kurulur.",
+      "ar": "لا ينعقد النكاح إلا بإيجاب فيقول أنكحتك أو زوجتك وقبول."
+     }
+    }
+   }
+  },
+  {
+   "id": "walima_invitation",
+   "text": {
+    "en": "Must one accept an invitation to a wedding feast?",
+    "tr": "Düğün yemeğine davete icabet etmek gerekir mi?",
+    "ar": "هل تجب إجابة دعوة وليمة العرس؟"
+   },
+   "answers": [
+    {
+     "id": "sunna",
+     "label": {
+      "en": "it is a sunna",
+      "tr": "sünnettir",
+      "ar": "سنة"
+     }
+    },
+    {
+     "id": "required",
+     "label": {
+      "en": "yes, it is owed",
+      "tr": "evet, vaciptir",
+      "ar": "واجبة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "sunna",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 4,
+       "page": 365,
+       "quote": "ومن دعي إلى وليمة أو طعام فوجد ثمة لعبا أو غناء فلا بأس بأن يقعد ويأكل قال أبو حنيفة رحمه الله: ابتليت بهذا مرة فصبرت. وهذا لأن إجابة الدعوة سنة. قال عليه الصلاة والسلام: من لم يجب الدعوة فقد عصى أبا القاسم فلا يتركها لما اقترن بها من البدعة من غيره"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever is invited to a wedding feast or a meal and finds amusement or singing there may sit and eat — Abū Ḥanīfa said: I was tried with this once and bore it — because answering the invitation is a sunna; the Prophet ﷺ said: \"whoever does not answer the invitation has disobeyed Abū l-Qāsim\"; so he does not leave it for an innovation others joined to it.",
+      "tr": "Bir düğün yemeğine ya da yemeğe davet edilip orada eğlence ya da şarkı bulan oturup yiyebilir — Ebû Hanîfe: Bununla bir kez sınandım ve sabrettim, dedi — çünkü davete icabet sünnettir; Peygamber ﷺ: \"Davete icabet etmeyen Ebu'l-Kâsım'a isyan etmiştir\" dedi; başkasının ona kattığı bid'at yüzünden onu bırakmaz.",
+      "ar": "لأن إجابة الدعوة سنة."
+     }
+    },
+    "maliki": {
+     "answer": "required",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 110,
+       "quote": "الوليمة مندوبة بعد البناء يوما وتجب إجابة من عين وإن صائما إن لم يحضر من يتأذى به ومنكر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The wedding feast is recommended, after the marriage is consummated, for one day; answering is owed by one named, even if fasting, provided no one is there who would hurt him, and nothing forbidden.",
+      "tr": "Düğün yemeği, zifaftan sonra bir gün için müstehaptır; ismen davet edilen, oruçlu bile olsa icabet etmek zorundadır — orada kendisine eziyet verecek biri ve münker bir şey yoksa.",
+      "ar": "وتجب إجابة من عين وإن صائما."
+     }
+    },
+    "shafii": {
+     "answer": "required",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 223,
+       "quote": "وليمة العرس سنة وفي قول أو وجه واجبة والإجابة إليها فرض عين وقيل: كفاية وقيل: سنة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The wedding feast is a sunna — in one opinion or view, owed — and answering it is a duty on each person; others said a communal duty, or a sunna.",
+      "tr": "Düğün yemeği sünnettir — bir kavle ya da vecihle vaciptir — ona icabet farz-ı ayındır; farz-ı kifâye ya da sünnet diyenler de olmuştur.",
+      "ar": "والإجابة إليها فرض عين."
+     }
+    },
+    "hanbali": {
+     "answer": "required",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 113,
+       "quote": "باب الوليمة وهي دعوة العرس وهي مستحبة لقول رسول الله صلى الله عليه وسلم لعبد الرحمن بن عوف حين أخبره أنه تزوج: بارك الله لك أولم ولو بشاة 1 والإجابة إليها واجبة لقول رسول الله صلى الله عليه وسلم: ومن لم يجب فقد عصى الله ورسوله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The wedding feast is recommended — the Prophet ﷺ said to ʿAbd al-Raḥmān ibn ʿAwf when he told him he had married: \"may Allah bless you; give a feast, even with one sheep\" — and answering it is owed, by his word: \"whoever does not answer has disobeyed Allah and His Messenger\".",
+      "tr": "Düğün yemeği müstehaptır — Peygamber ﷺ evlendiğini haber veren Abdurrahman b. Avf'a \"Allah mübarek kılsın; bir koyunla da olsa ziyafet ver\" dedi — ona icabet vaciptir; \"icabet etmeyen Allah'a ve Resûlüne isyan etmiştir\" sözüyle.",
+      "ar": "والإجابة إليها واجبة."
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,358 @@
+{
+ "id": "buyu.riba",
+ "path": {
+  "en": [
+   "Sales",
+   "Usury of excess (ribā al-faḍl)"
+  ],
+  "tr": [
+   "Alışveriş",
+   "Fazlalık ribâsı"
+  ],
+  "ar": [
+   "البيوع",
+   "ربا الفضل"
+  ]
+ },
+ "title": {
+  "en": "Like for like, hand to hand: the cause of usury, the ʿarāyā, and the buy-back (ʿīna)",
+  "tr": "Mislen bi-mislin, peşin: ribânın illeti, arâyâ ve îne",
+  "ar": "الربا: العلة، والعرايا، والعينة"
+ },
+ "lead": {
+  "en": "All four take the ḥadīth of the six things — gold, silver, wheat, barley, dates and salt — and extend it by a cause (ʿilla), but each finds a different cause; the answer decides, for example, whether one egg may be sold for two. They also differ on the ʿarāyā — selling fresh dates on the palm for an estimated amount of dry ones — and on the ʿīna: selling on credit and buying the thing back for less in cash.",
+  "tr": "Dördü de altı şey hadisini — altın, gümüş, buğday, arpa, hurma ve tuz — alır ve bir illetle genişletir, ama her biri farklı bir illet bulur; cevap, örneğin bir yumurtanın ikiye satılıp satılamayacağını belirler. Arâyâda — ağaçtaki yaş hurmayı tahmini kuru hurmayla satmakta — ve îne'de — veresiye satıp malı peşin olarak daha ucuza geri almakta — da ayrılırlar.",
+  "ar": "اتفقوا على الأصناف الستة واختلفوا في العلة، وفي العرايا، وفي بيع العينة."
+ },
+ "questions": [
+  {
+   "id": "cause",
+   "text": {
+    "en": "What is the cause (ʿilla) that makes a foodstuff subject to the rule of excess?",
+    "tr": "Bir yiyeceği fazlalık ribâsına tabi kılan illet nedir?",
+    "ar": "ما علة ربا الفضل في المطعومات؟"
+   },
+   "answers": [
+    {
+     "id": "measure",
+     "label": {
+      "en": "being sold by measure or weight, with sameness of kind",
+      "tr": "ölçü ya da tartıyla satılması ve cins birliği",
+      "ar": "الكيل أو الوزن مع الجنس"
+     }
+    },
+    {
+     "id": "staple",
+     "label": {
+      "en": "being a staple that keeps",
+      "tr": "saklanabilen temel gıda olması",
+      "ar": "الاقتيات والادخار"
+     }
+    },
+    {
+     "id": "food",
+     "label": {
+      "en": "being food",
+      "tr": "yiyecek olması",
+      "ar": "الطعم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:275"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "measure",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 87,
+       "quote": "الربا محرم كل مكيل أو موزون إذا بيع بجنسه متفاضلا فالعلة فيه الكيل مع الجنس مع الجنس أو الوزن مع الجنس"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Measure with sameness of kind, or weight with sameness of kind.",
+      "tr": "Cins birliğiyle ölçü ya da cins birliğiyle tartı.",
+      "ar": "الكيل مع الجنس أو الوزن مع الجنس."
+     }
+    },
+    "maliki": {
+     "answer": "staple",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 147,
+       "quote": "علة طعام الربا افتيات وادخار وهل لغلبة العيش؟ تأويلان"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Being a staple and storable; whether it must also be what people mostly live on is read two ways.",
+      "tr": "Temel gıda ve saklanabilir olmak; çoğunlukla geçim kaynağı olması da gerekir mi, iki yorum vardır.",
+      "ar": "الاقتيات والادخار، وفي اشتراط غلبة العيش تأويلان."
+     }
+    },
+    "shafii": {
+     "answer": "food",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 96,
+       "quote": "إذا بيع الطعام بالطعام إن كانا جنسا اشترط الحلول والمماثلة والتقابض قبل التفرق أو جنسين كحنطة وشعير جاز التفاضل واشترط الحلول والتقابض والطعام ما قصد للطعم اقتياتا أو تفكها أو تداويا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Any food: what is meant for eating as a staple, a fruit or a remedy.",
+      "tr": "Her yiyecek: temel gıda, meyve ya da ilaç olarak yenmek için olan.",
+      "ar": "الطعام ما قصد للطعم اقتياتًا أو تفكهًا أو تداويًا."
+     }
+    },
+    "hanbali": {
+     "answer": "measure",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 3,
+       "page": 251,
+       "quote": "والأشهر عن إمامنا ومختار عامة الأصحاب: أن علة الربا في النقدين، كونهما موزوني جنس وفي الأعيان الباقية: كونها مكيلات جنس فيجري الربا في كل مكيل، أو موزون بجنسه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The best-known report from Aḥmad, chosen by most of the school: weight with kind for gold and silver, measure with kind for the rest.",
+      "tr": "Ahmed'den en meşhur rivayet ve mezhebin çoğunun tercihi: altın ve gümüşte cinsle tartı, diğerlerinde cinsle ölçü.",
+      "ar": "الأشهر عن أحمد ومختار عامة الأصحاب: الوزن مع الجنس في النقدين، والكيل مع الجنس في الباقي."
+     }
+    }
+   }
+  },
+  {
+   "id": "araya",
+   "text": {
+    "en": "May fresh dates on the palm be sold for an estimated amount of dry dates (ʿarāyā)?",
+    "tr": "Ağaçtaki yaş hurma, tahmini miktarda kuru hurmayla satılabilir mi (arâyâ)?",
+    "ar": "هل يجوز بيع العرايا؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no: this is the forbidden muzābana; the ʿariyya is a gift",
+      "tr": "hayır: bu yasak müzâbenedir; ariyye bir bağıştır",
+      "ar": "لا يجوز، والعرية عطية"
+     }
+    },
+    {
+     "id": "giver",
+     "label": {
+      "en": "only for the one who gave the palm's fruit, up to five wasqs",
+      "tr": "yalnız ağacın meyvesini bağışlayan için, beş veske kadar",
+      "ar": "رخص للمعري في خمسة أوسق فأقل"
+     }
+    },
+    {
+     "id": "below_five",
+     "label": {
+      "en": "yes, below five wasqs",
+      "tr": "evet, beş vesktan az olunca",
+      "ar": "يجوز فيما دون خمسة أوسق"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 3,
+       "page": 44,
+       "quote": "ولأنه باع مكيلا بمكيل من جنسه فلا تجوز بطريق الخرص كما إذا كانا موضوعين على الأرض، وكذا العنب بالزبيب على هذا. وقال الشافعي رحمه الله: يجوز فيما دون خمسة أوسق لأنه عليه الصلاة والسلام نهى عن المزابنة ورخص في العرايا , وهو أن يباع بخرصها تمرا فيما دون خمسة أوسق . قلنا: العرية: العطية لغة، وتأويله أن يبيع المعرى له ما على النخيل من المعري بتمر مجذوذ، وهو بيع مجازا لأنه لم يملكه فيكون برا مبتدأ"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He has sold a measured thing for a measured thing of its kind, so it is not allowed by estimate, just as if both lay on the ground; grapes for raisins likewise. Al-Shāfiʿī said it is allowed below five wasqs, because the Prophet ﷺ forbade muzābana and licensed the ʿarāyā — selling it by its estimate in dry dates below five wasqs. We say: the ʿariyya is linguistically a gift; it means the one given the fruit sells what is on the palms back to the giver for cut dates — a sale only figuratively, since he did not own it, so it is a fresh act of kindness.",
+      "tr": "Ölçülen bir şeyi kendi cinsinden ölçülen bir şeyle satmıştır, bu yüzden tahminle caiz değildir, ikisi de yerde dursaydı olduğu gibi; üzüm-kuru üzüm de böyledir. Şâfiî, beş vesktan azda caizdir dedi, çünkü Peygamber ﷺ müzâbeneyi yasakladı ve arâyâya ruhsat verdi — onu beş vesktan azda tahminiyle kuru hurmaya satmak. Biz deriz ki: ariyye sözlükte bağıştır; anlamı, kendisine meyve bağışlananın ağaçtakini bağışlayana kesilmiş hurmayla satmasıdır — mecazen satıştır, çünkü ona mâlik olmamıştır; dolayısıyla yeni bir iyiliktir.",
+      "ar": "العرية العطية لغة، وهو بيع مجازا فيكون برا مبتدأ."
+     }
+    },
+    "maliki": {
+     "answer": "giver",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 160,
+       "quote": "ورخص لمعر أو قائم مقامه وإن باشتراء الثمرة فقط اشتراء ثمرة تيبس: كلوز لا كموز إن لفظ بالعربية وبدا صلاحها وكان بخرصها ونوعها يوفي عند الجذاد وفي الذمة وخمسة أوسق فأقل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The one who gave the fruit, or whoever stands in his place — even by buying the fruit alone — is licensed to buy fruit that dries, like almonds, not like bananas, if it is said in Arabic, its ripeness has appeared, and it is by its estimate and of its kind, owed at harvest, as a debt, and five wasqs or less.",
+      "tr": "Meyveyi bağışlayana ya da yerine geçene — yalnız meyveyi satın alarak bile — kuruyan meyveyi, badem gibi, muz gibi değil, Arapça söylenirse, olgunluğu belirmişse, tahminiyle ve kendi türünden, hasatta ödenecek şekilde, zimmette ve beş vesk ya da daha az olarak satın alma ruhsatı verilmiştir.",
+      "ar": "ورخص لمعر اشتراء ثمرة تيبس بخرصها في خمسة أوسق فأقل."
+     }
+    },
+    "shafii": {
+     "answer": "below_five",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 107,
+       "quote": "ولا الرطب على النخل بثمر وهو المزابنة ويرخص في العرايا وهو بيع الرطب على النخل بتمر في الأرض أو العنب في الشجر بزبيب فيما دون خمسة أوسق ولو زاد في صفقتين جاز ويشترط التقابض بتسليم الثمر كيلا والتخلية في النخل والأظهر أنه لا يجوز في سائر الثمار وأنه لا يختص بالفقراء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Nor (may) fresh dates on the palm (be sold) for dry dates — that is muzābana — but the ʿarāyā are licensed: selling fresh dates on the palm for dry dates on the ground, or grapes on the vine for raisins, below five wasqs; if more in two deals, it is allowed. Taking possession is required — the dry dates by measure, the palm by handing it over. The more evident view is that it is not allowed for other fruits, and that it is not limited to the poor.",
+      "tr": "Ağaçtaki yaş hurma da kuru hurmayla (satılamaz) — bu müzâbenedir — ama arâyâya ruhsat verilmiştir: ağaçtaki yaş hurmayı yerdeki kuru hurmayla ya da asmadaki üzümü kuru üzümle beş vesktan azda satmak; iki akitte fazlası caizdir. Kabz şarttır — kuru hurma ölçüyle, ağaç teslimle. En zahir görüş, diğer meyvelerde caiz olmadığı ve fakirlere özgü olmadığıdır.",
+      "ar": "ويرخص في العرايا فيما دون خمسة أوسق، ولا يختص بالفقراء."
+     }
+    },
+    "hanbali": {
+     "answer": "below_five",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 54,
+       "quote": "وقد نهى رسول الله صلى الله عليه وسلم عن المزابنة وهو شراء التمر بالتمر في رءوس النخل ورخص في بيع العرايا فيما دون خمسة أوسق أن تباع بخرصها يأكلها أهلها رطبا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The Messenger of Allah ﷺ forbade muzābana — buying dates for dates on the palm-heads — and licensed the sale of ʿarāyā below five wasqs, sold by their estimate, for their owners to eat fresh.",
+      "tr": "Resûlullah ﷺ müzâbeneyi — ağaç başındaki hurmayı hurmayla satın almayı — yasakladı ve arâyâ satışına, beş vesktan azda, tahminleriyle satılıp sahiplerinin yaş olarak yemesi için ruhsat verdi.",
+      "ar": "ورخص في بيع العرايا فيما دون خمسة أوسق."
+     }
+    }
+   }
+  },
+  {
+   "id": "ina",
+   "text": {
+    "en": "May a seller who sold on credit buy the thing back for less, before the price is paid (ʿīna)?",
+    "tr": "Veresiye satan kişi, bedel ödenmeden malı daha ucuza geri alabilir mi (îne)?",
+    "ar": "هل يجوز بيع العينة؟"
+   },
+   "answers": [
+    {
+     "id": "void",
+     "label": {
+      "en": "no: the second sale is not valid",
+      "tr": "hayır: ikinci satış sahih değildir",
+      "ar": "لا يجوز البيع الثاني"
+     }
+    },
+    {
+     "id": "disliked",
+     "label": {
+      "en": "it is valid, though disliked",
+      "tr": "sahihtir ama mekruhtur",
+      "ar": "يصح مع الكراهة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "void",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 3,
+       "page": 47,
+       "quote": "ومن اشترى جارية بألف درهم حالة أو نسيئة فقبضها ثم باعها من البائع بخمسمائة قبل أن ينقد الثمن الأول لا يجوز البيع الثاني وقال الشافعي رحمه الله: يجوز لأن الملك قد تم فيها بالقبض فصار البيع من البائع ومن غيره سواء وصار كما لو باع بمثل الثمن الأول أو بالزيادة أو بالعرض. ولنا قول عائشة رضي الله عنها: لتلك المرأة وقد باعت بستمائة بعدما اشترت بثمانمائة: بئسما شريت واشتريت، أبلغي زيد بن أرقم أن الله تعالى أبطل حجه وجهاده مع رسول الله صلى الله عليه وسلم إن لم يتب؛ ولأن الثمن لم يدخل في ضمانه فإذا وصل إليه المبيع ووقعت المقاصة بقي له فضل خمسمائة وذلك بلا عوض"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever buys a slave woman for a thousand dirhams, cash or on credit, takes her, then sells her back to the seller for five hundred before paying the first price — the second sale is not allowed. Al-Shāfiʿī said it is allowed, since ownership was complete on taking her. Ours is the word of ʿĀʾisha to the woman who sold for six hundred after buying for eight hundred: \"how evil what you sold and bought; tell Zayd ibn Arqam that Allah has voided his Hajj and his jihad with the Messenger of Allah ﷺ unless he repents\"; and because when the goods return to him and the debts are set off, five hundred remain to him for nothing.",
+      "tr": "Bir câriyeyi peşin ya da veresiye bin dirheme satın alıp teslim alan, sonra ilk bedeli ödemeden onu satıcıya beş yüze satarsa ikinci satış caiz değildir. Şâfiî, teslimle mülkiyet tamamlandığı için caizdir dedi. Bizimki Âişe'nin sekiz yüze alıp altı yüze satan kadına sözüdür: \"Ne kötü sattın ve aldın; Zeyd b. Erkam'a bildir ki tövbe etmezse Allah onun Resûlullah ﷺ ile yaptığı haccını ve cihadını boşa çıkarmıştır\"; ayrıca mal ona dönüp borçlar takas edilince beş yüz karşılıksız ona kalır.",
+      "ar": "باعها من البائع بخمسمائة قبل أن ينقد الثمن الأول لا يجوز البيع الثاني."
+     }
+    },
+    "maliki": {
+     "answer": "void",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 150,
+       "quote": "ومنع للتهمة ما كثر قصده: كبيع وسلف وسلف بمنفعة لا ما قل: كضمان بجعل أو أسلفني وأسلفك فمن باع لأجل ثم اشتراه بجنس ثمنه من عين وطعام وعرض: فإما نقداء أو لأجل أو أقل أو أكثر بمثل الثمن أو أقل أو أكثر يمنع منها ثلاث وهي ما تعجل فيه الأقل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "What is often intended is forbidden on suspicion — like a sale with a loan, or a loan bringing a benefit — not what is rarely intended. So whoever sells on credit and buys it back for its price's kind, in coin, food or goods, cash or on credit, for the same price, less or more: three of these cases are forbidden, those in which the lesser sum is paid first.",
+      "tr": "Çokça kastedilen şey töhmet sebebiyle yasaktır — satışla birlikte borç, ya da menfaat getiren borç gibi — az kastedilen değil. Dolayısıyla veresiye satıp bedelinin cinsinden — para, yiyecek ya da mal — peşin ya da vadeli, aynı bedele, daha azına ya da fazlasına geri alanın durumlarından üçü yasaktır: az olanın önce ödendiği durumlar.",
+      "ar": "فمن باع لأجل ثم اشتراه … يمنع منها ثلاث وهي ما تعجل فيه الأقل."
+     }
+    },
+    "shafii": {
+     "answer": "disliked",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "tuhfa",
+       "vol": 4,
+       "page": 322,
+       "quote": "وقد يكره كبيع العينة وكل بيع اختلف في حله كالحيل المخرجة عن الربا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(A sale) may be disliked, like the ʿīna sale and every sale whose lawfulness is disputed, such as the devices for getting round usury.",
+      "tr": "(Satış) mekruh olabilir; îne satışı ve helalliği ihtilaflı her satış gibi, ribâdan kurtaran hileler gibi.",
+      "ar": "وقد يكره كبيع العينة."
+     }
+    },
+    "hanbali": {
+     "answer": "void",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 3,
+       "page": 185,
+       "quote": "فصل ومن باع سلعة بنسيئة أي بثمن مؤجل (أو بثمن) حال (لم يقبضه صح) الشراء حيث لا مانع (وحرم عليه) أي: على بائعها (شراؤها ولم يصح) منه شراؤها (نصا بنفسه أو بوكيله ب) نقد من جنس الأول (أقل مما باعها) به (بنقد) أي حال (أو نسيئة ولو بعد حل أجله) أي: أجل الثمن الأول (نصا) نقله ابن القاسم وسندي لما روى غندر عن شعبة عن أبي إسحاق السبيعي عن امرأته العالية قالت «دخلت أنا وأم ولد زيد بن أرقم على عائشة فقالت أم ولد زيد بن أرقم إني بعت غلاما من زيد بثمانمائة درهم إلى العطاء ثم اشتريته منه بستمائة درهم نقدا فقالت لها: بئس ما اشتريت وبئس ما شريت أبلغي زيدا أن جهاده مع رسول الله - صلى الله عليه وسلم - بطل، إلا أن يتوب» رواه أحمد وسعيد. ولا تقول مثل ذلك إلا توقيفا ولأنه ذريعة إلى الربا ليستبيح بيع ألف بنحو خمسمائة إلى أجل والذرائع معتبرة في الشرع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever sells goods on credit, or for a cash price not yet received, may not buy them back — and it is not valid, by Aḥmad's text — himself or through an agent, for less of the same coin, cash or credit, even after the term is due; by the report of the mother of Zayd ibn Arqam's child, who sold a slave to Zayd for eight hundred on credit and bought him back for six hundred cash, and ʿĀʾisha said: \"how evil what you bought and sold; tell Zayd his jihad with the Messenger of Allah ﷺ is void unless he repents\" (Aḥmad, Saʿīd) — she would only say so from the Prophet — and because it is a means to usury, and means count in the law.",
+      "tr": "Malı veresiye ya da henüz tahsil etmediği peşin bedelle satan, onu kendisi ya da vekili aracılığıyla aynı paradan daha azına, peşin ya da vadeli, vade dolduktan sonra bile geri alamaz ve bu, Ahmed'in nassıyla sahih değildir; Zeyd b. Erkam'ın ümmü veledinin Zeyd'e bir köleyi sekiz yüze veresiye satıp altı yüze peşin geri aldığı, Âişe'nin de \"ne kötü aldın ve sattın; Zeyd'e bildir ki tövbe etmezse Resûlullah ﷺ ile yaptığı cihad boşa çıkmıştır\" dediği rivayetle (Ahmed, Saîd) — bunu ancak Peygamber'den işiterek söyler — ve bu ribâya bir vasıta olduğu ve vasıtalar şeriatta muteber olduğu için.",
+      "ar": "وحرم عليه شراؤها ولم يصح بأقل مما باعها."
+     }
+    }
+   }
+  }
+ ]
+}

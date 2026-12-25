@@ -1,0 +1,255 @@
+{
+ "id": "talaq.ihdad",
+ "path": {
+  "en": [
+   "Divorce",
+   "Mourning"
+  ],
+  "tr": [
+   "Talâk",
+   "Yas (ihdâd)"
+  ],
+  "ar": [
+   "الطلاق",
+   "الإحداد"
+  ]
+ },
+ "title": {
+  "en": "Mourning: who must give up adornment during the waiting period?",
+  "tr": "Yas: iddet süresince kim süsü bırakmalıdır?",
+  "ar": "الإحداد: على من يجب؟"
+ },
+ "lead": {
+  "en": "All four require a Muslim widow to give up perfume, adornment and kohl for her waiting period. They differ over a wife divorced irrevocably, and over a widow of the People of the Book.",
+  "tr": "Dördü de Müslüman dul kadından iddeti boyunca kokuyu, süsü ve sürmeyi bırakmasını ister. Bâin talâkla boşanan kadında ve Ehl-i kitaptan dul kadında ayrılırlar.",
+  "ar": "يجب الإحداد على المسلمة المتوفى عنها، واختلفوا في المبانة، والكتابية."
+ },
+ "questions": [
+  {
+   "id": "bain",
+   "text": {
+    "en": "Must a wife divorced irrevocably mourn during her waiting period?",
+    "tr": "Bâin talâkla boşanmış kadın bekleme süresinde yas tutmak zorunda mı?",
+    "ar": "هل يجب الإحداد على المطلقة البائن؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, as a widow does",
+      "tr": "evet, dul gibi",
+      "ar": "نعم كالمتوفى عنها"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no, only the widow",
+      "tr": "hayır, yalnız dul",
+      "ar": "لا، المتوفى عنها فقط"
+     }
+    },
+    {
+     "id": "recommended",
+     "label": {
+      "en": "not required, but recommended",
+      "tr": "gerekmez ama müstehaptır",
+      "ar": "لا يجب ويستحب"
+     }
+    },
+    {
+     "id": "permitted",
+     "label": {
+      "en": "not required; permitted",
+      "tr": "gerekmez; mubahtır",
+      "ar": "لا يجب ويباح"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:234"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 170,
+       "quote": "وعلى المبتوتة والمتوفى عنها زوجها - إذا كانت بالغة مسلمة - الإحداد وهو: ترك الطيب والزينة والدهن والكحل إلا من عذر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The irrevocably divorced and the widow, if adult and Muslim, must mourn: no perfume, adornment, oil or kohl except for need.",
+      "tr": "Bâin boşanan ve dul, ergen ve Müslüman ise yas tutar: ihtiyaç dışında koku, süs, yağ ve sürme yok.",
+      "ar": "على المبتوتة والمتوفى عنها الإحداد."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 131,
+       "quote": "وتركت المتوفى عنها فقط وإن صغرت ولو كتابية ومفقودا زوجها التزين بالمصبوغ"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Only the widow — even young, even a Christian or Jewish wife — gives up dyed adornment.",
+      "tr": "Yalnız dul — küçük, hatta Ehl-i kitap olsa bile — boyalı süsü bırakır.",
+      "ar": "تركت المتوفى عنها فقط التزين."
+     }
+    },
+    "shafii": {
+     "answer": "recommended",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 256,
+       "quote": "ويجب الإحداد على معتد وفاة لا رجعية ويستحب لبائن وفي قول يجب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Required for the widow, not for a revocably divorced wife, and recommended for the irrevocably divorced; one opinion makes it required.",
+      "tr": "Dul için vacip, ric'î boşanan için değil; bâin boşanan için müstehap; bir görüşe göre vaciptir.",
+      "ar": "يجب على معتد وفاة لا رجعية ويستحب لبائن."
+     }
+    },
+    "hanbali": {
+     "answer": "permitted",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 5,
+       "page": 428,
+       "quote": "(ويباح) الإحداد (لبائن) كالمطلقة ثلاثا والمختلعة بالإجماع ذكره في المبدع لكن لا يسن، قاله في الرعاية ولا يجب لظاهر الأحاديث"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Permitted for the irrevocably divorced, but not recommended (al-Riʿāya) and not required.",
+      "tr": "Bâin boşanan için mubahtır ama sünnet değildir (er-Riâye) ve vacip değildir.",
+      "ar": "يباح الإحداد لبائن لكن لا يسن ولا يجب."
+     }
+    }
+   }
+  },
+  {
+   "id": "kitabiyya",
+   "text": {
+    "en": "Must a widow of the People of the Book married to a Muslim keep the mourning?",
+    "tr": "Müslümanla evli Ehl-i kitaptan dul kadın yas tutmak zorunda mıdır?",
+    "ar": "هل يجب الإحداد على الكتابية المتوفى عنها زوجها المسلم؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no: there is no mourning for a non-Muslim woman",
+      "tr": "hayır: gayrimüslim kadına yas yoktur",
+      "ar": "لا إحداد على كافرة"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 2,
+       "page": 278,
+       "quote": "ولا حداد على كافرة لأنها غير مخاطبة بحقوق الشرع ولا على صغيرة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "There is no mourning for a non-Muslim woman, because she is not addressed by the rights of the law; nor for a girl not yet of age.",
+      "tr": "Gayrimüslim kadına yas yoktur, çünkü şeriatın haklarıyla muhatap değildir; ergenliğe ermemiş kıza da yoktur.",
+      "ar": "ولا حداد على كافرة."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 131,
+       "quote": "وتركت المتوفى عنها فقط وإن صغرت ولو كتابية ومفقودا زوجها التزين بالمصبوغ ولو أدكن إن وجد غيره إلا الأسود والتحلي والتطيب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Only the widow — even a young girl, even one of the People of the Book, even one whose husband is missing — leaves off adorning herself with dyed clothing, even dark, if she has other — except black — and jewellery and perfume.",
+      "tr": "Yalnız kocası ölen kadın — küçük olsa, Ehl-i kitaptan olsa, kocası kayıp olsa bile — başka elbisesi varsa koyu bile olsa boyalı elbiseyle süslenmeyi — siyah hariç — ziyneti ve kokuyu bırakır.",
+      "ar": "وتركت المتوفى عنها فقط وإن صغرت ولو كتابية التزين."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "tuhfa",
+       "vol": 8,
+       "page": 254,
+       "quote": "(ويجب الإحداد على معتدة وفاة) بأي وصف كانت للخبر المتفق عليه «لا يحل لامرأة تؤمن بالله واليوم الآخر أن تحد على ميت فوق ثلاث إلا على زوج أربعة أشهر وعشرا» أي فإنه يحل لها الإحداد عليه هذه المدة أي يجب؛ لأن ما جاز بعد امتناعه وجب وللإجماع على إرادته إلا ما حكي عن الحسن البصري وذكر الأيمان للغالب أو؛ لأنه أبعث على الامتثال وإلا فمن لها أمان يلزمها ذلك أيضا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Mourning is owed by a woman in the waiting period of death, whatever her description, by the agreed hadith \"it is not lawful for a woman who believes in Allah and the Last Day to mourn a dead man more than three days, except for a husband: four months and ten\" … the mention of faith is for the common case, or because it urges compliance; otherwise a woman under protection owes it too.",
+      "tr": "Yas, vasfı ne olursa olsun vefat iddeti bekleyen kadına vaciptir; \"Allah'a ve ahiret gününe inanan bir kadının bir ölü için üç günden fazla yas tutması helal değildir, koca hariç: dört ay on gün\" müttefekun aleyh hadisiyle … imanın anılması çoğunluk için ya da emre uymaya daha çok teşvik ettiği içindir; yoksa koruma (emân) altındaki kadına da gerekir.",
+      "ar": "ويجب الإحداد على معتدة وفاة بأي وصف كانت … فمن لها أمان يلزمها ذلك أيضا."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 5,
+       "page": 429,
+       "quote": "(والمسلمة والذمية والمكلفة وغيرها فيه) أي الإحداد سواء لعموم الأدلة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The Muslim woman and the dhimmī, the legally responsible and the one who is not, are alike in it (the mourning), by the generality of the evidence.",
+      "tr": "Müslüman ve zimmî, mükellef olan ve olmayan kadın onda (yasta) eşittir, delillerin umumuyla.",
+      "ar": "والمسلمة والذمية فيه سواء."
+     }
+    }
+   }
+  }
+ ]
+}

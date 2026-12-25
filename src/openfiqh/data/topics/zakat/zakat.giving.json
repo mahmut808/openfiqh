@@ -1,0 +1,871 @@
+{
+ "id": "zakat.giving",
+ "path": {
+  "en": [
+   "Zakat",
+   "Paying it, and the alms of the Fiṭr"
+  ],
+  "tr": [
+   "Zekât",
+   "Ödeme ve fıtır sadakası"
+  ],
+  "ar": [
+   "الزكاة",
+   "الإخراج وزكاة الفطر"
+  ]
+ },
+ "title": {
+  "en": "Paying zakat: its value, its recipients, paying early, and the alms of breaking the fast",
+  "tr": "Zekâtın ödenmesi: değeri, alanları, erken ödeme ve fıtır sadakası",
+  "ar": "إخراج الزكاة: القيمة، والأصناف، والتعجيل، وزكاة الفطر"
+ },
+ "lead": {
+  "en": "The four agree that zakat goes to the eight kinds named in the Qur'an, and that the alms of the Fiṭr are due for oneself and one's dependants at the end of Ramadan. They part over paying the value instead of the thing itself, over whether every kind must receive a share, over paying before the year is out, over how much wheat makes the alms of the Fiṭr, who pays it for a wife or a non-Muslim slave, whether it may go to a poor dhimmī, and the moment it falls due.",
+  "tr": "Dördü de zekâtın Kur'an'da sayılan sekiz sınıfa gittiğinde ve fıtır sadakasının Ramazan sonunda kişinin kendisi ve bakmakla yükümlü olduğu kimseler için gerektiğinde birleşir. Malın kendisi yerine değerini ödemekte, her sınıfa pay verilip verilmeyeceğinde, yıl dolmadan ödemekte, fıtır sadakasının ne kadar buğday olduğunda, eş ve gayrimüslim köle için onu kimin ödeyeceğinde, fakir bir zimmîye verilip verilemeyeceğinde ve vaktinin ne zaman girdiğinde ayrılırlar.",
+  "ar": "اتفقوا على مصارف الزكاة الثمانية وعلى وجوب الفطرة عن النفس ومن يمونه، واختلفوا في القيمة، وتعميم الأصناف، والتعجيل، وقدر البر، وفطرة الزوجة والعبد الكافر، ودفعها إلى الذمي، ووقت الوجوب."
+ },
+ "questions": [
+  {
+   "id": "value",
+   "text": {
+    "en": "May zakat — the alms of the Fiṭr included — be paid in its value, in money, instead of the thing due?",
+    "tr": "Zekât — fıtır sadakası dahil — gereken malın yerine değeriyle, parayla ödenebilir mi?",
+    "ar": "هل يجزئ إخراج القيمة في الزكاة وزكاة الفطر؟"
+   },
+   "answers": [
+    {
+     "id": "allowed",
+     "label": {
+      "en": "yes, it is valid",
+      "tr": "evet, geçerlidir",
+      "ar": "نعم، تجزئ"
+     }
+    },
+    {
+     "id": "not",
+     "label": {
+      "en": "no, it is not valid",
+      "tr": "hayır, geçerli değildir",
+      "ar": "لا تجزئ"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "abudawud:1599"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "allowed",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 55,
+       "quote": "ويجوز دفع القيم في الزكاة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The aim is to meet the poor person's need, which value meets.",
+      "tr": "Amaç fakirin ihtiyacını gidermektir; değer de bunu karşılar.",
+      "ar": "المقصود سد خلة الفقير، وهو يحصل بالقيمة."
+     }
+    },
+    "maliki": {
+     "answer": "not",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 60,
+       "quote": "أو طاع بدفعها لجائر في صرفها أو بقيمة: لم تجز"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among what does not count as zakat; gold for silver and silver for gold, at the day's rate, is allowed.",
+      "tr": "Zekât yerine geçmeyenler arasında; altın yerine gümüş ve gümüş yerine altın, günün kuruyla caizdir.",
+      "ar": "من جملة ما لا يجزئ، ويجوز إخراج ذهب عن ورق وعكسه بصرف الوقت."
+     }
+    },
+    "shafii": {
+     "answer": "not",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "tuhfa",
+       "vol": 3,
+       "page": 324,
+       "quote": "فلا تجزئ قيمة ومعيب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Said of the alms of the Fiṭr, which must be grain of the staple food.",
+      "tr": "Fıtır sadakası için söylenmiştir; onun bölgenin temel gıdasından tane olması gerekir.",
+      "ar": "قيل في زكاة الفطر، والواجب فيها الحب من غالب القوت."
+     }
+    },
+    "hanbali": {
+     "answer": "not",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 195,
+       "quote": "(ولا يجزئ إخراج القيمة سواء كان حاجة، أو مصلحة، أو في الفطرة أو لا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whether out of need or for a benefit, in the Fiṭr or otherwise.",
+      "tr": "İhtiyaç ya da maslahat için olsun, fitrede ya da başka zekâtta olsun.",
+      "ar": "سواء كان لحاجة أو مصلحة، في الفطرة أو غيرها."
+     }
+    }
+   }
+  },
+  {
+   "id": "categories",
+   "text": {
+    "en": "Must zakat be shared among all the kinds of recipients present, or may it go to one kind?",
+    "tr": "Zekâtın mevcut bütün sınıflara paylaştırılması mı gerekir, yoksa tek sınıfa verilebilir mi?",
+    "ar": "هل يجب استيعاب الأصناف أم يجوز الدفع إلى صنف واحد؟"
+   },
+   "answers": [
+    {
+     "id": "one",
+     "label": {
+      "en": "one kind is enough",
+      "tr": "tek sınıf yeter",
+      "ar": "يجزئ صنف واحد"
+     }
+    },
+    {
+     "id": "all",
+     "label": {
+      "en": "all the kinds present",
+      "tr": "mevcut bütün sınıflar",
+      "ar": "يجب استيعاب الموجودين"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:9:60"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "one",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 59,
+       "quote": "وللمالك أن يدفع إلى كل واحد منهم وله أن يقتصر على صنف واحد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The verse names where zakat may go, not shares that must each be filled.",
+      "tr": "Âyet zekâtın verilebileceği yerleri sayar; her birine pay verme zorunluluğu koymaz.",
+      "ar": "الآية لبيان المصارف لا لإيجاب الاستيعاب."
+     }
+    },
+    "maliki": {
+     "answer": "one",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 59,
+       "quote": "وندب إيثار المضطر دون عموم الأصناف"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The neediest is preferred; covering every kind is not even recommended.",
+      "tr": "En muhtaç olan öne alınır; bütün sınıfları kapsamak müstehap bile değildir.",
+      "ar": "يُندب إيثار المضطر لا تعميم الأصناف."
+     }
+    },
+    "shafii": {
+     "answer": "all",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 202,
+       "quote": "فصل يجب استيعاب الأصناف إن قسم الإمام وهناك عامل وإلا فالقسمة على سبعة فإن فقد بعضهم فعلى الموجودين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "When the owner divides it there are seven shares (no collector); whatever kinds are present must each receive.",
+      "tr": "Sahibi dağıtırsa pay yedidir (âmil yok); mevcut olan her sınıf almalıdır.",
+      "ar": "إذا قسم المالك فعلى سبعة، ويعطى كل صنف موجود."
+     }
+    },
+    "hanbali": {
+     "answer": "one",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 39,
+       "quote": "فهؤلاء هم أهل الزكاة لا يجوز دفعها إلى غيرهم ويجوز دفعها إلى واحد منهم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The Prophet ﷺ had the Banū Zurayq give their alms to Salama ibn Ṣakhr alone.",
+      "tr": "Peygamber ﷺ Benî Züreyk'e sadakalarını yalnız Seleme b. Sahr'a vermelerini emretti.",
+      "ar": "لأنه ﷺ أمر بني زريق بدفع صدقتهم إلى سلمة بن صخر."
+     }
+    }
+   }
+  },
+  {
+   "id": "fitr_wheat",
+   "text": {
+    "en": "How much wheat is the alms of the Fiṭr for each person?",
+    "tr": "Fıtır sadakası buğdaydan kişi başı ne kadardır?",
+    "ar": "كم قدر زكاة الفطر من البر عن كل نفس؟"
+   },
+   "answers": [
+    {
+     "id": "half",
+     "label": {
+      "en": "half a ṣāʿ",
+      "tr": "yarım sâ'",
+      "ar": "نصف صاع"
+     }
+    },
+    {
+     "id": "full",
+     "label": {
+      "en": "a whole ṣāʿ",
+      "tr": "bir sâ'",
+      "ar": "صاع كامل"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "bukhari:1503"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "half",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 61,
+       "quote": "والفطرة: نصف صاع من بر أو صاع من تمر أو زبيب أو شعير"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Of dates, raisins or barley, a whole ṣāʿ.",
+      "tr": "Hurma, kuru üzüm ya da arpadan bir sâ'.",
+      "ar": "ومن التمر والزبيب والشعير صاع."
+     }
+    },
+    "maliki": {
+     "answer": "full",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 60,
+       "quote": "يجب بالسنة صاع أو جزؤه عنه فضل عن قوته وقوت عياله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "From the most common staple of the land.",
+      "tr": "Beldenin en yaygın temel gıdasından.",
+      "ar": "من غالب قوت البلد."
+     }
+    },
+    "shafii": {
+     "answer": "full",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 71,
+       "quote": "وهو صاع وهو ستمائة درهم وثلاثة وتسعون درهما وثلث. قلت: والأصح ستمائة وخمسة وثمانون درهما وخمسة أسباع درهم لما سبق في زكاة النبات والله أعلم وجنسه القوت المعشر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Of the staple food that owes the tenth.",
+      "tr": "Öşre tâbi temel gıdadan.",
+      "ar": "من القوت المعشر."
+     }
+    },
+    "hanbali": {
+     "answer": "full",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 38,
+       "quote": "وقدر الفطرة صاع من البر أو الشعير أو دقيقهما أو سويقهما أو من التمر أو الزبيب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Wheat, barley, their flour, dates or raisins.",
+      "tr": "Buğday, arpa, unları, hurma ya da kuru üzüm.",
+      "ar": "من البر أو الشعير أو دقيقهما أو التمر أو الزبيب."
+     }
+    }
+   }
+  },
+  {
+   "id": "fitr_wife",
+   "text": {
+    "en": "Who pays the alms of the Fiṭr for a wife?",
+    "tr": "Zevcenin fıtır sadakasını kim verir?",
+    "ar": "على من تجب فطرة الزوجة؟"
+   },
+   "answers": [
+    {
+     "id": "husband",
+     "label": {
+      "en": "her husband",
+      "tr": "kocası",
+      "ar": "الزوج"
+     }
+    },
+    {
+     "id": "herself",
+     "label": {
+      "en": "she herself",
+      "tr": "kendisi",
+      "ar": "هي نفسها"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "bukhari:1503"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "herself",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 61,
+       "quote": "ولا يؤدي عن زوجته ولا عن أولاده الكبار وإن كانوا في عياله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He pays for himself, his young children and his slaves — not for his wife or grown children.",
+      "tr": "Kendisi, küçük çocukları ve köleleri için verir — zevcesi ve büyük çocukları için değil.",
+      "ar": "يخرج عن نفسه وأولاده الصغار ومماليكه، لا عن زوجته وأولاده الكبار."
+     }
+    },
+    "maliki": {
+     "answer": "husband",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 60,
+       "quote": "وعن كل مسلم يمونه بقرابة أو زوجية وإن لأب وخادمها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "For every Muslim whom he must keep, by kinship or by marriage.",
+      "tr": "Akrabalık ya da evlilikle nafakası üzerinde olan her Müslüman için.",
+      "ar": "عن كل مسلم يمونه بقرابة أو زوجية."
+     }
+    },
+    "shafii": {
+     "answer": "husband",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 70,
+       "quote": "ومن لزمه فطرته لزمه فطرة من تلزمه نفقته لكن لا يلزم المسلم فطرة العبد والقريب والزوجة الكفار"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The alms follow the duty of keep — but not for dependants who are not Muslim.",
+      "tr": "Fitre nafaka yükümlülüğüne tâbidir — ama Müslüman olmayan bakmakla yükümlü olunanlar için değil.",
+      "ar": "الفطرة تتبع النفقة، إلا في الكافر."
+     }
+    },
+    "hanbali": {
+     "answer": "husband",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 38,
+       "quote": "ومن لزمته فطرة نفسه لزمته فطرة من تلزمه مؤنته ليلة العيد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever must keep her on the night of the ʿĪd.",
+      "tr": "Bayram gecesi nafakası üzerinde olan.",
+      "ar": "من تلزمه مؤنتها ليلة العيد."
+     }
+    }
+   }
+  },
+  {
+   "id": "fitr_time",
+   "text": {
+    "en": "When does the alms of the Fiṭr become due?",
+    "tr": "Fıtır sadakası ne zaman vacip olur?",
+    "ar": "متى تجب زكاة الفطر؟"
+   },
+   "answers": [
+    {
+     "id": "dawn",
+     "label": {
+      "en": "at dawn on the day of the Feast",
+      "tr": "bayram günü fecirle",
+      "ar": "بطلوع الفجر يوم الفطر"
+     }
+    },
+    {
+     "id": "disputed",
+     "label": {
+      "en": "disputed: at sunset on the eve or at the dawn",
+      "tr": "ihtilaflı: arife akşamı mı, fecirde mi",
+      "ar": "خلاف: بأول ليلة العيد أو بفجره"
+     }
+    },
+    {
+     "id": "sunset",
+     "label": {
+      "en": "at sunset on the eve of the Feast",
+      "tr": "bayram gecesi güneş batınca",
+      "ar": "بغروب الشمس ليلة الفطر"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "dawn",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 61,
+       "quote": "ووجوب الفطرة يتعلق بطلوع الفجر من يوم الفطر فمن مات قبل ذلك لم تجب فطرته"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is tied to dawn on the day of the Feast: one who dies before it owes none.",
+      "tr": "Bayram günü fecrin doğuşuna bağlıdır: ondan önce ölen için vacip olmaz.",
+      "ar": "وجوب الفطرة يتعلق بطلوع الفجر من يوم الفطر."
+     }
+    },
+    "maliki": {
+     "answer": "disputed",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 60,
+       "quote": "فصل في زكاة الفطر يجب بالسنة صاع أو جزؤه عنه فضل عن قوته وقوت عياله وإن بتسلف وهل بأول ليلة العيد أو بفجره؟ خلاف"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whether it falls due on the first night of the Feast or at its dawn is disputed in the school.",
+      "tr": "Bayram gecesinin başında mı, fecrinde mi vacip olduğu mezhepte ihtilaflıdır.",
+      "ar": "وهل بأول ليلة العيد أو بفجره؟ خلاف."
+     }
+    },
+    "shafii": {
+     "answer": "sunset",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 70,
+       "quote": "باب زكاة الفطر تجب بأول ليلة العيد في الأظهر فتخرج عمن مات بعد الغروب دون من ولد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "At the start of the night of the Feast, in the more evident view: paid for one who dies after sunset, not for one born after it.",
+      "tr": "Daha zahir görüşe göre bayram gecesinin başında: güneş battıktan sonra ölen için verilir, sonra doğan için verilmez.",
+      "ar": "تجب بأول ليلة العيد في الأظهر."
+     }
+    },
+    "hanbali": {
+     "answer": "sunset",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 167,
+       "quote": "وعند غروب الشمس من ليلة الفطر لوجوب زكاة الفطر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Its obligation comes at sunset on the night of the Feast.",
+      "tr": "Vücubu bayram gecesi güneş batınca gelir.",
+      "ar": "تجب عند غروب الشمس من ليلة الفطر."
+     }
+    }
+   }
+  },
+  {
+   "id": "advance",
+   "text": {
+    "en": "May zakat be paid before the year is complete?",
+    "tr": "Zekât yıl dolmadan önce verilebilir mi?",
+    "ar": "هل يجوز تعجيل الزكاة قبل الحول؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, once the nisab is owned",
+      "tr": "evet, nisaba sahip olunduktan sonra",
+      "ar": "نعم إذا ملك النصاب"
+     }
+    },
+    {
+     "id": "month",
+     "label": {
+      "en": "only by about a month",
+      "tr": "yalnız bir ay kadar önce",
+      "ar": "بنحو شهر فقط"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:9:60"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 55,
+       "quote": "فإن قدم الزكاة على الحول وهو مالك للنصاب جاز"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he pays zakat before the year while owning the nisab, it is allowed.",
+      "tr": "Nisaba sahipken zekâtı yıldan önce verirse caizdir.",
+      "ar": "إن قدم الزكاة على الحول وهو مالك للنصاب جاز."
+     }
+    },
+    "maliki": {
+     "answer": "month",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 60,
+       "quote": "لا إن أكره أو نقلت لمثلهم أو قدمت بكشهر في عين وماشية"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It does not fail to count if he was compelled, or it was carried to others like them, or it was paid about a month early, on coin and livestock.",
+      "tr": "Zorlanmışsa, benzerlerine nakledilmişse ya da para ve hayvanda bir ay kadar önce verilmişse geçersiz olmaz.",
+      "ar": "لا إن قدمت بكشهر في عين وماشية."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 73,
+       "quote": "فصل لا يصح تعجيل الزكاة على مالك النصاب ويجوز قبل الحول ولا تعجيل لعامين في الأصح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Zakat cannot be paid early before the nisab is owned, but may be paid before the year; not for two years, in the soundest view.",
+      "tr": "Zekât nisaba sahip olmadan önce erken verilemez, ama yıldan önce verilebilir; en sahih görüşe göre iki yıllık verilemez.",
+      "ar": "لا يصح تعجيل الزكاة على ملك النصاب ويجوز قبل الحول."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 265,
+       "quote": "(فصل ويجوز تعجيل الزكاة) لحديث علي «أن العباس سأل النبي - صلى الله عليه وسلم - في تعجيل صدقته قبل أن تحل، فرخص له في ذلك»"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Paying zakat early is allowed — by the hadith of ʿAlī that al-ʿAbbās asked the Prophet ﷺ about paying his alms before they fell due, and he allowed it.",
+      "tr": "Zekâtı erken vermek caizdir — Hz. Ali'nin, Abbas'ın sadakasını vakti gelmeden vermeyi Peygamber'e ﷺ sorduğu ve onun izin verdiği hadisiyle.",
+      "ar": "يجوز تعجيل الزكاة لحديث العباس."
+     }
+    }
+   }
+  },
+  {
+   "id": "fitr_nonmuslim",
+   "text": {
+    "en": "Does a Muslim pay the fiṭr alms for his non-Muslim slave?",
+    "tr": "Müslüman, gayrimüslim kölesi için fıtır sadakası verir mi?",
+    "ar": "هل يؤدي المسلم الفطرة عن عبده الكافر؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no: only for Muslims he supports",
+      "tr": "hayır: yalnız geçindirdiği Müslümanlar için",
+      "ar": "لا، إنما عمن يمونه من المسلمين"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 114,
+       "quote": "ويؤدي المسلم الفطر عبده الكافر لإطلاق ما روينا ولقوله عليه الصلاة والسلام في حديث ابن عباس رضي الله عنهما أدوا عن كل حر وعبد يهودي أو نصراني أو مجوسي الحديث ولأن السبب قد تحقق والمولى من أهله وفيه خلاف الشافعي رحمه الله لأن الوجوب عنده على العبد وهو ليس من أهله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The Muslim pays the fiṭr for his non-Muslim slave, by the unrestricted wording already quoted and the Prophet's ﷺ word in the hadith of Ibn ʿAbbās, \"pay for every free man and slave, Jew, Christian or Magian\"; the cause is present and the master is fit for it. Al-Shāfiʿī differs, since for him the duty falls on the slave, who is not fit for it.",
+      "tr": "Müslüman gayrimüslim kölesinin fıtrını verir; daha önce rivayet edilen mutlak ifade ve İbn Abbâs hadisindeki Peygamber'in ﷺ \"her hür ve köle için verin, Yahudi, Hristiyan ya da Mecûsî\" sözüyle; sebep gerçekleşmiştir ve efendi ehildir. Şâfiî buna muhaliftir, çünkü ona göre vücûb kölenin üzerinedir ve köle ehil değildir.",
+      "ar": "ويؤدي المسلم الفطرة عن عبده الكافر."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 60,
+       "quote": "وعن كل مسلم يمونه بقرابة أو زوجية وإن لأب وخادمها أو رق لو مكاتبا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(He pays it) for every Muslim he supports through kinship or marriage — even for a father, and her servant — or through slavery, even a slave contracted for freedom.",
+      "tr": "Akrabalık ya da evlilikle geçindirdiği her Müslüman için — baba için bile, kadının hizmetçisi için de — ya da kölelikle, mükâteb olsa bile, (verir).",
+      "ar": "وعن كل مسلم يمونه بقرابة أو زوجية أو رق."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 70,
+       "quote": "ومن لزمه فطرته لزمه فطرة من تلزمه نفقته لكن لا يلزم المسلم فطرة العبد والقريب والزوجة الكفار"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever owes his own fiṭr owes the fiṭr of those whose maintenance he owes — but a Muslim does not owe the fiṭr of a non-Muslim slave, relative or wife.",
+      "tr": "Kendi fıtrı kendisine düşen, nafakası kendisine düşenlerin fıtrını da verir — ama Müslüman, gayrimüslim kölenin, akrabanın ve eşin fıtrını vermez.",
+      "ar": "لا يلزم المسلم فطرة العبد والقريب والزوجة الكفار."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 248,
+       "quote": "(ويلزم المسلم فطرة من يمونه من المسلمين من الزوجات والإماء والأقارب والموالي) ، فلا تلزمه فطرة من يمونه من الكفار، لأنها طهرة للمخرج عنه ولا يطهره إلا الإسلام"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The Muslim owes the fiṭr of the Muslims he supports — wives, slave women, relatives and freed slaves; he does not owe it for non-Muslims he supports, because it purifies the one paid for, and only Islam purifies him.",
+      "tr": "Müslüman, geçindirdiği Müslümanların — eşler, câriyeler, akrabalar ve azatlılar — fıtrını verir; geçindirdiği gayrimüslimler için vermez, çünkü fıtır kendisi için verileni temizler ve onu ancak İslâm temizler.",
+      "ar": "ويلزم المسلم فطرة من يمونه من المسلمين، فلا تلزمه فطرة من يمونه من الكفار."
+     }
+    }
+   }
+  },
+  {
+   "id": "fitr_dhimmi",
+   "text": {
+    "en": "May the alms of breaking the fast be given to a poor non-Muslim subject (dhimmī)?",
+    "tr": "Fıtır sadakası fakir bir zimmîye verilebilir mi?",
+    "ar": "هل يجوز دفع صدقة الفطر إلى الذمي؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes — though not zakat on wealth",
+      "tr": "evet — ama mal zekâtı değil",
+      "ar": "نعم، دون زكاة المال"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 111,
+       "quote": "ولا يجوز أن يدفع الزكاة إلى ذمي لقوله عليه الصلاة والسلام لمعاذ رضي الله عنه خذها من أغنيائهم وردها في فقرائهم . قال: ويدفع إليه ما سوى ذلك من الصدقة وقال الشافعي رحمه الله: لا يدفع وهو رواية عن أبي يوسف رحمه الله اعتبارا بالزكاة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Zakat may not be given to a dhimmī, by the Prophet's ﷺ word to Muʿādh: \"take it from their rich and return it to their poor\". Other alms besides it may be given to him; al-Shāfiʿī said they may not — a report from Abū Yūsuf too — by analogy with zakat.",
+      "tr": "Zekât zimmîye verilemez; Peygamber'in ﷺ Muâz'a \"onu zenginlerinden al, fakirlerine ver\" sözüyle. Onun dışındaki sadakalar ona verilebilir; Şâfiî verilemez dedi — Ebû Yûsuf'tan bir rivayet de böyledir — zekâta kıyasla.",
+      "ar": "ويدفع إليه ما سوى ذلك من الصدقة."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 60,
+       "quote": "ولا تسقط بمضي زمنها وإنما تدفع لحر مسلم فقير"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It (the alms of breaking the fast) does not lapse when its time has passed, and it is given only to a free, Muslim, poor person.",
+      "tr": "(Fıtır sadakası) vakti geçmekle düşmez; yalnız hür, Müslüman ve fakir birine verilir.",
+      "ar": "وإنما تدفع لحر مسلم فقير."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 201,
+       "quote": "وشرط آخذ الزكاة من هذه الأصناف الثمانية الإسلام"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The condition for whoever takes zakat, of these eight kinds, is being a Muslim.",
+      "tr": "Bu sekiz sınıftan zekât alanın şartı Müslüman olmaktır.",
+      "ar": "وشرط آخذ الزكاة الإسلام."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 289,
+       "quote": "(فصل ولا يجوز دفعها) أي الزكاة (إلى كافر) قال في المبدع: إجماعا وحديث معاذ نص فيه، ولأنها مواساة تجب على المسلم، فلم تجب للكافر كالنفقة (ما لم يكن مؤلفا) فيعطى عند الحاجة إلى تأليفه كما تقدم. (ولو) كانت (زكاة فطر) فلا تدفع إلى كافر كزكاة المال"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Zakat may not be given to an unbeliever — the hadith of Muʿādh states it, and it is a help owed by the Muslim, so not owed to the unbeliever, like maintenance — unless his heart is to be won … even if it is the alms of breaking the fast: it is not given to an unbeliever, like zakat on wealth.",
+      "tr": "Zekât kâfire verilemez — Muâz hadisi bunu açıkça söyler; ayrıca Müslümana farz bir yardımlaşmadır, nafaka gibi kâfire farz olmaz — kalbi kazanılacak biri değilse … fıtır sadakası olsa bile: mal zekâtı gibi kâfire verilmez.",
+      "ar": "ولو كانت زكاة فطر فلا تدفع إلى كافر."
+     }
+    }
+   }
+  }
+ ]
+}

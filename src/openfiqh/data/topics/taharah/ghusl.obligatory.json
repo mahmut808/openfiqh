@@ -1,0 +1,510 @@
+{
+ "id": "ghusl.obligatory",
+ "path": {
+  "en": [
+   "Purity",
+   "Ghusl"
+  ],
+  "tr": [
+   "Taharet",
+   "Gusül"
+  ],
+  "ar": [
+   "الطهارة",
+   "الغسل"
+  ]
+ },
+ "title": {
+  "en": "The obligatory acts of ghusl",
+  "tr": "Guslün farzları",
+  "ar": "فرائض الغسل"
+ },
+ "lead": {
+  "en": "The full ritual bath after major impurity. All four require water to reach the whole body; they part over the mouth and nose, rubbing, continuity and the intention — often as in wudu, sometimes not.",
+  "tr": "Büyük hadesten sonra boy abdesti. Dördü de suyun bütün bedene ulaşmasını şart koşar; ağız-burun, ovma, ara vermeme ve niyette ayrılırlar — çoğu kez abdestteki gibi, bazen değil.",
+  "ar": "الغسل من الحدث الأكبر. اتفقوا على تعميم البدن بالماء، واختلفوا في المضمضة والاستنشاق والدلك والموالاة والنية — كالوضوء غالبًا، وأحيانًا لا."
+ },
+ "questions": [
+  {
+   "id": "whole_body",
+   "text": {
+    "en": "Is ghusl valid if some part of the skin stays dry?",
+    "tr": "Bedenin bir kısmı kuru kalırsa gusül geçerli midir?",
+    "ar": "هل يصح الغسل إذا بقي من البدن لمعة لم يصبها الماء؟"
+   },
+   "answers": [
+    {
+     "id": "valid",
+     "label": {
+      "en": "valid",
+      "tr": "geçerli",
+      "ar": "يصح"
+     }
+    },
+    {
+     "id": "invalid",
+     "label": {
+      "en": "invalid",
+      "tr": "geçersiz",
+      "ar": "لا يصح"
+     }
+    }
+   ],
+   "terms": [
+    "fard",
+    "ghusl"
+   ],
+   "evidence": [
+    "quran:5:6",
+    "bukhari:248"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "invalid",
+     "term": "fard",
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 12,
+       "quote": "وفرض الغسل: المضمضة والاستنشاق وغسل سائر البدن"
+      }
+     ],
+     "status": "reviewed"
+    },
+    "maliki": {
+     "answer": "invalid",
+     "term": "fard",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 22,
+       "quote": "يجب غسل ظاهر الجسد بمنى"
+      }
+     ],
+     "status": "reviewed"
+    },
+    "shafii": {
+     "answer": "invalid",
+     "term": "fard",
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 14,
+       "quote": "وأقله نية رفع جنابة أو استباحة مفتقر إليه أو أداء فرض الغسل مقرونة بأول فرض وتعميم شعره وبشره"
+      }
+     ],
+     "status": "reviewed"
+    },
+    "hanbali": {
+     "answer": "invalid",
+     "term": "fard",
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 154,
+       "quote": "(ثم يعم بدنه بالغسل) فلا يجزئ المسح"
+      }
+     ],
+     "status": "reviewed"
+    }
+   }
+  },
+  {
+   "id": "niyya",
+   "text": {
+    "en": "Is ghusl valid without an intention?",
+    "tr": "Niyetsiz gusül geçerli midir?",
+    "ar": "هل يصح الغسل بلا نية؟"
+   },
+   "answers": [
+    {
+     "id": "valid",
+     "label": {
+      "en": "valid",
+      "tr": "geçerli",
+      "ar": "يصح"
+     }
+    },
+    {
+     "id": "invalid",
+     "label": {
+      "en": "invalid",
+      "tr": "geçersiz",
+      "ar": "لا يصح"
+     }
+    }
+   ],
+   "terms": [
+    "niyya",
+    "sunna",
+    "fard",
+    "shart"
+   ],
+   "evidence": [
+    "bukhari:1"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "valid",
+     "term": "sunna",
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 1,
+       "page": 156,
+       "quote": "(وسننه) كسنن الوضوء سوى الترتيب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "As in wudu, the intention is a sunna.",
+      "tr": "Abdestte olduğu gibi niyet sünnettir.",
+      "ar": "النية فيه سنة كما في الوضوء."
+     }
+    },
+    "maliki": {
+     "answer": "invalid",
+     "term": "fard",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 23,
+       "quote": "وواجبه نية وموالاة كالوضوء"
+      }
+     ],
+     "status": "reviewed"
+    },
+    "shafii": {
+     "answer": "invalid",
+     "term": "fard",
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 14,
+       "quote": "وأقله نية رفع جنابة أو استباحة مفتقر إليه أو أداء فرض الغسل مقرونة بأول فرض"
+      }
+     ],
+     "status": "reviewed"
+    },
+    "hanbali": {
+     "answer": "invalid",
+     "term": "shart",
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 85,
+       "quote": "(والنية شرط لطهارة الحدث) وضوءا كانت أو غسلا"
+      }
+     ],
+     "status": "reviewed"
+    }
+   }
+  },
+  {
+   "id": "madmada",
+   "text": {
+    "en": "Is ghusl valid without rinsing the mouth and the nose?",
+    "tr": "Ağza ve buruna su verilmeden gusül geçerli midir?",
+    "ar": "هل يصح الغسل بلا مضمضة ولا استنشاق؟"
+   },
+   "answers": [
+    {
+     "id": "valid",
+     "label": {
+      "en": "valid",
+      "tr": "geçerli",
+      "ar": "يصح"
+     }
+    },
+    {
+     "id": "invalid",
+     "label": {
+      "en": "invalid",
+      "tr": "geçersiz",
+      "ar": "لا يصح"
+     }
+    }
+   ],
+   "terms": [
+    "fard",
+    "sunna",
+    "wajib"
+   ],
+   "evidence": [
+    "bukhari:248"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "invalid",
+     "term": "fard",
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 12,
+       "quote": "وفرض الغسل: المضمضة والاستنشاق وغسل سائر البدن"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Unlike wudu, both are obligatory in ghusl.",
+      "tr": "Abdestten farklı olarak gusülde ikisi de farzdır.",
+      "ar": "بخلاف الوضوء، فهما فرضان في الغسل."
+     }
+    },
+    "maliki": {
+     "answer": "valid",
+     "term": "sunna",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 23,
+       "quote": "سننه: وسننه غسل يديه أولا وصماخ أذنيه ومضمضة واستنشاق"
+      }
+     ],
+     "status": "reviewed"
+    },
+    "shafii": {
+     "answer": "valid",
+     "term": "sunna",
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 14,
+       "quote": "وتعميم شعره وبشره ولا تجب مضمضة واستنشاق"
+      }
+     ],
+     "status": "reviewed"
+    },
+    "hanbali": {
+     "answer": "invalid",
+     "term": "wajib",
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 154,
+       "quote": "(ثم يعم بدنه بالغسل) فلا يجزئ المسح (حتى فمه وأنفه) فتجب المضمضة والاستنشاق"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "As in wudu: they belong to the face.",
+      "tr": "Abdestteki gibi: yüzden sayılırlar.",
+      "ar": "كالوضوء: هما من الوجه."
+     }
+    }
+   }
+  },
+  {
+   "id": "dalk",
+   "text": {
+    "en": "Is ghusl valid without rubbing the body?",
+    "tr": "Beden ovulmadan gusül geçerli midir?",
+    "ar": "هل يصح الغسل بلا دلك؟"
+   },
+   "answers": [
+    {
+     "id": "valid",
+     "label": {
+      "en": "valid",
+      "tr": "geçerli",
+      "ar": "يصح"
+     }
+    },
+    {
+     "id": "invalid",
+     "label": {
+      "en": "invalid",
+      "tr": "geçersiz",
+      "ar": "لا يصح"
+     }
+    }
+   ],
+   "terms": [
+    "dalk",
+    "fard",
+    "sunna"
+   ],
+   "evidence": [
+    "bukhari:248"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "valid",
+     "term": "sunna",
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 1,
+       "page": 123,
+       "quote": "ومن السنن: الدلك، وترك الإسراف … (وسننه) كسنن الوضوء سوى الترتيب"
+      }
+     ],
+     "status": "reviewed"
+    },
+    "maliki": {
+     "answer": "invalid",
+     "term": "fard",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 23,
+       "quote": "ودلك ولو بعد الماء أو بخرقة أو استنابة وإن تعذر سقط"
+      }
+     ],
+     "status": "reviewed"
+    },
+    "shafii": {
+     "answer": "valid",
+     "term": "sunna",
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 14,
+       "quote": "وأكمله إزالة القذر ثم الوضوء … ثم يفيض الماء على رأسه ويخلله ثم شقه الأيمن ثم الأيسر ويدلك ويثلث"
+      }
+     ],
+     "status": "reviewed"
+    },
+    "hanbali": {
+     "answer": "valid",
+     "term": "sunna",
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 153,
+       "quote": "(ويدلك بدنه بيديه) ؛ لأنه أنقى، وبه يتيقن وصول الماء إلى مغابنه وجميع بدنه، وبه يخرج من الخلاف. قال في الشرح: يستحب إمرار يده على جسده في الغسل والوضوء"
+      }
+     ],
+     "status": "reviewed"
+    }
+   }
+  },
+  {
+   "id": "muwalat",
+   "text": {
+    "en": "Is ghusl valid with a long pause between washing the parts of the body?",
+    "tr": "Bedenin kısımları arasında uzun ara verilirse gusül geçerli midir?",
+    "ar": "هل يصح الغسل مع تفريق طويل بين غسل الأعضاء؟"
+   },
+   "answers": [
+    {
+     "id": "valid",
+     "label": {
+      "en": "valid",
+      "tr": "geçerli",
+      "ar": "يصح"
+     }
+    },
+    {
+     "id": "invalid_deliberate",
+     "label": {
+      "en": "invalid if deliberate",
+      "tr": "kasıtlıysa geçersiz",
+      "ar": "لا يصح مع العمد"
+     }
+    },
+    {
+     "id": "invalid",
+     "label": {
+      "en": "invalid",
+      "tr": "geçersiz",
+      "ar": "لا يصح"
+     }
+    }
+   ],
+   "terms": [
+    "muwalat",
+    "fard",
+    "sunna"
+   ],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "valid",
+     "term": "sunna",
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 1,
+       "page": 122,
+       "quote": "وقيل: هو أن لا يمكث في أثنائه مقدار ما يجف فيه العضو. حتى لو فني ماؤه فمضى لطلبه لا بأس به، ومثله الغسل والتيمم"
+      }
+     ],
+     "status": "reviewed"
+    },
+    "maliki": {
+     "answer": "invalid_deliberate",
+     "term": "fard",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 23,
+       "quote": "وواجبه نية وموالاة كالوضوء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "As in wudu: continuity binds one who remembers and is able.",
+      "tr": "Abdestteki gibi: ara vermemek hatırlayan ve gücü yetene farzdır.",
+      "ar": "كالوضوء: الفور فرض مع الذكر والقدرة."
+     }
+    },
+    "shafii": {
+     "answer": "valid",
+     "term": "sunna",
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "tuhfa",
+       "vol": 1,
+       "page": 280,
+       "quote": "ومن ثم جرى هنا أكثر سنن الوضوء كتسمية مقترنة بالنية واستصحابها وترك نفض وتنشف واستعانة وتكلم لغير عذر وكالذكر عقبه والاستقبال والموالاة بتفصيلها السابق"
+      }
+     ],
+     "status": "reviewed"
+    },
+    "hanbali": {
+     "answer": "valid",
+     "term": "sunna",
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 84,
+       "quote": "ولم ينقل عن النبي - صلى الله عليه وسلم - أنه توضأ إلا متواليا وإنما لم يشترط في الغسل؛ لأن المغسول فيه بمنزلة العضو الواحد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Unlike wudu, the school does not require continuity in ghusl.",
+      "tr": "Abdestin aksine, mezhep gusülde muvâlâtı şart koşmaz.",
+      "ar": "بخلاف الوضوء: لا تجب الموالاة في الغسل على المذهب."
+     }
+    }
+   }
+  }
+ ]
+}

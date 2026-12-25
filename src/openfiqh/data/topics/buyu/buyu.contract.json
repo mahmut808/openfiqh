@@ -1,0 +1,682 @@
+{
+ "id": "buyu.contract",
+ "path": {
+  "en": [
+   "Sales",
+   "The contract of sale"
+  ],
+  "tr": [
+   "Alışveriş",
+   "Satış akdi"
+  ],
+  "ar": [
+   "البيوع",
+   "عقد البيع"
+  ]
+ },
+ "title": {
+  "en": "When a sale binds: wording, the session, the unseen, the option, and possession",
+  "tr": "Satış ne zaman bağlar: sîga, meclis, görülmeyen mal, muhayyerlik ve kabz",
+  "ar": "لزوم البيع: الصيغة، والمجلس، وبيع الغائب، والخيار، والقبض"
+ },
+ "lead": {
+  "en": "All four make a sale by offer and acceptance. They differ on whether handing over goods and price without words is enough, on whether the two may still withdraw while they have not parted, on selling a thing the buyer has not seen, on a sale made without the owner's leave, on how long a stipulated option may last, and on what may be resold before the buyer takes possession.",
+  "tr": "Dördü de satışı icap ve kabulle kurar. Sözsüz karşılıklı vermenin yetip yetmediğinde, ayrılmadıkça tarafların cayıp cayamayacağında, alıcının görmediği şeyi satmakta, sahibinin izni olmadan yapılan satışta, şart muhayyerliğinin süresinde ve kabzdan önce neyin yeniden satılabileceğinde ayrılırlar.",
+  "ar": "ينعقد البيع بالإيجاب والقبول، واختلفوا في المعاطاة، وخيار المجلس، وبيع الغائب، وبيع الفضولي، ومدة الخيار، والبيع قبل القبض."
+ },
+ "questions": [
+  {
+   "id": "majlis",
+   "text": {
+    "en": "After offer and acceptance, may either party withdraw until they part (khiyār al-majlis)?",
+    "tr": "İcap ve kabulden sonra taraflar ayrılana dek vazgeçebilir mi (meclis muhayyerliği)?",
+    "ar": "هل يثبت خيار المجلس؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no; the sale binds at once",
+      "tr": "hayır; satış hemen bağlar",
+      "ar": "لا، يلزم البيع بالعقد"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:4:29"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 78,
+       "quote": "وإذا حصل الإيجاب والقبول لزم البيع ولا خيار لواحد منهما إلا من عيب أو عدم رؤية"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Once offer and acceptance are made the sale binds; no option except for a defect or not having seen it.",
+      "tr": "İcap ve kabul olunca satış bağlar; kusur ya da görmeme dışında muhayyerlik yoktur.",
+      "ar": "إذا حصل الإيجاب والقبول لزم البيع ولا خيار إلا من عيب أو عدم رؤية."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 152,
+       "quote": "شرط الخيار إنما الخيار بشرط كشهر في دار"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "An option exists only by stipulation, such as a month for a house.",
+      "tr": "Muhayyerlik ancak şartla olur; ev için bir ay gibi.",
+      "ar": "إنما الخيار بشرط."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 99,
+       "quote": "باب الخيار يثبت خيار المجلس في أنواع البيع كالصرف والطعام بطعام والسلم والتولية والتشريك وصلح المعاوضة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The option of the session holds in every kind of sale.",
+      "tr": "Meclis muhayyerliği her tür satışta sabittir.",
+      "ar": "يثبت خيار المجلس في أنواع البيع."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 55,
+       "quote": "باب الخيار البيعان بالخيار ما لم يتفرقا بأبدانهما فإن تفرقا ولم يترك أحدهما البيع فقد وجب البيع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The two have the option until they part bodily; when they part without either leaving the sale, it binds.",
+      "tr": "Taraflar bedenen ayrılana dek muhayyerdir; biri satışı bozmadan ayrılırlarsa satış bağlar.",
+      "ar": "البيعان بالخيار ما لم يتفرقا بأبدانهما."
+     }
+    }
+   }
+  },
+  {
+   "id": "unseen",
+   "text": {
+    "en": "May one sell a thing the buyer has not seen?",
+    "tr": "Alıcının görmediği bir şey satılabilir mi?",
+    "ar": "هل يصح بيع الغائب الذي لم يره المشتري؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, with the option to cancel on seeing it",
+      "tr": "evet, görünce cayma hakkıyla",
+      "ar": "نعم، وله خيار الرؤية"
+     }
+    },
+    {
+     "id": "described",
+     "label": {
+      "en": "only if described or seen before",
+      "tr": "ancak vasfedilmiş ya da önceden görülmüşse",
+      "ar": "إن وصف أو تقدمت رؤيته"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 81,
+       "quote": "ومن اشتر شيئا لم يره فالبيع جائز وله الخيار إذا رآه: إن شاء أخذه وإن شاء دره"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Valid, with the option when he sees it.",
+      "tr": "Geçerlidir; görünce muhayyerdir.",
+      "ar": "البيع جائز وله الخيار إذا رآه."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 145,
+       "quote": "وغائب ولو بلا وصف على خياره بالرؤية"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A thing absent, even undescribed, may be sold with the option on seeing it.",
+      "tr": "Vasfedilmemiş bile olsa gaip mal, görünce muhayyerlik şartıyla satılabilir.",
+      "ar": "الغائب ولو بلا وصف على خياره بالرؤية."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 95,
+       "quote": "والأظهر أنه لا يصح بيع الغائب والثاني يصح ويثبت الخيار عند الربية"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Not valid in the more evident view; the other view allows it with an option on seeing.",
+      "tr": "Daha zahir görüşe göre geçerli değildir; diğer görüş görünce muhayyerlikle caiz görür.",
+      "ar": "الأظهر أنه لا يصح بيع الغائب."
+     }
+    },
+    "hanbali": {
+     "answer": "described",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 53,
+       "quote": "أو مجهول كالحمل والغائب الذي لم يوصف ولم تتقدم رؤيته"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Not the absent thing that was neither described nor seen before.",
+      "tr": "Ne vasfedilmiş ne de önceden görülmüş gaip mal satılamaz.",
+      "ar": "لا يصح بيع الغائب الذي لم يوصف ولم تتقدم رؤيته."
+     }
+    }
+   }
+  },
+  {
+   "id": "unauthorised",
+   "text": {
+    "en": "Is a sale by someone who does not own the thing and has no permission valid if the owner later approves?",
+    "tr": "Malın sahibi olmayan ve izni bulunmayan birinin satışı, sahibi sonradan onaylarsa geçerli olur mu?",
+    "ar": "هل ينعقد بيع الفضولي موقوفًا على إجازة المالك؟"
+   },
+   "answers": [
+    {
+     "id": "suspended",
+     "label": {
+      "en": "yes; it waits on the owner's approval",
+      "tr": "evet; sahibin onayına bağlı kalır",
+      "ar": "نعم، موقوف على إجازته"
+     }
+    },
+    {
+     "id": "void",
+     "label": {
+      "en": "no; it is void even if approved",
+      "tr": "hayır; onaylansa da batıldır",
+      "ar": "لا، باطل ولو أجازه"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "suspended",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 81,
+       "quote": "ومن باع ملك غيره أمره فالمالك بالخيار: إن شاء أجاز البيع وإن شاء فسخ"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The owner chooses: he may approve the sale or cancel it.",
+      "tr": "Sahip seçer: satışı onaylayabilir ya da feshedebilir.",
+      "ar": "فالمالك بالخيار: إن شاء أجاز البيع وإن شاء فسخ."
+     }
+    },
+    "maliki": {
+     "answer": "suspended",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 144,
+       "quote": "ووقف مرهون على رضا مرتهنه وملك غيره على رضاه. ولو علم المشتري"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Selling another's property waits on his consent, even if the buyer knew.",
+      "tr": "Başkasının malının satışı onun rızasına bağlı kalır, alıcı bilse bile.",
+      "ar": "وقف ملك غيره على رضاه ولو علم المشتري."
+     }
+    },
+    "shafii": {
+     "answer": "void",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 95,
+       "quote": "فبيع الفضولي باطل وفي القديم موقوف إن أجاز مالكه نفذ وإلا فلا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Void; in the old school it waits on the owner's approval.",
+      "tr": "Batıldır; eski mezhepte sahibin onayına bağlıdır.",
+      "ar": "بيع الفضولي باطل، وفي القديم موقوف."
+     }
+    },
+    "hanbali": {
+     "answer": "void",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 3,
+       "page": 157,
+       "quote": "(فإن باع ملك غيره بغير إذنه ولو بحضرته وسكوته) لم يصح البيع ولو أجازه المالك بعد لفوات شرطه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Not valid even in his presence and silence, and even if the owner approves afterwards, because a condition is missing.",
+      "tr": "Sahibin huzurunda ve sükûtunda bile, sonradan onaylasa bile geçerli değildir; çünkü bir şart eksiktir.",
+      "ar": "لم يصح ولو أجازه المالك بعد لفوات شرطه."
+     }
+    }
+   }
+  },
+  {
+   "id": "option_length",
+   "text": {
+    "en": "How long may a stipulated option to cancel (khiyār al-sharṭ) last?",
+    "tr": "Şart muhayyerliği (hıyâru'ş-şart) ne kadar sürebilir?",
+    "ar": "ما أقصى مدة خيار الشرط؟"
+   },
+   "answers": [
+    {
+     "id": "three",
+     "label": {
+      "en": "three days at most",
+      "tr": "en çok üç gün",
+      "ar": "ثلاثة أيام فما دونها"
+     }
+    },
+    {
+     "id": "by_thing",
+     "label": {
+      "en": "as long as the thing needs to be tried",
+      "tr": "malın denenmesine yetecek kadar",
+      "ar": "بقدر الحاجة إلى اختبار المبيع"
+     }
+    },
+    {
+     "id": "any",
+     "label": {
+      "en": "any stated length",
+      "tr": "belirtilen her süre",
+      "ar": "أي مدة معلومة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "three",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 80,
+       "quote": "خيار الشرط: جائز في البيع للبائع والمشتري ولهما الخيار ثلاثة أيام فما دونها ولا يجوز أكثر من ذلك عند أبي حنيفة رحمه الله وقال أبو يوسف ومحمد رحمهما الله: يجوز إذا سمى مدة معلومة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Three days or less, and no more, for Abū Ḥanīfa; Abū Yūsuf and Muḥammad allow any stated length.",
+      "tr": "Ebû Hanîfe'ye göre üç gün ya da daha az, fazlası olmaz; Ebû Yûsuf ve Muhammed belirtilen her süreye izin verir.",
+      "ar": "لهما الخيار ثلاثة أيام فما دونها ولا يجوز أكثر عند أبي حنيفة."
+     }
+    },
+    "maliki": {
+     "answer": "by_thing",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 152,
+       "quote": "إنما الخيار بشرط كشهر في دار ولا يسكن وكجمعة في رقيق واستخدمه وكثلاثة في دابة وكيوم لركوبها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "By what the thing needs: about a month for a house, a week for a slave, three days for a beast, a day to ride it.",
+      "tr": "Malın ihtiyacına göre: ev için bir ay kadar, köle için bir hafta, hayvan için üç gün, binmek için bir gün.",
+      "ar": "كشهر في دار وكجمعة في رقيق وكثلاثة في دابة."
+     }
+    },
+    "shafii": {
+     "answer": "three",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 100,
+       "quote": "وإنما يجوز في مدة معلومة لا تزيد عن ثلاثة أيام"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Only for a known period of no more than three days.",
+      "tr": "Yalnız üç günü geçmeyen belirli bir süre için.",
+      "ar": "إنما يجوز في مدة معلومة لا تزيد عن ثلاثة أيام."
+     }
+    },
+    "hanbali": {
+     "answer": "any",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 55,
+       "quote": "إلا أن يشترط الخيار لهما أو لأحدهما مدة معلومة فيكونان على شرطهما وإن طالت المدة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Any known period the two agree on, however long.",
+      "tr": "İki tarafın kararlaştırdığı her belirli süre, ne kadar uzun olursa olsun.",
+      "ar": "مدة معلومة فيكونان على شرطهما وإن طالت المدة."
+     }
+    }
+   }
+  },
+  {
+   "id": "before_possession",
+   "text": {
+    "en": "Which goods may not be resold before the buyer takes possession?",
+    "tr": "Alıcı teslim almadan hangi mallar yeniden satılamaz?",
+    "ar": "ما الذي لا يجوز بيعه قبل قبضه؟"
+   },
+   "answers": [
+    {
+     "id": "movables",
+     "label": {
+      "en": "anything movable; land may be",
+      "tr": "taşınır her şey; arazi satılabilir",
+      "ar": "كل ما ينقل ويحول دون العقار"
+     }
+    },
+    {
+     "id": "food",
+     "label": {
+      "en": "only food bought in an exchange",
+      "tr": "yalnız bedel karşılığı alınan yiyecek",
+      "ar": "طعام المعاوضة فقط"
+     }
+    },
+    {
+     "id": "all",
+     "label": {
+      "en": "nothing at all",
+      "tr": "hiçbir şey",
+      "ar": "لا شيء مطلقًا"
+     }
+    },
+    {
+     "id": "measured",
+     "label": {
+      "en": "what is sold by measure, weight, count or length",
+      "tr": "ölçü, tartı, sayı ya da uzunlukla satılan",
+      "ar": "ما بيع بكيل أو وزن أو عد أو ذرع"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "movables",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 86,
+       "quote": "ومن اشترى شيئا مما ينقل ويحول لم يجز له بيعه حتى يقبضه ويجوز بيع العقار قبل القبض عند أبي حنيفة وأبي يوسف وقال محمد: لا يجوز"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "What can be moved may not be sold until it is received; land may be, for Abū Ḥanīfa and Abū Yūsuf, against Muḥammad.",
+      "tr": "Taşınabilen şey teslim alınmadan satılamaz; arazi Ebû Hanîfe ve Ebû Yûsuf'a göre satılabilir, Muhammed'e göre satılamaz.",
+      "ar": "ما ينقل ويحول لا يجوز بيعه حتى يقبضه، ويجوز بيع العقار قبل القبض عندهما."
+     }
+    },
+    "maliki": {
+     "answer": "food",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 157,
+       "quote": "وجاز البيع قبل القبض إلا مطلق طعام المعاوضة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Selling before receiving is allowed, except food of any kind obtained in an exchange.",
+      "tr": "Teslim almadan satmak caizdir; bedel karşılığı edinilen her tür yiyecek hariç.",
+      "ar": "جاز البيع قبل القبض إلا مطلق طعام المعاوضة."
+     }
+    },
+    "shafii": {
+     "answer": "all",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 103,
+       "quote": "ولا يصح بيع المبيع قبل قبضه والأصح أن بيعه للبائع كغيره وأن الإجارة والرهن والهبة كالبيع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Selling what was bought before receiving it is not valid — even to the seller, in the soundest view; leasing, pledging and giving are like selling.",
+      "tr": "Satın alınanı teslim almadan satmak geçerli değildir — en sahih görüşe göre satıcıya bile; kira, rehin ve hibe de satış gibidir.",
+      "ar": "لا يصح بيع المبيع قبل قبضه."
+     }
+    },
+    "hanbali": {
+     "answer": "measured",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 3,
+       "page": 241,
+       "quote": "(ومن اشترى شيئا بكيل أو وزن أو عد أو ذرع ملكه) بالعقد. (ولزم) البيع (بالعقد) إن لم يكن فيه خيار كباقي المبيعات (ولو كان) المبيع (قفيزا من صبرة أو) كان (رطلا من زبرة) حديد ونحوه (ولم يصح) من المشتري (تصرفه فيه) أي فيما اشتراه بكيل أو وزن أو عد أو ذرع (قبل قبضه ولو) تصرف فيه مشتر (من بائعه) له (ببيع) متعلق بتصرفه أي لم يصح بيعه لنهيه - عليه السلام - عن بيع الطعام قبل قبضه متفق عليه وكان الطعام يومئذ مستعملا غالبا فيما يكال ويوزن وقيس عليهما المعدود والمذروع لاحتياجهما لحق توفية. (ولا) يصح التصرف فيه أيضا ب (إجارة ولا هبة ولو بلا عوض ولا رهن ولو بعد قبض ثمنه ولا الحوالة عليه ولا) الحوالة (به ولا غير ذلك) من التصرفات (حتى يقبضه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "What is bought by measure, weight, count or length is owned by the contract, but may not be sold, leased, given or pledged until it is received.",
+      "tr": "Ölçü, tartı, sayı ya da uzunlukla alınan şey akitle mülk olur, ama teslim alınmadan satılamaz, kiraya verilemez, hibe ya da rehin edilemez.",
+      "ar": "من اشترى بكيل أو وزن أو عد أو ذرع لم يصح تصرفه فيه حتى يقبضه."
+     }
+    }
+   }
+  },
+  {
+   "id": "muatat",
+   "text": {
+    "en": "Is a sale concluded by handing over goods and price without words?",
+    "tr": "Söz söylemeden malı ve bedeli karşılıklı vermekle satış kurulur mu?",
+    "ar": "هل ينعقد البيع بالمعاطاة؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, in cheap and costly things alike",
+      "tr": "evet, ucuz ve değerli şeylerde aynı şekilde",
+      "ar": "نعم في القليل والكثير"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no: it needs an offer and acceptance in words",
+      "tr": "hayır: sözlü icap ve kabul gerekir",
+      "ar": "لا، لا بد من الصيغة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:4:29"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 3,
+       "page": 23,
+       "quote": "والمعنى هو المعتبر في هذه العقود، ولهذا ينعقد بالتعاطي في النفيس والخسيس هو الصحيح لتحقق المراضاة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The meaning is what counts in these contracts; hence a sale is concluded by handing over, in costly and cheap things alike — this is the correct view — because mutual consent is realised.",
+      "tr": "Bu akitlerde itibar mânâyadır; bu yüzden satış, değerli ve değersiz şeylerde karşılıklı vermekle kurulur — doğru olan budur — çünkü karşılıklı rıza gerçekleşmiştir.",
+      "ar": "ينعقد بالتعاطي في النفيس والخسيس هو الصحيح."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 143,
+       "quote": "ينعقد البيع بما يدل على الرضا وإن بمعاطاة وببعني فيقول: بعت وبابتعت أو بعتك ويرضى الآخر فيهما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A sale is concluded by whatever shows consent, even by handing over, and by \"sell me\" answered with \"I have sold\", and by \"I have bought\" or \"I have sold you\" when the other is content.",
+      "tr": "Satış rızayı gösteren her şeyle kurulur, karşılıklı vermekle bile; \"bana sat\" deyip \"sattım\" cevabıyla, ve diğeri razı olduğunda \"satın aldım\" ya da \"sana sattım\" ile.",
+      "ar": "ينعقد البيع بما يدل على الرضا وإن بمعاطاة."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "tuhfa",
+       "vol": 4,
+       "page": 216,
+       "quote": "(الإيجاب) من البائع ولو هزلا، وهو صريحا ما دل على التمليك دلالة قوية مما اشتهر وتكرر على ألسنة حملة الشرع وستأتي الكناية لقوله تعالى {إلا أن تكون تجارة عن تراض منكم} [النساء: 29] مع الحديث الصحيح «إنما البيع عن تراض» ، وهو خفي فأنيط بظاهر هو الصيغة فلا ينعقد بالمعاطاة. وهي أن يتراضيا بثمن ولو مع السكوت منهما واختار المصنف كجمع انعقاده بها في كل ما يعده الناس بها بيعا وآخرون في محقر كرغيف"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The offer from the seller is required … by the verse \"unless it be trade by mutual consent\" and the sound hadith \"sale is only by mutual consent\"; consent is hidden, so it is tied to something outward, the wording — so a sale is not concluded by handing over, which is agreeing on a price even in silence. The author (al-Nawawī), with a group, chose that it is concluded by it in whatever people count as a sale by it, and others in trivial things like a loaf.",
+      "tr": "Satıcıdan icap gerekir … \"ancak karşılıklı rızaya dayanan ticaret\" âyeti ve \"satış ancak karşılıklı rızayladır\" sahih hadisiyle; rıza gizlidir, bu yüzden açık bir şeye — sîgaya — bağlanmıştır; dolayısıyla satış muâtâtla, yani sessizce bile olsa bir bedel üzerinde anlaşmakla kurulmaz. Musannif (Nevevî) bir grupla birlikte, insanların onunla satış saydığı her şeyde onunla kurulacağını seçmiştir, başkaları da ekmek gibi önemsiz şeylerde.",
+      "ar": "فلا ينعقد بالمعاطاة، واختار المصنف انعقاده بها فيما يعده الناس بيعا."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 3,
+       "page": 148,
+       "quote": "(و) الصورة (الثانية) لعقد البيع (الدلالة الحالية وهي المعاطاة تصح) فينعقد البيع بها (في القليل والكثير) نص عليه وجزم به أكثر الأصحاب، لعموم الأدلة ولم ينقل عن النبي - صلى الله عليه وسلم - ولا أحد من أصحابه استعمال إيجاب وقبول في بيعهم ولو استعمل لنقل نقلا شائعا، ولبينه - صلى الله عليه وسلم - ولم يخف حكمه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The second form of the sale contract is the indication of circumstance, which is handing over: it is valid in little and much — as stated in the text and affirmed by most of the school — by the generality of the evidence; no offer and acceptance in words is transmitted from the Prophet ﷺ or any of his Companions in their sales, and had they used them it would have been widely transmitted.",
+      "tr": "Satış akdinin ikinci şekli hâlin delâletidir, yani muâtât: azda da çokta da sahihtir — nassla ve mezhep âlimlerinin çoğunun kesin ifadesiyle — delillerin umumuyla; Peygamber'den ﷺ ve ashabından hiçbirinden satışlarında sözlü icap ve kabul kullanıldığı nakledilmemiştir, kullanılsaydı yaygın şekilde nakledilirdi.",
+      "ar": "الدلالة الحالية وهي المعاطاة تصح في القليل والكثير."
+     }
+    }
+   }
+  }
+ ]
+}

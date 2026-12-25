@@ -1,0 +1,695 @@
+{
+ "id": "hajj.rites",
+ "path": {
+  "en": [
+   "Hajj",
+   "Rites and consecration"
+  ],
+  "tr": [
+   "Hac",
+   "Menâsik ve ihram"
+  ],
+  "ar": [
+   "الحج",
+   "المناسك والإحرام"
+  ]
+ },
+ "title": {
+  "en": "ʿArafa, the farewell circuit, marrying in consecration, the shaving, perfume after the first release, and the talbiya",
+  "tr": "Arafat, veda tavafı, ihramda nikâh, tıraş, ilk tahallülden sonra koku ve telbiye",
+  "ar": "عرفة، وطواف الوداع، ونكاح المحرم، والحلق، والطيب بعد التحلل الأول، والتلبية"
+ },
+ "lead": {
+  "en": "All four hold that hajj is missed by one who is not at ʿArafa before dawn on the day of sacrifice. They differ on when the standing may begin, whether the farewell circuit is owed, whether a marriage contracted in consecration holds, how much of the head the shaving must take, whether perfume is lawful after the first release, and whether the talbiya is needed to enter consecration.",
+  "tr": "Dördü de kurban günü fecirden önce Arafat'ta bulunmayanın haccı kaçırdığında birleşir. Vakfenin ne zaman başlayabileceğinde, veda tavafının vacip olup olmadığında, ihramda kıyılan nikâhın geçerli olup olmadığında, tıraşın başın ne kadarını alması gerektiğinde, ilk tahallülden sonra kokunun helal olup olmadığında ve ihrama girmek için telbiyenin gerekip gerekmediğinde ayrılırlar.",
+  "ar": "اتفقوا على فوات الحج بفوات عرفة، واختلفوا في أول وقت الوقوف، وطواف الوداع، ونكاح المحرم، وقدر الحلق، والطيب بعد التحلل الأول، واشتراط التلبية."
+ },
+ "questions": [
+  {
+   "id": "arafa_time",
+   "text": {
+    "en": "When must the pilgrim be at ʿArafa for the standing to count?",
+    "tr": "Vakfenin geçerli olması için hacı Arafat'ta ne zaman bulunmalıdır?",
+    "ar": "متى يكون الوقوف بعرفة مجزئًا؟"
+   },
+   "answers": [
+    {
+     "id": "noon",
+     "label": {
+      "en": "any moment from noon on the 9th to dawn on the 10th",
+      "tr": "9'u öğleden 10'u fecre kadar herhangi bir an",
+      "ar": "أي لحظة من زوال التاسع إلى فجر العاشر"
+     }
+    },
+    {
+     "id": "night",
+     "label": {
+      "en": "a moment of the night before the 10th",
+      "tr": "10'una bağlanan geceden bir an",
+      "ar": "لحظة من ليلة النحر"
+     }
+    },
+    {
+     "id": "dawn",
+     "label": {
+      "en": "any moment from dawn on the 9th to dawn on the 10th",
+      "tr": "9'u fecirden 10'u fecre kadar herhangi bir an",
+      "ar": "أي لحظة من فجر التاسع إلى فجر العاشر"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:198"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "noon",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 69,
+       "quote": "ومن أدرك الوقوف بعرفة ما بين زوال الشمس من يوم عرفة إلى طلوع الفجر من يوم النحر فقد أدرك الحج"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Passing through asleep, in a faint, or not knowing it is ʿArafa also counts.",
+      "tr": "Uyurken, baygınken ya da Arafat olduğunu bilmeden geçmek de yeter.",
+      "ar": "ويجزئه إن اجتاز بها نائمًا أو مغمى عليه أو لم يعلم أنها عرفة."
+     }
+    },
+    "maliki": {
+     "answer": "night",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 69,
+       "quote": "وللحج حضور جزء عرفة ساعة ليلة النحر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The pillar is being present on ʿArafa for a moment of the night before the day of sacrifice.",
+      "tr": "Rükün, kurban gününe bağlanan gecenin bir anında Arafat'ta bulunmaktır.",
+      "ar": "الركن حضور جزء من عرفة ساعة من ليلة النحر."
+     }
+    },
+    "shafii": {
+     "answer": "noon",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 88,
+       "quote": "ووقت الوقوف من الزوال يوم عرفة والصحيح بقاؤه إلى الفجر يوم النحر ولو وقف نهارا ثم فارق عرفة قبل الغروب ولم يعد أراق دما استحبابا وفي قول يجب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "One who leaves before sunset and does not come back sheds blood, as a recommendation; one saying makes it owed.",
+      "tr": "Güneş batmadan ayrılıp dönmeyen kan akıtır; bu müstehaptır, bir söze göre vaciptir.",
+      "ar": "من فارقها قبل الغروب ولم يعد أراق دمًا استحبابًا، وفي قول وجوبًا."
+     }
+    },
+    "hanbali": {
+     "answer": "dawn",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 494,
+       "quote": "(ووقت الوقوف: من طلوع الفجر يوم عرفة)"
+      },
+      {
+       "work": "umda",
+       "page": 51,
+       "quote": "ومن لم يقف بعرفة حتى طلع الفجر يوم النحر فقد فاته الحج"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "From dawn on the day of ʿArafa; whoever has not stood by dawn on the day of sacrifice has missed the hajj.",
+      "tr": "Arefe günü fecirden başlar; kurban günü fecrine kadar vakfe yapmayan haccı kaçırmıştır.",
+      "ar": "من طلوع فجر يوم عرفة، ومن لم يقف حتى طلع فجر يوم النحر فاته الحج."
+     }
+    }
+   }
+  },
+  {
+   "id": "farewell",
+   "text": {
+    "en": "Is the farewell circuit (ṭawāf al-wadāʿ) owed by the pilgrim who leaves Mecca?",
+    "tr": "Mekke'den ayrılan hacıya veda tavafı borç mudur?",
+    "ar": "هل يجب طواف الوداع على الحاج الخارج من مكة؟"
+   },
+   "answers": [
+    {
+     "id": "owed",
+     "label": {
+      "en": "yes: leaving it owes an animal",
+      "tr": "evet: terk edene kurban gerekir",
+      "ar": "نعم، ويجبر تركه بدم"
+     }
+    },
+    {
+     "id": "recommended",
+     "label": {
+      "en": "no, it is recommended",
+      "tr": "hayır, menduptur",
+      "ar": "لا، هو مندوب"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "owed",
+     "term": "wajib",
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 69,
+       "quote": "وهذا طواف الصدر هو واجب إلا على أهل مكة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Not owed by the people of Mecca.",
+      "tr": "Mekkelilere gerekmez.",
+      "ar": "إلا على أهل مكة."
+     }
+    },
+    "maliki": {
+     "answer": "recommended",
+     "term": "mandub",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "sharh_kabir",
+       "vol": 2,
+       "page": 53,
+       "quote": "( و ) ندب لمن خرج من مكة ولو مكيا أو قدم إليها بتجارة ( طواف الوداع إن خرج ) أي أراد الخروج ( لكالجحفة ) ونحوها من بقية المواقيت أراد العود أم لا إلا المتردد لمكة لحطب ونحوه فلا وداع عليه ( لا ) لقريب ( كالتنعيم )"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Recommended for whoever leaves for a mīqāt or farther, even a Meccan; not for one going only as near as al-Tanʿīm.",
+      "tr": "Mîkata ya da daha uzağa çıkan herkese, Mekkeli olsa bile menduptur; Ten'îm gibi yakına gidene değil.",
+      "ar": "يندب لمن خرج إلى ميقات فأبعد ولو مكيًا، لا لقريب كالتنعيم."
+     }
+    },
+    "shafii": {
+     "answer": "owed",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 90,
+       "quote": "وإذا أراد الخروج من مكة طاف للوداع ولا يمكث بعده وهو واجب يجبر تركه بدم وفي قول سنة لا يجبر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "One saying of al-Shāfiʿī makes it a sunna that is not made good by an animal.",
+      "tr": "Şâfiî'nin bir sözüne göre kurbanla telafi edilmeyen bir sünnettir.",
+      "ar": "وفي قول سنة لا تجبر."
+     }
+    },
+    "hanbali": {
+     "answer": "owed",
+     "term": "wajib",
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 50,
+       "quote": "وواجباته الإحرام من الميقات والوقوف بعرفة إلى الليل والمبيت بمزدلفة إلى نصف الليل والسعي والمبيت بمنى والرمي والحلق وطواف الوداع"
+      },
+      {
+       "work": "umda",
+       "page": 50,
+       "quote": "فمن خرج قبل الوداع رجع إليه إن كان قريبا وإن بعد بعث بدم إلا الحائض والنفساء فلا وداع عليهما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "One who left without it goes back if near, else sends an animal; not owed by a woman in menses or after childbirth.",
+      "tr": "Vedasız çıkan yakınsa döner, uzaksa kurban gönderir; hayızlı ve lohusaya gerekmez.",
+      "ar": "من خرج قبله رجع إن كان قريبًا وإلا بعث بدم، ولا وداع على الحائض والنفساء."
+     }
+    }
+   }
+  },
+  {
+   "id": "muhrim_nikah",
+   "text": {
+    "en": "Does a marriage contracted while the groom, the bride or the guardian is in consecration (iḥrām) hold?",
+    "tr": "Damat, gelin ya da velî ihramlıyken kıyılan nikâh geçerli olur mu?",
+    "ar": "هل يصح النكاح وأحد الزوجين أو الولي محرم؟"
+   },
+   "answers": [
+    {
+     "id": "holds",
+     "label": {
+      "en": "yes, it holds",
+      "tr": "evet, geçerlidir",
+      "ar": "نعم، يصح"
+     }
+    },
+    {
+     "id": "void",
+     "label": {
+      "en": "no, consecration prevents it",
+      "tr": "hayır, ihram buna engeldir",
+      "ar": "لا، الإحرام يمنعه"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "holds",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 146,
+       "quote": "ويجوز للمحرم والمحرمة أن يتزوجا في حال الإحرام"
+      },
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 189,
+       "quote": "ويجوز للمحرم والمحرمة أن يتزوجا في حالة الإحرام وقال الشافعي رحمه الله لا يجوز"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "al-Hidāya states it and reports that al-Shāfiʿī held otherwise.",
+      "tr": "Hidâye bunu söyler ve Şâfiî'nin aksini savunduğunu nakleder.",
+      "ar": "وذكر صاحب الهداية خلاف الشافعي."
+     }
+    },
+    "maliki": {
+     "answer": "void",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 97,
+       "quote": "ومنع إحرام من أحد الثلاثة ككفر لمسلمة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The consecration of any of the three — guardian, husband, wife — prevents the contract.",
+      "tr": "Üçünden birinin — velî, koca, kadın — ihramı akde engeldir.",
+      "ar": "إحرام أحد الثلاثة: الولي والزوج والزوجة يمنع العقد."
+     }
+    },
+    "shafii": {
+     "answer": "void",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 207,
+       "quote": "وإحرام أحد العاقدين أو الزوجة يمنع صحة النكاح ولا ينقل الولاية في الأصح فيتزوج السلطان عند إحرام الولي لا الأبعد. قلت: ولو أحرم الولي أو الزوج فعقد وكيله الحلال لم يصح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Even a proxy out of consecration cannot contract for a guardian or husband who is in it.",
+      "tr": "İhramlı velî ya da koca adına ihramsız vekilin kıydığı nikâh da geçersizdir.",
+      "ar": "ولو عقد وكيله الحلال لم يصح."
+     }
+    },
+    "hanbali": {
+     "answer": "void",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 46,
+       "quote": "السابع: عقد النكاح حرام ولا فدية فيه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The seventh of the things consecration forbids; no ransom is owed for it.",
+      "tr": "İhramın yasakladıklarının yedincisi; bunun için fidye gerekmez.",
+      "ar": "السابع من محظورات الإحرام، ولا فدية فيه."
+     }
+    }
+   }
+  },
+  {
+   "id": "shaving",
+   "text": {
+    "en": "How much of the head must be shaved to leave iḥrām?",
+    "tr": "İhramdan çıkmak için başın ne kadarı tıraş edilmelidir?",
+    "ar": "ما القدر المجزئ من الحلق للتحلل؟"
+   },
+   "answers": [
+    {
+     "id": "quarter",
+     "label": {
+      "en": "a quarter of the head",
+      "tr": "başın dörtte biri",
+      "ar": "ربع الرأس"
+     }
+    },
+    {
+     "id": "all",
+     "label": {
+      "en": "the whole head",
+      "tr": "bütün baş",
+      "ar": "جميع الرأس"
+     }
+    },
+    {
+     "id": "three",
+     "label": {
+      "en": "three hairs",
+      "tr": "üç kıl",
+      "ar": "ثلاث شعرات"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:48:27"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "quarter",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 145,
+       "quote": "ويكتفي في الحلق بربع الرأس اعتبارا بالمسح وحلق الكل أولى اقتداء برسول الله عليه الصلاة والسلام والتقصير أن يأخذ من رءوس شعره مقدار الأنملة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A quarter of the head suffices, as with wiping it; shaving it all is better, following the Messenger ﷺ. Shortening is taking a fingertip's length from the ends.",
+      "tr": "Başın dörtte biri yeter, meshte olduğu gibi; hepsini tıraş etmek Resûl'e ﷺ uyarak daha iyidir. Kısaltma, uçlardan bir parmak ucu kadar almaktır.",
+      "ar": "يكتفى في الحلق بربع الرأس، وحلق الكل أولى."
+     }
+    },
+    "maliki": {
+     "answer": "all",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 70,
+       "quote": "ثم حلقه ولو بنورة إن عم رأسه والتقصير مجز وهو سنة المرأة: تأخذ قدر الأنملة والرجل من قرب أصله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Then shaving — even with depilatory — if it covers his whole head; shortening also suffices: a fingertip for a woman, near the root for a man.",
+      "tr": "Sonra tıraş — kıl dökücüyle bile — bütün başını kaplarsa; kısaltma da yeter: kadın için parmak ucu kadar, erkek için köke yakın.",
+      "ar": "ثم حلقه ولو بنورة إن عم رأسه."
+     }
+    },
+    "shafii": {
+     "answer": "three",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 89,
+       "quote": "والحلق نسك على المشهور وأقله ثلاث شعرات حلقا أو تقصيرا أو نتفا أو إحراقا أو قصا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Shaving is a rite, and its least is three hairs — shaved, shortened, plucked, burnt or cut.",
+      "tr": "Tıraş bir menasiktir; en azı üç kıldır — tıraş, kısaltma, yolma, yakma ya da kesmeyle.",
+      "ar": "أقله ثلاث شعرات حلقًا أو تقصيرًا."
+     }
+    },
+    "hanbali": {
+     "answer": "all",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 502,
+       "quote": "(وإن قصر فمن جميع شعر رأسه) نص عليه (لا من كل شعرة بعينها) ؛ لأن ذلك لا يعلم إلا بحلقه والأصل في ذلك قوله تعالى {محلقين رءوسكم ومقصرين} [الفتح: 27] وهو عام في جميع شعر الرأس وقد حلق - صلى الله عليه وسلم - جميع رأسه فكان ذلك تفسيرا لمطلق الأمر بالحلق أو التقصير فيجب الرجوع إليه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Shortening is from all the hair of the head, as Aḥmad stated: the Prophet ﷺ shaved his whole head, which explains the command, so it must be followed.",
+      "tr": "Kısaltma başın bütün saçındandır, Ahmed'in nassı böyle: Peygamber ﷺ bütün başını tıraş etti; bu emri açıklar, ona uyulmalıdır.",
+      "ar": "إن قصر فمن جميع شعر رأسه، وقد حلق ﷺ جميع رأسه فيجب الرجوع إليه."
+     }
+    }
+   }
+  },
+  {
+   "id": "perfume_release",
+   "text": {
+    "en": "After the first release — stoning and shaving — may the pilgrim use perfume?",
+    "tr": "İlk tahallülden — taşlama ve tıraştan — sonra hacı güzel koku kullanabilir mi?",
+    "ar": "هل يحل الطيب بعد التحلل الأول؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes; everything but women is lawful",
+      "tr": "evet; kadınlar dışında her şey helâldir",
+      "ar": "نعم، حل له كل شيء إلا النساء"
+     }
+    },
+    {
+     "id": "disliked",
+     "label": {
+      "en": "it is disliked",
+      "tr": "mekruhtur",
+      "ar": "يكره"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:196"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 145,
+       "quote": "وقد حل له كل شيء إلا النساء وقال مالك رحمه الله وإلا الطيب أيضا لأنه من دواعي الجماع ولنا قوله عليه الصلاة والسلام فيه حل له كل شيء إلا النساء وهو مقدم على القياس"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Everything is now lawful to him but women; Mālik said: and perfume too, because it leads on to intercourse. Ours is the hadith \"everything is lawful to him but women\", which comes before analogy.",
+      "tr": "Artık kadınlar dışında her şey ona helâldir; Mâlik: koku da hariç, çünkü cinsel birleşmeye götürür, dedi. Bizim delilimiz \"kadınlar dışında her şey ona helâldir\" hadisidir; o kıyastan önce gelir.",
+      "ar": "قد حل له كل شيء إلا النساء."
+     }
+    },
+    "maliki": {
+     "answer": "disliked",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 69,
+       "quote": "ولا دم حلا إلا من نساء وصيد وكره الطيب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He is released from all but women and game, and perfume is disliked.",
+      "tr": "Kadınlar ve av dışında her şeyden çıkar; koku mekruhtur.",
+      "ar": "حل إلا من نساء وصيد وكره الطيب."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "tuhfa",
+       "vol": 4,
+       "page": 124,
+       "quote": "(وحل به اللبس) ونحوه (والحلق والقلم) والطيب بل يسن التطيب واللبس للاتباع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "By it clothing, shaving, cutting the nails and perfume become lawful — indeed perfume and clothing are sunna, following the Prophet ﷺ.",
+      "tr": "Onunla elbise, tıraş, tırnak kesmek ve koku helâl olur — hatta koku sürünmek ve giyinmek, Peygamber'e ﷺ uyarak sünnettir.",
+      "ar": "وحل به اللبس والحلق والقلم والطيب بل يسن التطيب."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 49,
+       "quote": "ثم يحلق رأسه أو يقصره ثم قد حل له كل شيء إلا النساء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Then he shaves or shortens, and now everything is lawful to him but women.",
+      "tr": "Sonra başını tıraş eder ya da kısaltır; artık kadınlar dışında her şey ona helâldir.",
+      "ar": "ثم قد حل له كل شيء إلا النساء."
+     }
+    }
+   }
+  },
+  {
+   "id": "talbiya",
+   "text": {
+    "en": "Is the talbiya needed to enter the pilgrim's sacred state (iḥrām)?",
+    "tr": "İhrama girmek için telbiye gerekli midir?",
+    "ar": "هل يشترط التلبية لانعقاد الإحرام؟"
+   },
+   "answers": [
+    {
+     "id": "needed",
+     "label": {
+      "en": "yes: the intention alone does not enter it without the talbiya or another words of glorifying",
+      "tr": "evet: telbiye ya da başka bir tazim sözü olmadan yalnız niyetle ihrama girilmez",
+      "ar": "لا يصير محرما بمجرد النية ما لم يلب"
+     }
+    },
+    {
+     "id": "word_or_act",
+     "label": {
+      "en": "the intention, joined to a word or act tied to it",
+      "tr": "niyet, ona bağlı bir söz ya da fiille birlikte",
+      "ar": "ينعقد بالنية مع قول أو فعل تعلقا به"
+     }
+    },
+    {
+     "id": "intention",
+     "label": {
+      "en": "no: the intention alone enters it; the talbiya is a sunna",
+      "tr": "hayır: yalnız niyetle girilir; telbiye sünnettir",
+      "ar": "ينعقد بالنية والتلبية سنة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "needed",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 135,
+       "quote": "قال: وإذا لبى فقد أحرم يعني إذا نوى لأن العبادة لا تتأدى إلا بالنية إلا أنه لم يذكرها لتقدم الإشارة إليها في قوله اللهم إني أريد الحج ولا يصير شارعا في الإحرام بمجرد النية ما لم يأت بالتلبية خلافا للشافعي رحمه الله لأنه عقد على الأداء فلا بد من ذكركما في تحريمة الصلاة ويصير شارعا بذكر يقصد به التعظيم سوى التلبية فارسية كانت أو عربية هذا هو المشهور عن أصحابنا رحمهم الله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "When he says the talbiya he has entered iḥrām — meaning, with the intention, for worship is done only with intention … He does not enter iḥrām by the intention alone until he says the talbiya — against al-Shāfiʿī — because it is an undertaking to perform, which needs words, as the opening takbīr of the prayer does; and he enters it by any words meant to glorify, other than the talbiya, in Persian or Arabic: this is the well-known view of our masters.",
+      "tr": "Telbiye getirince ihrama girmiş olur — yani niyet ederek, çünkü ibadet ancak niyetle eda edilir … Telbiye getirmedikçe yalnız niyetle ihrama başlamış olmaz — Şâfiî'ye karşı — çünkü bu, edaya bir bağlanmadır, namazın iftitah tekbiri gibi bir söz ister; telbiye dışında tazim kastedilen herhangi bir sözle de, Farsça ya da Arapça, ihrama girer: ashabımızdan meşhur olan budur.",
+      "ar": "ولا يصير شارعا في الإحرام بمجرد النية ما لم يأت بالتلبية."
+     }
+    },
+    "maliki": {
+     "answer": "word_or_act",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 68,
+       "quote": "وإنما ينعقد بالنية وإن خالفها لفظه ولا دم وإن بجماع مع قول أو فعل تعلقا به"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It (iḥrām) is entered only by the intention, even if his words differ from it — and no blood is owed — even with intercourse; joined to a word or an act tied to it.",
+      "tr": "(İhram) yalnız niyetle bağlanır, sözü ona aykırı olsa bile — dem gerekmez — cinsel ilişkiyle bile; ona bağlı bir söz ya da fiille birlikte.",
+      "ar": "وإنما ينعقد بالنية مع قول أو فعل تعلقا به."
+     }
+    },
+    "shafii": {
+     "answer": "intention",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 85,
+       "quote": "المحرم ينوي ويلبي فإن لبى بلا نية لم ينعقد إحرامه وإن نوى ولم يلب انعقد على الصحيح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The one entering iḥrām intends and says the talbiya; if he said the talbiya without intention, his iḥrām is not entered, and if he intended without the talbiya, it is entered, by the sound view.",
+      "tr": "İhrama giren niyet eder ve telbiye getirir; niyetsiz telbiye getirirse ihramı bağlanmaz, telbiyesiz niyet ederse sahih görüşe göre bağlanır.",
+      "ar": "وإن نوى ولم يلب انعقد على الصحيح."
+     }
+    },
+    "hanbali": {
+     "answer": "intention",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 419,
+       "quote": "فصل (والتلبية سنة) لفعله - صلى الله عليه وسلم - وأمره بها وهي ذكر فيه فلم تجب كسائر الأذكار"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The talbiya is a sunna, because the Prophet ﷺ did it and ordered it; it is a remembrance within it (the iḥrām), so it is not owed, like the other remembrances.",
+      "tr": "Telbiye sünnettir, çünkü Peygamber ﷺ onu yaptı ve emretti; o, ihramın içindeki bir zikirdir, diğer zikirler gibi vacip değildir.",
+      "ar": "والتلبية سنة."
+     }
+    }
+   }
+  }
+ ]
+}

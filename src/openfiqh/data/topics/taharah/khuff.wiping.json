@@ -1,0 +1,656 @@
+{
+ "id": "khuff.wiping",
+ "path": {
+  "en": [
+   "Purity",
+   "Wiping over socks"
+  ],
+  "tr": [
+   "Taharet",
+   "Mest üzerine mesh"
+  ],
+  "ar": [
+   "الطهارة",
+   "المسح على الخفين"
+  ]
+ },
+ "title": {
+  "en": "Wiping over leather socks, cloth socks and the turban",
+  "tr": "Mestler, çoraplar ve sarık üzerine mesh",
+  "ar": "المسح على الخفين والجوربين والعمامة"
+ },
+ "lead": {
+  "en": "A concession: in wudu, leather socks (khuffs) put on in purity are wiped instead of the feet being washed. The four allow it; they part over its time, its conditions and how much is wiped — over socks that are not leather, and over wiping the turban instead of the head.",
+  "tr": "Bir ruhsat: abdestte, temizken giyilen mestler ayakları yıkamak yerine meshedilir. Dördü de buna izin verir; süresinde, şartlarında ve ne kadarının meshedileceğinde ayrılırlar — deri olmayan çoraplarda ve başın yerine sarığa meshte de.",
+  "ar": "المسح على الخفين رخصة عند الأربعة، واختلفوا في مدته وشروطه وقدره، وفي الجوربين، والعمامة."
+ },
+ "questions": [
+  {
+   "id": "allowed",
+   "text": {
+    "en": "May one who is not travelling wipe over leather socks instead of washing the feet?",
+    "tr": "Yolcu olmayan kişi ayaklarını yıkamak yerine mestleri üzerine meshedebilir mi?",
+    "ar": "هل يجوز للمقيم المسح على الخفين بدل غسل الرجلين؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    }
+   ],
+   "terms": [
+    "khuff"
+   ],
+   "evidence": [
+    "bukhari:206"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 17,
+       "quote": "المسح على الخفين جائز بالسنة من كل حدث موجب للوضوء إذا لبس الخفين على طهارة كاملة ثم أحدث … فإن كان مقيما مسح يوما وليلة"
+      }
+     ],
+     "status": "reviewed"
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 23,
+       "quote": "رخص لرجل وامرأة وإن مستحاضة بحضر أو سفر مسح جورب جلد ظاهره وباطنه وخف"
+      }
+     ],
+     "status": "reviewed"
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 13,
+       "quote": "باب مسح الخف يجوز في الوضوء للمقيم يوما وليلة وللمسافر ثلاثة بلياليها"
+      }
+     ],
+     "status": "reviewed"
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 114,
+       "quote": "(ويمسح مقيم، ولو عاصيا بإقامة، كمن أمره سيده بسفر فأبى) أن يسافر: يوما وليلة"
+      }
+     ],
+     "status": "reviewed"
+    }
+   }
+  },
+  {
+   "id": "purity",
+   "text": {
+    "en": "Is the wiping valid if the socks were put on after the feet were washed but before the wudu was complete?",
+    "tr": "Mestler ayaklar yıkandıktan sonra ama abdest tamamlanmadan giyildiyse mesh geçerli midir?",
+    "ar": "هل يصح المسح إذا لُبس الخفان بعد غسل الرجلين وقبل تمام الوضوء؟"
+   },
+   "answers": [
+    {
+     "id": "valid",
+     "label": {
+      "en": "valid",
+      "tr": "geçerli",
+      "ar": "يصح"
+     }
+    },
+    {
+     "id": "invalid",
+     "label": {
+      "en": "invalid",
+      "tr": "geçersiz",
+      "ar": "لا يصح"
+     }
+    }
+   ],
+   "terms": [
+    "khuff"
+   ],
+   "evidence": [
+    "bukhari:206"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "valid",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 1,
+       "page": 271,
+       "quote": "(قوله عند الحدث) متعلق بقوله تام؛ فيعتبر كون الطهر تاما وقت نزول الحدث؛ لأن الخف يمنع سراية الحدث إلى القدم، فيعتبر تمام الطهر وقت المنع لا وقت اللبس خلافا للشافعي (قوله جاز أن يمسح) لوجود الشروط هو كونهما ملبوسين على طهر تام وقت الحدث، ومثله ما لو غسل رجليه ثم تخفف ثم تمم الوضوء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "What counts is that the purification is complete when it is first broken, not when the socks are put on.",
+      "tr": "Önemli olan, taharetin giyildiği anda değil, ilk bozulduğu anda tam olmasıdır.",
+      "ar": "المعتبر كمال الطهارة وقت الحدث لا وقت اللبس."
+     }
+    },
+    "maliki": {
+     "answer": "invalid",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 24,
+       "quote": "بطهارة ماء كملت … أو غسل رجليه فلبسهما ثم كمل أو رجلا فأدخلها حتى يخلع الملبوس قبل الكمال"
+      }
+     ],
+     "status": "reviewed"
+    },
+    "shafii": {
+     "answer": "invalid",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 14,
+       "quote": "وشرطه أن يلبس بعد كمال طهر"
+      }
+     ],
+     "status": "reviewed"
+    },
+    "hanbali": {
+     "answer": "invalid",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 113,
+       "quote": "(ومن شرطه) أي: المسح على الخفين وسائر الحوائل (أن يلبس الجميع بعد كمال الطهارة بالماء)"
+      }
+     ],
+     "status": "reviewed"
+    }
+   }
+  },
+  {
+   "id": "time_limit",
+   "text": {
+    "en": "Is there a time limit on wiping over leather socks?",
+    "tr": "Mest üzerine meshin bir süresi var mıdır?",
+    "ar": "هل للمسح على الخفين مدة؟"
+   },
+   "answers": [
+    {
+     "id": "limit",
+     "label": {
+      "en": "limited",
+      "tr": "süreli",
+      "ar": "مؤقت"
+     }
+    },
+    {
+     "id": "none",
+     "label": {
+      "en": "unlimited",
+      "tr": "süresiz",
+      "ar": "غير مؤقت"
+     }
+    }
+   ],
+   "terms": [
+    "khuff"
+   ],
+   "evidence": [
+    "muslim:276"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "limit",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 17,
+       "quote": "فإن كان مقيما مسح يوما وليلة وإن كان مسافرا مسح ثلاثة أيام ولياليها وابتداؤها عقيب الحدث"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A day and a night for one at home, three days and nights for a traveller.",
+      "tr": "Mukim için bir gün bir gece, yolcu için üç gün üç gece.",
+      "ar": "يوم وليلة للمقيم، وثلاثة أيام بلياليهن للمسافر."
+     }
+    },
+    "maliki": {
+     "answer": "none",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 23,
+       "quote": "إلا المهماز ولا حد … وندب نزعه كل جمعة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "No limit; removing them once a week, on Friday, is recommended.",
+      "tr": "Süre yoktur; haftada bir, cuma günü çıkarmak müstehaptır.",
+      "ar": "لا توقيت، ويُندب نزعهما كل جمعة."
+     }
+    },
+    "shafii": {
+     "answer": "limit",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 13,
+       "quote": "باب مسح الخف يجوز في الوضوء للمقيم يوما وليلة وللمسافر ثلاثة بلياليها من الحدث بعد لبس"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A day and a night for one at home, three days and nights for a traveller.",
+      "tr": "Mukim için bir gün bir gece, yolcu için üç gün üç gece.",
+      "ar": "يوم وليلة للمقيم، وثلاثة أيام بلياليهن للمسافر."
+     }
+    },
+    "hanbali": {
+     "answer": "limit",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 114,
+       "quote": "(و) يمسح (مسافر سفر قصر ثلاثة أيام بلياليهن)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A day and a night for one at home, three days and nights for a traveller.",
+      "tr": "Mukim için bir gün bir gece, yolcu için üç gün üç gece.",
+      "ar": "يوم وليلة للمقيم، وثلاثة أيام بلياليهن للمسافر."
+     }
+    }
+   }
+  },
+  {
+   "id": "part",
+   "text": {
+    "en": "How much of the top of the sock must be wiped?",
+    "tr": "Mestin üst yüzünün ne kadarı meshedilmelidir?",
+    "ar": "ما القدر الواجب مسحه من ظاهر الخف؟"
+   },
+   "answers": [
+    {
+     "id": "part",
+     "label": {
+      "en": "any part",
+      "tr": "bir kısmı",
+      "ar": "بعضه"
+     }
+    },
+    {
+     "id": "three",
+     "label": {
+      "en": "three fingers' width",
+      "tr": "üç parmak miktarı",
+      "ar": "قدر ثلاثة أصابع"
+     }
+    },
+    {
+     "id": "most",
+     "label": {
+      "en": "most of it",
+      "tr": "çoğu",
+      "ar": "أكثره"
+     }
+    },
+    {
+     "id": "whole",
+     "label": {
+      "en": "all of it",
+      "tr": "tamamı",
+      "ar": "جميعه"
+     }
+    }
+   ],
+   "ordered": true,
+   "terms": [
+    "fard",
+    "khuff"
+   ],
+   "evidence": [
+    "abudawud:162"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "three",
+     "term": "fard",
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 31,
+       "quote": "وفرض ذلك مقدار ثلاث أصابع من أصابع اليد وقال الكرخي رحمه الله تعالى من أصابع الرجل والأول أصح اعتبارا لآلة المسح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The width of three of the hand's fingers.",
+      "tr": "Elin üç parmağı genişliği.",
+      "ar": "مقدار ثلاث أصابع من أصابع اليد."
+     }
+    },
+    "maliki": {
+     "answer": "whole",
+     "term": "fard",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 24,
+       "quote": "ومسح أعلاه وأسفله وبطلت إن ترك أعلاه لا أسفله ففي الوقت"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The top in full; wiping the underside is recommended.",
+      "tr": "Üst yüzün tamamı; alt yüzü meshetmek müstehaptır.",
+      "ar": "ظاهره كله، ويُستحب مسح أسفله."
+     }
+    },
+    "shafii": {
+     "answer": "part",
+     "term": "fard",
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 14,
+       "quote": "ويسن مسح أعلاه وأسفله خطوطا ويكفي مسمى مسح يحاذي الفرض إلا أسفل الرجل وعقبها"
+      }
+     ],
+     "status": "reviewed"
+    },
+    "hanbali": {
+     "answer": "most",
+     "term": "fard",
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 118,
+       "quote": "(ويجب مسح أكثر أعلى خف ونحوه) كجورب وجرموق قال في الإنصاف: على الصحيح من المذهب"
+      }
+     ],
+     "status": "reviewed"
+    }
+   }
+  },
+  {
+   "id": "turban",
+   "text": {
+    "en": "May the turban be wiped over instead of the head in wuḍūʾ?",
+    "tr": "Abdestte baş yerine sarık üzerine mesh edilebilir mi?",
+    "ar": "هل يجوز المسح على العمامة بدل الرأس؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    },
+    {
+     "id": "if_harm",
+     "label": {
+      "en": "only if taking it off would cause harm",
+      "tr": "yalnız çıkarmak zarar verecekse",
+      "ar": "إلا إن خيف بنزعها"
+     }
+    },
+    {
+     "id": "complete",
+     "label": {
+      "en": "only to complete the wiping after part of the head",
+      "tr": "yalnız başın bir kısmını meshettikten sonra tamamlamak için",
+      "ar": "تكميلًا بعد مسح بعض الرأس"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, a turban with a tail covering the head",
+      "tr": "evet, başı örten ve ucu sarkan sarık",
+      "ar": "نعم إذا كانت ذات ذؤابة ساترة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:5:6"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 18,
+       "quote": "ولا يجوز المسح على العمامة والقلنسوة والبرقع والقفازين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Wiping over the turban, the cap, the face-veil or gloves is not allowed.",
+      "tr": "Sarık, takke, yüz peçesi ya da eldiven üzerine mesh caiz değildir.",
+      "ar": "لا يجوز المسح على العمامة والقلنسوة والبرقع والقفازين."
+     }
+    },
+    "maliki": {
+     "answer": "if_harm",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 25,
+       "quote": "إن خيف غسل جرح: كالتيمم مسح ثم جبيرته ثم عصابته: كفصد ومرارة وقرطاس صدغ وعمامة خيف بنزعها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Under the rule of dressings: where washing is feared for, one wipes the wound, then its splint, then its bandage — and a turban whose removal is feared.",
+      "tr": "Sargı hükmü altında: yıkamaktan korkulan yerde yara, sonra cebiresi, sonra sargısı meshedilir — çıkarılmasından korkulan sarık da.",
+      "ar": "وعمامة خيف بنزعها."
+     }
+    },
+    "shafii": {
+     "answer": "complete",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 13,
+       "quote": "ومسح كل رأسه ثم أذنيه فإن عسر رفع العمامة كمل بالمسح عليها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among the sunnas: wiping the whole head; if lifting the turban is hard, he completes the wiping over it.",
+      "tr": "Sünnetler arasında: bütün başı meshetmek; sarığı kaldırmak zorsa meshi onun üzerinde tamamlar.",
+      "ar": "فإن عسر رفع العمامة كمل بالمسح عليها."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 16,
+       "quote": "ويجوز المسح على العمامة إذا كانت ذات ذؤابة ساترة لجميع الرأس إلا ما جرت العادة بكشفه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Wiping over the turban is allowed if it has a hanging tail and covers the whole head except what is usually left bare.",
+      "tr": "Sarkık ucu olan ve âdeten açık bırakılan yerler dışında bütün başı örten sarık üzerine mesh caizdir.",
+      "ar": "يجوز المسح على العمامة إذا كانت ذات ذؤابة ساترة لجميع الرأس."
+     }
+    }
+   }
+  },
+  {
+   "id": "socks",
+   "text": {
+    "en": "May one wipe over thick socks that are not leather?",
+    "tr": "Deri olmayan kalın çoraplar üzerine mesh edilebilir mi?",
+    "ar": "هل يجوز المسح على الجوربين الثخينين؟"
+   },
+   "answers": [
+    {
+     "id": "thick",
+     "label": {
+      "en": "yes, if they are thick enough to walk in and keep out water",
+      "tr": "evet, içinde yürünecek ve su geçirmeyecek kadar kalınsa",
+      "ar": "نعم إذا كانا ثخينين يمكن المشي فيهما"
+     }
+    },
+    {
+     "id": "leather",
+     "label": {
+      "en": "no: only socks covered in leather inside and out",
+      "tr": "hayır: yalnız içi ve dışı deriyle kaplı çoraplar",
+      "ar": "لا إلا جوربا جلد ظاهره وباطنه"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "thick",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 32,
+       "quote": "ولا يجوز المسح على الجوربين عند أبي حنيفة إلا أن يكونا مجلدين أو منعلين وقالا يجوز إذا كانا ثخينين لا يشفان لما روي أن النبي عليه الصلاة والسلام مسح على جوربيه ولأنه يمكنه المشي فيه إذا كان ثخينا وهو أن يستمسك على الساق من غير أن يربط بشيء فأشبه الخف وله أنه ليس في معنى الخف لأنه لا يمكن مواظبة المشي فيه إلا إذا كان منعلا وهو محمل الحديث وعنه أنه رجع إلى قولهما وعليه الفتوى"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Wiping over socks is not allowed according to Abū Ḥanīfa unless they are leathered or soled; the two (Abū Yūsuf and Muḥammad) said it is allowed if they are thick and let no water through, because the Prophet ﷺ is reported to have wiped over his socks, and one can walk in them when thick — that is, when they hold on the shin without being tied — so they resemble the khuff. From Abū Ḥanīfa it is reported that he came round to their view, and the fatwa is on it.",
+      "tr": "Ebû Hanîfe'ye göre çoraplar deri kaplı ya da tabanlı olmadıkça mesh caiz değildir; İmâmeyn, su geçirmeyecek kadar kalınsa caizdir dediler, çünkü Peygamber'in ﷺ çorapları üzerine meshettiği rivayet edilir ve kalın olunca — bağlanmadan baldırda durunca — içinde yürünebilir, bu yüzden mestlere benzer. Ebû Hanîfe'nin onların görüşüne döndüğü rivayet edilir; fetva buna göredir.",
+      "ar": "وعنه أنه رجع إلى قولهما وعليه الفتوى."
+     }
+    },
+    "maliki": {
+     "answer": "leather",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 23,
+       "quote": "رخص لرجل وامرأة وإن مستحاضة بحضر أو سفر مسح جورب جلد ظاهره وباطنه وخف ولو على خف بلا حائل: كطين إلا المهماز ولا حد بشرط جلد طاهر خرز"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Wiping is a licence for man and woman, even one with irregular bleeding, at home or travelling: over socks covered in leather outside and inside, and over the khuff, even one khuff over another, with nothing between such as mud … on condition that it is clean leather, sewn.",
+      "tr": "Mesh, erkek ve kadın için, istihâzalı olsa bile, evde ya da yolculukta bir ruhsattır: dışı ve içi deriyle kaplı çorap ve mest üzerine, mest üstüne mest bile olsa, arada çamur gibi bir şey olmadan … temiz, dikişli deri olması şartıyla.",
+      "ar": "مسح جورب جلد ظاهره وباطنه … بشرط جلد طاهر خرز."
+     }
+    },
+    "shafii": {
+     "answer": "thick",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 14,
+       "quote": "وشرطه أن يلبس بعد كمال طهر ساترا محل فرضه طاهرا يمكن تباع المشي فيه لتردد مسافر لحاجاته قيل: وحلالا ولا يجزىء منسوج لا يمنع ماء في الأصح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Its condition is that, after his purity is complete, he puts on something clean covering the part that must be washed, in which one can walk about as a traveller goes about his needs — some add: lawful — and a woven one that does not keep out water does not suffice, by the more correct view.",
+      "tr": "Şartı, tam bir temizlikten sonra, yıkanması farz olan yeri örten, temiz, yolcunun ihtiyaçları için gidip geldiği gibi içinde yürünebilecek bir şey giymesidir — bazıları: helal olması da — su geçiren dokuma ise en doğru görüşe göre yetmez.",
+      "ar": "ساترا محل فرضه طاهرا يمكن تباع المشي فيه، ولا يجزئ منسوج لا يمنع ماء."
+     }
+    },
+    "hanbali": {
+     "answer": "thick",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 111,
+       "quote": "(و) يصح المسح أيضا على (جورب صفيق من صوف أو غيره) قال الزركشي: هو غشاء من صوف يتخذ للدفء. وقال في شرح المنتهى: ولعله اسم لكل ما يلبس في الرجل على هيئة الخف من غير الجلد قال ابن المنذر يروى إباحة المسح على الجوربين عن تسعة من أصحاب رسول الله - صلى الله عليه وسلم - علي وعمار وابن مسعود وأنس وابن عمر والبراء وبلال وابن أبي أوفى وسهل بن سعد نعلا أو لم ينعلا كما أشار إليه بقوله. (وإن كان) الجورب (غير مجلد أو) منعل (أو كان) الجورب (من خرق) وأمكنت متابعة المشي فيه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Wiping is also valid over thick socks of wool or anything else … Ibn al-Mundhir said wiping over socks is reported as allowed from nine of the Companions of the Messenger of Allah ﷺ — ʿAlī, ʿAmmār, Ibn Masʿūd, Anas, Ibn ʿUmar, al-Barāʾ, Bilāl, Ibn Abī Awfā and Sahl ibn Saʿd — soled or not; even if the socks are neither leathered nor soled, or are of cloth, so long as one can walk in them.",
+      "tr": "Yünden ya da başka şeyden kalın çoraplar üzerine de mesh sahihtir … İbnü'l-Münzir, çoraplar üzerine meshin Resûlullah'ın ﷺ dokuz sahabisinden — Ali, Ammâr, İbn Mes'ûd, Enes, İbn Ömer, Berâ, Bilâl, İbn Ebî Evfâ ve Sehl b. Sa'd — tabanlı olsun olmasın caiz olarak rivayet edildiğini söyledi; çoraplar deri kaplı ya da tabanlı olmasa, ya da bezden olsa bile, içinde yürünebildikçe.",
+      "ar": "ويصح المسح على جورب صفيق وإن كان غير مجلد أو منعل."
+     }
+    }
+   }
+  }
+ ]
+}
