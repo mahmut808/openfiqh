@@ -1,9 +1,22 @@
-from typing import Dict, Any, List
+import math
+from typing import Dict, Any, List, Optional
+
 
 class ZakatCalculator:
-    """Hanefi ve Cumhur mezheplerine gore zekat nisabi ve tutar hesaplayici."""
+    """Nakit, altın, gümüş ve ticaret malı için zekât hesabı (kırkta bir).
+
+    Mezhep farkları paketin kendi verisinden gelir (topics/zakat/zakat.wealth.json):
+    - gold_silver: Şâfiî'de altın ile gümüş nisap için birleştirilmez; Hanefî'de değerle,
+      Mâlikî ve Hanbelî'de oranla birleştirilir.
+    - debt: Şâfiî'nin en kuvvetli görüşünde borç zekâtı düşürmez; diğer üçünde düşürür.
+    Varsayımlar: malların üzerinden bir yıl geçmiştir; Şâfiî'de nakit ve ticaret malı,
+    altın ve gümüşten ayrı bir grup sayılır (combine=True ile birleştirilir). Fetva değildir.
+    """
     NISAB_GOLD = {"hanafi": 80.18, "maliki": 85.0, "shafii": 85.0, "hanbali": 85.0}
     NISAB_SILVER = {"hanafi": 561.2, "maliki": 595.0, "shafii": 595.0, "hanbali": 595.0}
+    DEBT_REDUCES = {"hanafi": True, "maliki": True, "shafii": False, "hanbali": True}
+    COMBINES = {"hanafi": "value", "maliki": "parts", "shafii": None, "hanbali": "parts"}
+    RATE = 0.025
 
     def __init__(self, school: str = "hanafi"):
         if school not in self.NISAB_GOLD:
@@ -12,20 +25,81 @@ class ZakatCalculator:
 
     def calculate(self, cash: float = 0.0, gold_grams: float = 0.0,
                   silver_grams: float = 0.0, trade_goods: float = 0.0,
-                  debts: float = 0.0, gold_price_per_gram: float = 3000.0,
-                  silver_price_per_gram: float = 35.0) -> Dict[str, Any]:
-        total_assets = cash + trade_goods + (gold_grams * gold_price_per_gram) + (silver_grams * silver_price_per_gram)
-        net_wealth = max(0.0, total_assets - debts)
-        nisab_threshold = self.NISAB_GOLD[self.school] * gold_price_per_gram
-        is_eligible = net_wealth >= nisab_threshold
-        zakat_due = round(net_wealth * 0.025, 2) if is_eligible else 0.0
+                  debts: float = 0.0, gold_price_per_gram: Optional[float] = None,
+                  silver_price_per_gram: Optional[float] = None,
+                  nisab: str = "gold", debt_reduces: Optional[bool] = None,
+                  combine: Optional[bool] = None) -> Dict[str, Any]:
+        """nisab: nakit ve ticaret malının ölçüsü: "gold", "silver" veya "lower" (değeri küçük olan).
+        Kudûrî (s. 57) ve Umdetü'l-Fıkh (s. 38) ticaret malında fakire yararlı, küçük nisabı esas alır.
+        debt_reduces, combine: None ise mezhebin görüşü; True/False ile değiştirilebilir."""
+        if nisab not in ("gold", "silver", "lower"):
+            raise ValueError("nisab 'gold', 'silver' veya 'lower' olmalı")
+        amounts = {"cash": cash, "gold_grams": gold_grams, "silver_grams": silver_grams,
+                   "trade_goods": trade_goods, "debts": debts}
+        for name, value in amounts.items():
+            if not math.isfinite(value) or value < 0:
+                raise ValueError(f"{name} negatif olmayan bir sayı olmalı")
+        gold_price = self._price("gold", gold_price_per_gram, gold_grams > 0 or nisab != "silver")
+        silver_price = self._price("silver", silver_price_per_gram, silver_grams > 0 or nisab != "gold")
+
+        gold_nisab = self.NISAB_GOLD[self.school]
+        silver_nisab = self.NISAB_SILVER[self.school]
+        if nisab == "lower":
+            nisab = "gold" if gold_nisab * gold_price <= silver_nisab * silver_price else "silver"
+        threshold = gold_nisab * gold_price if nisab == "gold" else silver_nisab * silver_price
+        money, gold, silver = cash + trade_goods, gold_grams * gold_price, silver_grams * silver_price
+
+        reduces = self.DEBT_REDUCES[self.school] if debt_reduces is None else debt_reduces
+        deducted = min(debts, money + gold + silver) if reduces else 0.0
+        # Borç önce nakit ve ticaret malından, kalanı altın ile gümüşten değerleri oranında düşülür.
+        from_money = min(deducted, money)
+        money -= from_money
+        metals = gold + silver
+        if metals > 0:
+            keep = max(0.0, 1 - (deducted - from_money) / metals)
+            gold, silver = gold * keep, silver * keep
+
+        shares = {
+            "money": money / threshold,
+            "gold": gold / (gold_nisab * gold_price) if gold else 0.0,
+            "silver": silver / (silver_nisab * silver_price) if silver else 0.0,
+        }
+        values = {"money": money, "gold": gold, "silver": silver}
+        total = money + gold + silver
+        combines = self.COMBINES[self.school]
+        if combine is not None:
+            combines = (combines or "parts") if combine else None
+        if combines is None:
+            due = [k for k in values if self._reaches(shares[k])]
+        else:
+            joined = total / threshold if combines == "value" else sum(shares.values())
+            eligible = self._reaches(joined) or any(self._reaches(x) for x in shares.values())
+            due = [k for k in values if values[k] > 0] if eligible else []
+        zakatable = sum(values[k] for k in due)
         return {
             "school": self.school,
-            "net_wealth": round(net_wealth, 2),
-            "nisab_threshold": round(nisab_threshold, 2),
-            "eligible": is_eligible,
-            "zakat_due": zakat_due,
+            "net_wealth": round(total, 2),
+            "nisab_threshold": round(threshold, 2),
+            "eligible": bool(due),
+            "zakat_due": round(zakatable * self.RATE, 2),
+            "zakatable_wealth": round(zakatable, 2),
+            "debts_deducted": round(deducted, 2),
+            "nisab_basis": nisab,
         }
+
+    @staticmethod
+    def _reaches(share: float) -> bool:
+        return share >= 1 - 1e-9        # 0.3 + 0.7 gibi toplamlarda kayan nokta payı
+
+    @staticmethod
+    def _price(metal: str, value: Optional[float], needed: bool) -> float:
+        if value is None:
+            if needed:
+                raise ValueError(f"{metal}_price_per_gram gerekli: güncel gram fiyatını verin")
+            return 0.0
+        if not math.isfinite(value) or value <= 0:
+            raise ValueError(f"{metal}_price_per_gram sıfırdan büyük olmalı")
+        return value
 
 
 class IslamicFinance:

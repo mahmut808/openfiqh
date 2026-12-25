@@ -2,6 +2,8 @@ import json
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
+from .core.normalize import normalize
+
 class OpenFiqh:
     """
     Geliştiriciler için Mukayeseli Fıkıh ve İslam Hukuku SDK İstemcisi.
@@ -192,8 +194,8 @@ class OpenFiqh:
         }
 
     def search(self, query: str) -> List[Dict[str, Any]]:
-        """Tüm fıkıh soruları içinde anahtar kelime araması yapar."""
-        q_lower = query.lower().strip()
+        """Tüm fıkıh soruları içinde arar; büyük/küçük harf, şapka ve hareke farkı gözetmez."""
+        needle = normalize(query).strip()
         hits = []
         for rel_file in self._catalog.get("topics", []):
             raw = self._load_json(rel_file)
@@ -203,7 +205,7 @@ class OpenFiqh:
             topic_title = self._t(raw.get("title"))
             for q in raw.get("questions", []):
                 q_text = self._t(q.get("text"))
-                if not q_lower or q_lower in str(q_text).lower():
+                if not needle or needle in normalize(str(q_text)):
                     hits.append({
                         "topic_id": topic_id,
                         "topic_title": topic_title,
