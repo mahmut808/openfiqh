@@ -7,8 +7,8 @@ def test_schools_and_multilingual():
         schools = client.get_schools()
         assert len(schools) == 4
         assert {s["id"] for s in schools} == {"hanafi", "maliki", "shafii", "hanbali"}
-        assert len(client.list_topics()) == 91
-        assert len(client.search("")) == 296
+        assert len(client.list_topics()) == 92
+        assert len(client.search("")) == 313
 
 
 def test_all_topics_and_evidence_integrity():
