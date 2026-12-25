@@ -15,9 +15,9 @@
 
 ## Features
 
-- **Four schools, one question.** Every question has an answer from each school, in that school's own terms.
+- **Four schools, one question.** Every question has an answer from each of the four schools, so they can be compared directly.
 - **Sourced.** Every position gives its book, page and the Arabic passage it rests on.
-- **Evidence.** Qur'an verses and hadith with their references, in Arabic and in translation.
+- **Evidence.** Qur'an verses and hadith, where a question has them, in Arabic and in translation.
 - **Three languages.** Content in English, Turkish and Arabic.
 - **Zakat and Islamic finance.** Zakat by the rules of each school, murabaha plans and mudarabah profit sharing.
 - **Light.** Pure Python, no dependencies, works offline.
@@ -80,6 +80,7 @@ position = fiqh.compare("wudu.obligatory", "niyya")["positions"]["hanafi"]
 
 position["source"]      # "al-Marghīnānī, al-Hidāya, 1/16"
 position["quote"]       # the Arabic passage
+position["term"]        # the id of the school's own term, or None (most positions have none)
 position["note"]        # a short explanation, or None
 position["sources"]     # list: author, title, edition, vol, page, quote, citation
 ~~~
@@ -163,7 +164,7 @@ contracts = finance.list_contracts()        # contract types with their AAOIFI s
 | `ZakatCalculator(school).calculate(...)` | Zakat due and how it was reached |
 | `IslamicFinance()` | `murabaha_plan`, `mudarabah_split`, `list_contracts` |
 
-An unknown topic or question raises `KeyError`. An unknown term or evidence id returns `"found": False`.
+An unknown topic or question raises `KeyError`, an unknown language or school name raises `ValueError`, and an unknown term or evidence id returns `"found": False`.
 
 ## Sources
 
