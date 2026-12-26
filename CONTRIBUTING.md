@@ -87,7 +87,16 @@ pytest
 5. Give each school's relied-upon view. Do not choose between the schools.
 6. New positions are `"status": "draft"`. Only a reviewer who has read the passage marks them `"reviewed"`.
 7. Agreement of the four schools is not *ijmāʿ*. Do not claim it unless a source does.
-8. If you used an AI tool, say so in the pull request.
+8. AI tools are welcome, on one condition: **a person checks the result.** See below.
+
+## Using AI tools
+
+You may use AI tools for code, tests, translations and research, **provided that a person verifies everything before sending it.**
+
+- Read every line of what the tool produced. You are responsible for it, not the tool.
+- Check each reference in the source itself: the book, the page and the wording.
+- Arabic source text must still be copied from the edition, never taken from the tool's output.
+- Say in the pull request which tool you used and what you checked.
 
 ## Rules for code
 

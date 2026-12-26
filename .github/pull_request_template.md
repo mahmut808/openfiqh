@@ -8,4 +8,4 @@
 - [ ] The Arabic passage is copied exactly from that edition
 - [ ] New positions are marked `draft`
 - [ ] `pytest` passes
-- [ ] I said whether I used an AI tool
+- [ ] If I used an AI tool, a person checked the result; I named the tool and what was checked
