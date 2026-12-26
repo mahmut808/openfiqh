@@ -131,6 +131,18 @@ print(result["eligible"], result["zakat_due"])      # True 7750.0
 
 The calculator assumes that a full lunar year has passed over the wealth.
 
+### Crop zakat
+
+~~~python
+from openfiqh import CropZakat
+
+result = CropZakat("shafii").calculate(harvest_kg=1_000, irrigated_share=0.5)
+print(result["eligible"], result["zakat_kg"])      # True 75.0
+~~~
+
+`irrigated_share` is the part of the watering that cost money, from 0 to 1. The nisab (five wasq, taken as 653 kg,
+an approximation) does not apply in the Hanafi school. Check for yourself which crops your school counts.
+
 ### Islamic finance
 
 ~~~python

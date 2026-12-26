@@ -102,6 +102,56 @@ class ZakatCalculator:
         return value
 
 
+class CropZakat:
+    """Ekin ve meyve zekâtı (öşür). Miktarlar kilogramdır; fetva değildir.
+
+    Nisap: Mâlikî, Şâfiî ve Hanbelî'de beş vesk; Ebû Hanîfe'ye göre alt sınır yoktur.
+    Oran: emeksiz sulanan (yağmur, akarsu) onda bir; masrafla sulanan yirmide bir.
+    Karışık sulama:
+    - Hanefî: çoğunluk esas; eşitse yirmide bir (dörtte üç öşür diyen de var). ed-Dürrü'l-Muhtâr s. 136
+    - Mâlikî: her kısım kendi hükmüyle (çoğunluğa bakılması ihtilaflı). Muhtasar-ı Halîl s. 55
+    - Şâfiî: eşitse dörtte üç öşür; değilse en kuvvetli görüşte oranla. Minhâc s. 67
+    - Hanbelî: eşitse dörtte üç öşür; değilse faydası çok olan. Zâdü'l-Müstakni' s. 75
+    Hangi ürünün zekâta tabi olduğu mezhebe göre değişir; bunu kullanıcı kontrol etmelidir.
+    """
+    # Beş veskin ağırlığı ürüne ve hesaba göre değişir; 653 kg yaygın bir yaklaşık değerdir.
+    NISAB_KG = {"hanafi": 0.0, "maliki": 653.0, "shafii": 653.0, "hanbali": 653.0}
+
+    def __init__(self, school: str = "hanafi"):
+        if school not in self.NISAB_KG:
+            raise ValueError("Desteklenen mezhepler: hanafi, maliki, shafii, hanbali")
+        self.school = school
+
+    def calculate(self, harvest_kg: float, irrigated_share: float = 0.0, vegetable: bool = False) -> dict:
+        """irrigated_share: masraflı sulamanın payı, 0 (hepsi yağmur) ile 1 (hepsi masraflı) arası.
+        vegetable: sebze gibi dayanmayan ürün; yalnız Hanefî'de zekâta tabidir."""
+        if not math.isfinite(harvest_kg) or harvest_kg < 0:
+            raise ValueError("harvest_kg negatif olmayan bir sayı olmalı")
+        if not 0 <= irrigated_share <= 1:
+            raise ValueError("irrigated_share 0 ile 1 arasında olmalı")
+        nisab = self.NISAB_KG[self.school]
+        exempt = vegetable and self.school != "hanafi"
+        eligible = not exempt and harvest_kg > 0 and harvest_kg >= nisab
+        rate = self._rate(irrigated_share)
+        return {
+            "school": self.school,
+            "nisab_kg": nisab,
+            "eligible": eligible,
+            "rate": rate,
+            "zakat_kg": round(harvest_kg * rate, 2) if eligible else 0.0,
+        }
+
+    def _rate(self, share: float) -> float:
+        proportional = round(0.10 - 0.05 * share, 4)
+        if self.school in ("maliki", "shafii"):
+            return proportional
+        if share > 0.5:
+            return 0.05
+        if share < 0.5:
+            return 0.10
+        return 0.05 if self.school == "hanafi" else 0.075
+
+
 class IslamicFinance:
     """Katilim finans sozlesmeleri (Murabaha, Mudarebe, Musareke) ve AAOIFI standartlari."""
     CONTRACTS: Dict[str, Dict[str, Any]] = {
