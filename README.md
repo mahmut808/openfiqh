@@ -19,6 +19,7 @@
 - **Sourced.** Every position gives its book, page and the Arabic passage it rests on.
 - **Evidence.** Qur'an verses and hadith, where a question has them, in Arabic and in translation.
 - **Three languages.** Content in English, Turkish and Arabic.
+- **Diyanet fatwas.** 985 questions answered by the Turkish High Board of Religious Affairs, with short answers in Turkish and a link to each full text.
 - **Zakat and Islamic finance.** Zakat by the rules of each school, murabaha plans and mudarabah profit sharing.
 - **Light.** Pure Python, no dependencies, works offline.
 
@@ -99,6 +100,23 @@ fiqh.get_term("fard")                           # the general definition
 fiqh.get_evidence("quran:5:6")                  # reference, Arabic text, translation
 ~~~
 
+### Diyanet fatwas
+
+985 questions answered by Türkiye's High Board of Religious Affairs (*Din İşleri Yüksek Kurulu*), in Turkish only. The short answers are summaries, not the Board's official wording: the full fatwa is at the link.
+
+~~~python
+from openfiqh import OpenFiqh
+
+fiqh = OpenFiqh(lang="tr")
+
+fiqh.list_fatwa_categories()                    # category, count, subcategories
+hits = fiqh.search_fatwas("kıdem tazminatı")    # every word must occur; matches in the question come first
+fatwa = fiqh.get_fatwa(hits[0]["id"])
+
+fatwa["question"], fatwa["short_answer"]        # short_answer is None for 45 questions
+fatwa["source"], fatwa["url"], fatwa["date"]    # the full text is at the url
+~~~
+
 ### Zakat
 
 ~~~python
@@ -171,12 +189,15 @@ contracts = finance.list_contracts()        # contract types with their AAOIFI s
 | `.get_topic(topic_id)` | One topic with its questions and positions |
 | `.compare(topic_id, question_id, schools=None)` | One question across the schools, with evidence |
 | `.search(query)` | Questions that contain the text |
+| `.list_fatwa_categories()` | Subjects of the Diyanet fatwas, with counts |
+| `.search_fatwas(query, category=None)` | Diyanet fatwas that contain every word |
+| `.get_fatwa(fatwa_id)` | Question, short answer and link of one fatwa |
 | `.get_term(term_key, school="general")` | A term's definition |
 | `.get_evidence(evidence_id)` | A verse or hadith |
 | `ZakatCalculator(school).calculate(...)` | Zakat due and how it was reached |
 | `IslamicFinance()` | `murabaha_plan`, `mudarabah_split`, `list_contracts` |
 
-An unknown topic or question raises `KeyError`, an unknown language or school name raises `ValueError`, and an unknown term or evidence id returns `"found": False`.
+An unknown topic, question or fatwa raises `KeyError`, an unknown language or school name raises `ValueError`, and an unknown term or evidence id returns `"found": False`.
 
 ## Sources
 
@@ -191,6 +212,7 @@ The passages are quoted from the books. The questions, short answers, notes and 
 
 ## Upgrading
 
+- **0.3.0:** 985 Diyanet fatwas (question, short answer, link): `list_fatwa_categories()`, `search_fatwas()`, `get_fatwa()`.
 - **0.2.10:** `list_topics()` returns the real topic path.
 - **0.2.9:** a mudarabah loss falls on the investor; `murabaha_plan` adds `last_installment`; invalid amounts raise `ValueError`.
 - **0.2.8:** zakat follows each school's own rules, and **gram prices are required**. Results of earlier versions can be wrong for silver, and for debts in the Shafi'i school.
@@ -229,3 +251,5 @@ For education and software development. This is not a fatwa. The schools hold mo
 ## License and credits
 
 [MIT License](https://github.com/mahmut808/openfiqh/blob/main/LICENSE). The comparison data and the core modules come from [fiqhboard](https://github.com/bayramkotan/fiqhboard) by Kotan Tech, also under the MIT License. Quoted works keep their own terms.
+
+The fatwas listed in `data/fatwas/diyanet.json` belong to T.C. Diyanet İşleri Başkanlığı, Din İşleri Yüksek Kurulu ([kurul.diyanet.gov.tr](https://kurul.diyanet.gov.tr)). **They are not covered by the MIT License.** openfiqh is not affiliated with Diyanet.
