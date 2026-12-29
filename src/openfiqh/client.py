@@ -21,6 +21,7 @@ class OpenFiqh:
         self._evidence = self._load_json("evidence.json")
         self._scholars = self._load_json("scholars.json")
         self._usul = self._load_json("usul.json")
+        self._fatwas = None  # ilk kullanımda okunur
 
     def _load_json(self, rel_path: str) -> Any:
         target = self.data_path / rel_path
@@ -192,6 +193,44 @@ class OpenFiqh:
             "transliteration": general.get(term_key, {}).get("latin"),
             "definition": self._t(term.get("def")),
         }
+
+    def _fatwa_list(self) -> List[Dict[str, Any]]:
+        if self._fatwas is None:
+            raw = self._load_json("fatwas/diyanet.json")
+            self._fatwas = [{**f, "source": raw.get("source")} for f in raw.get("fatwas", [])]
+        return self._fatwas
+
+    def list_fatwa_categories(self) -> List[Dict[str, Any]]:
+        """Fetva konularını, alt konuları ve fetva sayılarıyla döndürür."""
+        categories: Dict[str, Dict[str, int]] = {}
+        for f in self._fatwa_list():
+            subs = categories.setdefault(f["category"], {})
+            subs[f["subcategory"]] = subs.get(f["subcategory"], 0) + 1
+        return [{"category": name, "count": sum(subs.values()), "subcategories": subs}
+                for name, subs in categories.items()]
+
+    def get_fatwa(self, fatwa_id: str) -> Dict[str, Any]:
+        """Bir fetvayı tam metni, kaynağı ve bağlantısıyla getirir. Metinler yalnızca Türkçedir."""
+        for f in self._fatwa_list():
+            if f["id"] == fatwa_id:
+                return dict(f)
+        raise KeyError(f"Fetva bulunamadı: {fatwa_id}")
+
+    def search_fatwas(self, query: str, category: Optional[str] = None) -> List[Dict[str, Any]]:
+        """Bütün kelimeleri içeren fetvaları getirir; kelimeleri sorusunda geçenler önce gelir."""
+        words = normalize(query).split()
+        in_question, in_answer = [], []
+        for f in self._fatwa_list():
+            if category is not None and f["category"] != category:
+                continue
+            question = normalize(f["question"])
+            if all(w in question for w in words):
+                in_question.append(dict(f))
+                continue
+            text = f"{question} {normalize(f['short_answer'] or '')} {normalize(f['answer'])}"
+            if all(w in text for w in words):
+                in_answer.append(dict(f))
+        return in_question + in_answer
 
     def search(self, query: str) -> List[Dict[str, Any]]:
         """Tüm fıkıh soruları içinde arar; büyük/küçük harf, şapka ve hareke farkı gözetmez."""

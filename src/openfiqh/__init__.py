@@ -1,5 +1,5 @@
 from .client import OpenFiqh
 from .finance import ZakatCalculator, CropZakat, IslamicFinance
 
-__version__ = "0.2.10"
+__version__ = "0.3.0"
 __all__ = ["OpenFiqh", "ZakatCalculator", "CropZakat", "IslamicFinance"]
