@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "openfiqh"
-version = "0.3.0"
+version = "0.4.0"
 description = "Open-source Comparative Fiqh & Islamic Jurisprudence SDK for developers (Hanafi, Maliki, Shafi'i, Hanbali)"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -27,6 +27,9 @@ classifiers = [
 Homepage = "https://github.com/mahmut808/openfiqh"
 Repository = "https://github.com/mahmut808/openfiqh"
 Issues = "https://github.com/mahmut808/openfiqh/issues"
+
+[project.scripts]
+openfiqh = "openfiqh.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

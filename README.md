@@ -118,6 +118,15 @@ fatwa["short_answer"]                           # a summary, or None
 fatwa["source"], fatwa["url"], fatwa["date"]    # where it comes from
 ~~~
 
+### Ask from the terminal
+
+~~~bash
+openfiqh "iğne orucu bozar mı"    # one question
+openfiqh                          # ask one after another
+~~~
+
+It looks for the closest of the Diyanet questions by their words and says so when none is close. Read the question it found: it may not be the one you meant.
+
 ### Zakat
 
 ~~~python
@@ -213,6 +222,7 @@ The passages are quoted from the books. The questions, short answers, notes and 
 
 ## Upgrading
 
+- **0.4.0:** the `openfiqh` command: ask a question from the terminal.
 - **0.3.0:** 985 Diyanet fatwas: `list_fatwa_categories()`, `search_fatwas()`, `get_fatwa()`.
 - **0.2.10:** `list_topics()` returns the real topic path.
 - **0.2.9:** a mudarabah loss falls on the investor; `murabaha_plan` adds `last_installment`; invalid amounts raise `ValueError`.
