@@ -4,3 +4,6 @@ build/
 dist/
 *.egg-info/
 .venv/
+
+# scripts/fatwaa_indir.py çıktısı
+fatwaa_veri/
