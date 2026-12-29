@@ -210,7 +210,7 @@ class OpenFiqh:
                 for name, subs in categories.items()]
 
     def get_fatwa(self, fatwa_id: str) -> Dict[str, Any]:
-        """Bir fetvanın sorusunu, kısa cevabını (yoksa None) ve tam metnin bağlantısını getirir. Yalnızca Türkçe."""
+        """Bir fetvayı tam metni, kaynağı ve bağlantısıyla getirir. Metinler yalnızca Türkçedir."""
         for f in self._fatwa_list():
             if f["id"] == fatwa_id:
                 return dict(f)
@@ -227,7 +227,7 @@ class OpenFiqh:
             if all(w in question for w in words):
                 in_question.append(dict(f))
                 continue
-            text = f"{question} {normalize(f['short_answer'] or '')}"
+            text = f"{question} {normalize(f['short_answer'] or '')} {normalize(f['answer'])}"
             if all(w in text for w in words):
                 in_answer.append(dict(f))
         return in_question + in_answer
